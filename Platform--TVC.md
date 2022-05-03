@@ -24,8 +24,8 @@ _This target is currently being created_
 * [ ] Generic console
     * [ ] Redefinable font 
     * [ ] UDG support
-* [ ] Lores graphics
-* [ ] Hires graphics
+* [x] Lores graphics
+* [x] Hires graphics
 * [ ] PSG sound
 * [ ] One bit sound
 * [ ] Inkey driver
@@ -40,7 +40,14 @@ _This target is currently being created_
 
     zcc +tvc world.c -o world.bin -create-app
 
-This will create a .cas image that's suitable for loading into the WinTVC emulator. Start emulator, press ALT-C (load CAS file directly).
+This will create a .cas image that's suitable for loading into the WinTVC emulator. Start emulator, press ALT-C (load CAS file directly). For enabling graphics capability the code must include graphics.h and the tvc_romgfx library must be included
+
+    zcc +tvc world.c -ltvc_romgfx  -o world.bin -create-app
+
+The graphics routines call the ROM functions (v1.2 compatibility, so circle is implemented in C, not called the ROM in v2.2).
+The following methods are supported from graphics.h: `getmaxx(), getmaxy(), pen_down(), pen_up(), move(), setpos(), plot(), unplot(), draw(), drawr(), drawto(), undraw(), undrawr(), undrawto(), circle(), fill(), drawb(), undrawb(), getx(), gety(), fillb(), clg()`.
+
+The drawing routines move the pen and leave it down.
 
 # Screenshots
 
@@ -49,9 +56,8 @@ This will create a .cas image that's suitable for loading into the WinTVC emulat
 # Limitations
 
 * In stdio I'm still struggling the fgetc_cons routine using the ROM editor. Sooner or later, but it will be there
+* If stdio.h is included it must be included before tvc.h
 * No sound support
-* No graphics support
-* The current max size of a file is around 26kB, so it will fit into 32k also.
 * No VT-DOS, no UPM support
 * No support for extra hardware (floppy card (original), serial card (original), multichip soundcard (new), multicart (new) )
 
