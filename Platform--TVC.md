@@ -26,8 +26,9 @@ _This target is currently being created_
     * [ ] UDG support
 * [x] Lores graphics
 * [x] Hires graphics
+* [x] Native 1ch sound
 * [ ] PSG sound
-* [ ] One bit sound
+* [x] One bit sound
 * [ ] Inkey driver
 * [x] Hardware joystick
 * [ ] File I/O
@@ -57,7 +58,6 @@ The drawing routines move the pen and leave it down.
 
 * In stdio I'm still struggling the fgetc_cons routine using the ROM editor. Sooner or later, but it will be there
 * If stdio.h is included it must be included before tvc.h
-* No sound support
 * No VT-DOS, no UPM support
 * No support for extra hardware (floppy card (original), serial card (original), multichip soundcard (new), multicart (new) )
 
