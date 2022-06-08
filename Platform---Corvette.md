@@ -16,6 +16,8 @@ To run game "adventure" if you have "adventure.kdi" in drive "B" type "B:ADVENTU
 
 ## Links
 
+[Wikipedia](https://en.wikipedia.org/wiki/Corvette_(computer))
+
 [emu80 emulator](https://github.com/vpyk/emu80v4)
 
 [online emulator](http://sam.ohnopub.net:10006/pk8020/pk8020.z-chat.ru/emulator/)
