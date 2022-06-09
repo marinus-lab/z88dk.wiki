@@ -16,7 +16,7 @@ To run game "adventure" if you have "adventure.kdi" in drive "B" type "B:ADVENTU
 
 #### the online emulator
 
-Its usage its quite plain.  The only hindrance may be the procedure for mounting the disk image.  At first select the image for the list of drives and select the proper drive.  Then press the magnifying glass.  Then select the I: or F: drive.  Then press the magnifying glass over a computer image and select a proper image from your local filesystem.  ATTENTION!  This emulator has sound emulation issues.
+Its use is menu driven and quite plain.  The only hindrance may be the procedure for mounting the disk image.  At first select the image for the list of drives and select the proper drive.  Then press the magnifying glass.  Then select the I: or F: drive.  Then press the magnifying glass over a computer image and select a proper image from your local filesystem.  ATTENTION!  This emulator has sound emulation issues.
 
 ## Links
 
