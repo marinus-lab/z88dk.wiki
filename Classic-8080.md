@@ -8,7 +8,7 @@ The z88dk classic library also supports compiler intrinsic (`l_`) functions opti
 
 * [PMD85](Platform---PMD85)
 * [Vector06c](Platform-Vector06c)
-* [Corvette] (Platform---Corvette)
+* [Corvette](Platform---Corvette)
 * [Mikro 80](Platform--Mikro80)
 * [Specialist](Platform-Special)
 * [DAI](Platform---Dai)
