@@ -2,7 +2,7 @@ Platform   Corvette
 
 # Quick start
 
-    zcc +cpm -subtype corvette -lm -o adventure -create-app adv_a.c
+    zcc +cpm -clib=8080 -subtype corvette -lm -o adventure -create-app adv_a.c
 
 This command will build two files: "adventure.com" and "adventure.kdi", the first is a CPM-executable - you can put it on a disk or disk image, the second is a ready disk image that contains "adventure.com" on it - you can directly use it with your emulator.  This disk image is not bootable.
 
