@@ -26,4 +26,4 @@ Its use is menu driven and quite plain.  The only hindrance may be the procedure
 
 [online emulator](http://sam.ohnopub.net:10006/pk8020/pk8020.z-chat.ru/emulator/)
 
-[zipped boot image](http://litwr2.atspace.eu/corvette/empty-cpm.xz)
+[zipped boot disc image](http://litwr2.atspace.eu/corvette/empty-cpm.xz)
