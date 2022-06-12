@@ -11,7 +11,7 @@ To put the current compilers and libraries for z88dk into context, the benchmark
 Hitech-C (CP/M-80) v 3.09 
 Hitech's last CPM C compiler. One of the most capable native C compilers for CP/M. Runs under CP/M 2.2 and implements a large subset of C89. This compiler represents the best z80 native code generator. Hitech made this available for free many years ago.
 
-[Efforts to maintain the v3.09 compiler](https://github.com/agn453/HI-TECH-Z80-C) are being made. Some benchmarks were run using Release 12, containing many patches including back ported from v7.80pl2 amongst many others.
+[Efforts to maintain the v3.09 compiler](https://github.com/agn453/HI-TECH-Z80-C) are being made. Some benchmarks were run using Release 15, containing many patches including back ported from v7.80pl2 amongst many others.
 
 ## HITECH-C MSDOS v7.80 Patch Level 2
 
@@ -50,7 +50,7 @@ The work is to create binary trees - composed only of tree nodes all the way dow
 
 |                    | SIZE	| Z80 Cycles    | Wall Clock @4Mhz| 
 |--------------------|----------|---------------|-----------------|
-| Hitech-C CPM v3.09 |	16515	| 298,449,848  	| 74.61 sec       |
+| Hitech-C CPM v3.09 |	5821	| 298,416,076  	| 74.60 sec       |
 | Hitech-C Z80 v7.80 |	4247	| 240,336,355	| 60.09 sec       |
 | IAR Z80 V4.06A     |	4525	| 7,358,336,547	| 30 min 40 sec   |
 | SDCC	             |  7158	| 188,126,191	| 47.03 sec       |
@@ -72,7 +72,7 @@ The benchmark package is available for download.
 
 |                   | SIZE	| Z80 Cycles    | Wall Clock @4Mhz| DHRYSTONES/S| DMIPS  |
 |-------------------|-----------|---------------|-----------------|-------------|--------|
-|Hitech-C CPM v3.09 | 7471	| 354,120,220	| 88.53 sec	| 225.91	| 0.1286 |
+|Hitech-C CPM v3.09 | 8988	| 356,235,065	| 89.06 sec	| 224.57	| 0.1278 |
 |Hitech-C Z80 v7.80 | 7002	| 280,100,135	| 70.02 sec	| 285.61	| 0.1625 |
 |IAR Z80 V4.06A     | 7371	| 306,860,580	| 76.72 sec	| 260.70	| 0.1484 |
 |SDCC	            | __6825__	| 225,522,684	| 56.38 sec	| __354.73__	| 0.2019 |							
@@ -81,7 +81,6 @@ The benchmark package is available for download.
 
 Notes:
 
-* Hitech-C CPM v3.09 binary size is over-estimated as it will contain some stdio structures for cp/m.
 * Hitech-C Z80 v7.80 must be compiled with global optimizer set to two; higher causes the program to hang.
 * Dhrystone 2.1 is deprecated because optimizing compilers can eliminate redundant statements that were intended to add to execution time. However many z80-era compilers ran this benchmark so it is also available in the z88dk repository.
 
@@ -91,7 +90,7 @@ The fannkuch benchmark is defined by programs in Performing Lisp Analysis of the
 
 |                    | SIZE	| Z80 Cycles    | Wall Clock @4Mhz| 
 |--------------------|----------|---------------|-----------------|
-| Hitech-C CPM v3.09 |	1218	| 56,667,034  	| 14.17 sec       |
+| Hitech-C CPM v3.09 |	2771	| 56,614,856  	| 14.15 sec       |
 | Hitech-C Z80 v7.80 |	__868__	| 51,982,515	| __12.99 sec__   |
 | IAR Z80 V4.06A     |	1347	| 56,708,022	| 14.18 sec       |
 | SDCC	             |  962	| 57,325,388	| 14.33 sec       |
@@ -111,7 +110,7 @@ The program should:
 
 |                    | SIZE	| Z80 Cycles    | Wall Clock @4Mhz| 
 |--------------------|----------|---------------|-----------------|
-| Hitech-C CPM v3.09 |	4056	| 188,751,954  	| 47.19 sec       |
+| Hitech-C CPM v3.09 |	5638	| 189,901,647  	| 47.47 sec       |
 | Hitech-C Z80 v7.80 |	4121	| DISQ   	|                 |
 | IAR Z80 V4.06A     |	6041	| 223,805,149	| 55.95 sec       |
 | SDCC	             |  5835	| 373,202,979	| 93.30 sec       |
@@ -138,7 +137,7 @@ Useful symplectic integrators are freely available, for example the HNBody Sympl
 
 |                    | SIZE	| Z80 Cycles    | Wall Clock @4Mhz| 
 |--------------------|----------|---------------|-----------------|
-| Hitech-C CPM v3.09 |	16492	| 1,593,755,080 | 6 min 38 sec    |
+| Hitech-C CPM v3.09 |	5633	| 1,594,771,948 | 6 min 38 sec    |
 | Hitech-C Z80 v7.80 |	3736	| 1,600,543,903 | 6 min 40 sec    |
 | IAR Z80 V4.06A     |	4084	| 2,331,516,019	| 9 min 43 sec    |
 | SDCC	             |  7141	| 3,163,137,393	| 13 min 11 sec   |
@@ -151,7 +150,6 @@ Useful symplectic integrators are freely available, for example the HNBody Sympl
 
 Notes:
 
-* The HITECH-C CPM v3.09 binary size is over-estimated as it will contain some stdio structures for cp/m.
 * SDCC's performance is hurt by a floating point package implemented in C.
 * Z88DK/SCCZ80_CLASSIC uses the `genmath` float library while the other Z88DK compiles use `math48`.
 * Z88DK/SDCC uses a 48-bit float internally but this is converted to 32-bit at the compiler-library interface since sdcc only understands a 32-bit float type.
@@ -170,7 +168,7 @@ The first set of numbers are without the use of __ldiv()__ and the second with u
 
 |                      |Size  | Z80 Cycles    |Wall Clock @4Mhz| Size | Z80 Cycles    | Wall Clock @4MHz
 |----------------------|------|---------------|----------------|------|---------------|---------------|
-| Hitech-C CPM v3.09   | 6793 |	5,531,933,581 |	23 min 03 sec  |      |               |               |				
+| Hitech-C CPM v3.09   | 8342 |	5,532,347,800 |	23 min 03 sec  |      |               |               |				
 | Hitech-C Z80 v7.80   | 6593 |	5,528,979,464 |	23 min 02 sec  | 6728 |	5,892,567,264 |	24 min 33 sec |
 | IAR Z80 V4.06A       | 6789 |	8,762,223,085 |	36 min 31 sec  | 7006 |	8,799,503,282 |	36 min 40 sec |
 | SDCC		       | 6591 |	6,649,404,381 |	27 min 42 sec  |      |		      |	              |
@@ -183,7 +181,6 @@ The first set of numbers are without the use of __ldiv()__ and the second with u
 
 Notes:
 
-* The HITECH-C CPM v3.09 binary size is over-estimated as it will contain some stdio structures for cp/m.
 * Although HITECH-C Z80 v7.80 supplies ldiv(), it still performs two divisions to get quotient and remainder.
 * SDCC's performance is hurt by having its 32-bit math routines implemented in C.
 * Z88DK's small integer math library demotes long multiplies to integer where possible.
@@ -197,7 +194,7 @@ This is a popular benchmark for small machine compilers because just about every
 
 |                    | SIZE	| Z80 Cycles    | Wall Clock @4Mhz| 
 |--------------------|----------|---------------|-----------------|
-| Hitech-C CPM v3.09 |	8725	| 4,547,538	| 1.1369 sec      |
+| Hitech-C CPM v3.09 |	10297	| 7,916,099	| 1.9790 sec      |
 | Hitech-C Z80 v7.80 |  8472	| 3,885,436	| 0.9713 sec      |
 | IAR Z80 V4.06A     |	8772	| 3,714,152	| 0.9285 sec      |
 | SDCC	             | __8278__	| 4,219,481	| 1.0548 sec      |
@@ -208,7 +205,6 @@ This is a popular benchmark for small machine compilers because just about every
 
 Notes:
 
-* The HITECH-C CPM v3.09 binary size is over-estimated as it will contain some stdio structures for cp/m.
 * Z88DK/SCCZ80 tries to generate small code by turning primitive compiler operations into subroutine calls. The additional call/ret overhead of these subroutine calls is significant in the small loop code and this is what hurts its performance in comparison to other compilers.
 
 # Whetstone 1.2
@@ -220,7 +216,7 @@ Floating point performance depends strongly on the number of mantissa bits in th
 
 |                     |Float Size|Mantissa| Bytes| Z80 Cycles | Wall Clock @4MHz | KWIPS |
 |---------------------|----------|--------|------|------------|------------------|-------|
-| Hitech-C CPM v3.09  |	32	 | 24	  | 7605  | 639,413,871   | 159.8535 sec | 6.2557 |
+| Hitech-C CPM v3.09  |	32	 | 24	  | 9076  | 646,520,995   | 161.6302 sec | 6.1870 |
 | Hitech-C Z80 v7.80  |	32	 | 24	  | 6919  | 614,748,605   | 153.6871 sec | 6.5067 |
 | IAR Z80 V4.06A      |	32	 | 24	  | 6524  | 732,360,277   | 183.0901 sec | 5.4618 |
 | SDCC	              | 32	 | 24	  | 10935 | 1,491,668,242 | 372.9170 sec | 2.6816 |
@@ -233,8 +229,7 @@ Floating point performance depends strongly on the number of mantissa bits in th
 
 Notes:
 
-* Hitech-C CPM v3.09 produces two results with excessive error.
-* Hitech-C CPM v3.09 binary size is over-estimated as it will contain some stdio structures for cp/m.
+* Hitech-C CPM v3.09 produces some results with some error in the third decimal position.
 * SDCC's performance is hurt by a floating point package implemented in C.
 * Z88DK/SCCZ80_CLASSIC uses the `genmath` float library while the other Z88DK compiles use `math48`.
 * Z88DK/SCCZ80/MATH32 uses the `math32` 32-bit IEEE-754 floating point package.
