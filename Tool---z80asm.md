@@ -51,7 +51,7 @@ linking by specifying it with the ```-l``` option.
 * [z80asm Directives](Tool---z80asm---directives)
 * [z80asm Object File Format](Tool---z80asm---object-file-format)
 * [z80asm Old Manual](Tool---z80asm---old-manual)
-* [z80asm Recognized Opcodes](Tool---z80asm---opcodes)
+* [z80asm Recognized Opcodes](https://raw.githubusercontent.com/z88dk/z88dk/master/src/z80asm/dev/cpu/opcodes.txt)
 
 ## Copyright
 
