@@ -1,11 +1,11 @@
 # Hardware summary
 
 * Z80 @ 3.5Mhz
-* 4kb RAM (expandable to 28kb)
+* 4kb RAM (expandable to 52kb)
 * 8kb ROM (Microsoft BASIC)
 * 40x24 character mapped display
-* Optional AY8192
-
+* Optional AY-3-8190 (via Mini Expander/Micro Expander)
+* Optional Hand Controller/joystick pads (via Mini Expander/Micro Expander)
 
 # Classic library support (`+aquarius`)
 
@@ -60,14 +60,16 @@ Lores graphics by default is 80x72, a more evenly sized 80x48 graphical mode is 
 
 ## Emulator notes
 
-Tested under the "Virtual Aquarius" emulator, by James the Animal Tamer.
+Tested under [AquaLite](https://aquarius.je/aqualite/) (Richard Chandler - maintained) and ## [Virtual Aquarius](https://www.zophar.net/aquarius/virtual-aquarius.html) (James the Animal Tamer - no longer maintained) 
 
-	- run the emulator				aquarius
-	- from within the emulator, load the loader:	cload
-	- press ENTER twice, then play the "_adventure.caq" cassette file (loader)
+	- Run the emulator
+	- From within the emulator, load the loader:	cload <ENTER>
+	- Press <ENTER> then play the "_filename.caq" cassette file (loader)
 	- at the "OK" prompt, type RUN <ENTER>
-	- press ENTER twice, then play the "adventure.caq" cassette file
-	- wait... then have fun !
+	- Press <ENTER> then play the "filename.caq" cassette file (code)
+	- Wait... Then have fun !
+
+Both emulators support the AY-3-8190 and Hand Controller/joystick pads.
 
 # Links
 
