@@ -60,7 +60,7 @@ Lores graphics by default is 80x72, a more evenly sized 80x48 graphical mode is 
 
 ## Emulator notes
 
-Tested under [AquaLite](https://aquarius.je/aqualite/) (Richard Chandler - maintained) and ## [Virtual Aquarius](https://www.zophar.net/aquarius/virtual-aquarius.html) (James the Animal Tamer - no longer maintained) 
+Tested under [AquaLite](https://aquarius.je/aqualite/) (Richard Chandler - maintained) and [Virtual Aquarius](https://www.zophar.net/aquarius/virtual-aquarius.html) (James the Animal Tamer - no longer maintained) 
 
 	- Run the emulator
 	- From within the emulator, load the loader:	cload <ENTER>
