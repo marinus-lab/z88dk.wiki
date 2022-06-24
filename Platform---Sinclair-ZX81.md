@@ -176,7 +176,7 @@ A variant of this scheme is described by Martin van der Zwan in his "The Interna
 The mid resolution library is linked when the "-clib=udg" option is specified at compile time.
 It will require an optional character redefinition mod or board for the ZX81.
 
-The Y axis resolution is slightly improved, by refining the battenberg (checquered) font and squeezing 6 position in a char instead of 4 and thus permitting a pseudo-graphics resolution of 64x72 points.  Sadly with this trick text and graphics can't be mixed;  clg() will load the necessary "graphics font", to restore the text mode, use the following instructions:
+The Y axis resolution is slightly improved, by refining the battenberg (checquered) font and squeezing 6 position in a char instead of 4 and thus permitting a pseudo-graphics resolution of 64x72 points.  Sadly with this trick text and graphics can't be mixed;  clg() will load the necessary "graphics font", to restore the text mode, use zx_cls() or the following instructions:
 
     #asm
     ld      a,$1e
