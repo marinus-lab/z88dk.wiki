@@ -5,7 +5,7 @@ This port is still at an earlier stage.  Only simple console I/O is supported.
 
 # Quick Start
 
-    zcc +abc800 -zorg=40000 program.c
+    zcc +abc800 -zorg=33972 program.c
 
 # Extra options
 
