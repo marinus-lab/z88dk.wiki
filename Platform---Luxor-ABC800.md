@@ -11,7 +11,7 @@ This port is still at an earlier stage.  Only simple console I/O is supported.
 
 The ABC800 native console library is more generic than the ABC80 one and includes most of the ABC models, so it is possible to produce simple universal console programs by choosing the ABC800 target:
 
-    zcc +abc800 -create-app -subtype=hex -zorg=49200 program.c
+    zcc +abc800 -create-app -subtype=hex -zorg=33792 program.c
 
 ..will produce an Intel HEX file valid on ABC80SIM emulator.
 
@@ -20,7 +20,7 @@ With the latest tools by H. Peter Anvin (https://www.zytor.com/pub/abc80/abcdisk
 For example you may add this into your Makefile:
 ```
 %.bac: %.bin
-      bin2abc --bac800 -s 49200 -o $@ $<
+      bin2abc --bac800 -s 33972 -o $@ $<
 
 %.dsk: %.bac
       abcwrite mo $< $@
