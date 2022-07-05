@@ -21,10 +21,11 @@ The file extension may be left out to mean either assemble the `.asm` file or
 link the `.o` file, depending on what file is found.
 
 A project list file may be supplied in the command line prefixed by the at-sign
-(e.g. `@project.lst`). The list file contains one input file name per 
-line, or another project list prefixed with an at-sign, which is opened 
-recursively. Hash signs (`#`) and semi-colons (`;`) may be used at the 
-start of lines in the list files to include comments.
+(e.g. `@project.lst`). The list file contains input file names, project lists 
+prefixed with an at-sign (which are opened recursively) or assembler options
+separated by spaces or newlines.  
+Hash signs (`#`) and semi-colons (`;`) cause the rest of the line to be ignored
+and can be used to include comments.
 
 Both the command line and the list files support wild-cards to expand all the 
 files that match the given pattern.  
