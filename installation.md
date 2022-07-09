@@ -35,7 +35,6 @@ The build environment and test tools use Perl and the following modules:
 | libtemplate-plugin-yaml-perl | Template::Plugin::YAML| 1.23| simple Template Toolkit Plugin Interface to the YAML module
 | libcapture-tiny-perl         | Capture::Tiny | 0.48        | module to capture STDOUT and STDERR
 | libpath-tiny-perl            | Path::Tiny    | 0.108       | file path utility
-| libtest-differences-perl     | Test::Differences| 0.67     | Perl module to test string and data structure differences
 | libtext-table-perl           | Text::Table   | 1.132       | Create tables that adapt to alignment requirements
 | libdata-hexdump-perl         | Data::HexDump | 0.02        | hexadecimal dumper
 | libregexp-common-perl        | Regexp::Common| 2017060201  | module with common regular expressions
@@ -43,7 +42,7 @@ The build environment and test tools use Perl and the following modules:
 
 The following additional Perl modules have to be installed via CPAN:
 ```
-cpanm App::Prove Capture::Tiny::Extended File::Path  CPU::Z80::Assembler Test::Cmd::Common Test::HexDifferences Object::Tiny::RW List::Uniq
+cpanm App::Prove File::Path CPU::Z80::Assembler Object::Tiny::RW List::Uniq
 ```
 
 The tools required for the CI environment are listed in https://github.com/z88dk/z88dk/blob/master/.github/workflows/c-cpp.yml
@@ -138,7 +137,7 @@ A system install is not fully supported at the moment, however if you wish to in
 The build detailed above skips running many of the tests, to run them add the `-t` option to the build.sh invocation. In order to run the z80asm unit tests the following perl packages are required:
 
 ```
-App::Prove Modern::Perl Capture::Tiny Capture::Tiny::Extended Path::Tiny File::Path Template Template::Plugin::YAML Test::Differences CPU::Z80::Assembler Test::HexDifferences Data::HexDump Object::Tiny::RW Regexp::Common List::Uniq
+App::Prove Modern::Perl Capture::Tiny Path::Tiny File::Path Template Template::Plugin::YAML CPU::Z80::Assembler Data::HexDump Object::Tiny::RW Regexp::Common List::Uniq
 ```
 
 More details can found in `.travis.yml` which defines the required packages for the Travis CI build.
