@@ -1,6 +1,6 @@
 # The portable version of the 'Death Star' game
 
-Click here to view the source code of [dstar.c](https://raw.githubusercontent.com/z88dk/z88dk/masterexamples/dstar.c) or its [header file](https://raw.githubusercontent.com/z88dk/z88dk/masterexamples/dstar.h)
+Click here to view the source code of [dstar.c](https://github.com/z88dk/z88dk/blob/master/examples/dstar.c) or its [header file](https://github.com/z88dk/z88dk/blob/master/examples/dstar.h)
 
 
 ## TI Calculators
