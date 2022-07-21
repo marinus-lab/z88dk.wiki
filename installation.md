@@ -98,7 +98,6 @@ You will need the following libraries/packages installed to successfully build z
 
 You will also need the following Perl modules:
 
-    eval $(perl -I ~/perl5/lib/perl5/ -Mlocal::lib)
     cpanm --local-lib=~/perl5 App::Prove CPU::Z80::Assembler Data::Dump Data::HexDump File::Path List::Uniq Modern::Perl Object::Tiny::RW Regexp::Common Test::Harness Text::Diff Text::Table YAML::Tiny
 
 Then enter:
@@ -125,7 +124,6 @@ Modify the configuration as follows:
 
     export PATH=${PATH}:${HOME}/z88dk/bin
     export ZCCCFG=${HOME}/z88dk/lib/config
-    eval $(perl -I ~/perl5/lib/perl5/ -Mlocal::lib)
 
 A system install is not fully supported at the moment, however if you wish to install z88dk and merge it with your default system environment, then edit 'z88dk/Makefile' and set your preferred destination position (default is /usr/local), then type: `make install` or alternatively on systems where /bin/sh is actually dash (eg Ubuntu) `make SHELL=/bin/bash install`. 
 
