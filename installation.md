@@ -51,7 +51,7 @@ The following additional Perl modules have to be installed via CPAN:
 cpanm App::Prove File::Path CPU::Z80::Assembler Object::Tiny::RW List::Uniq
 ```
 
-The tools required for the CI environment are listed in https://github.com/z88dk/z88dk/blob/master/.github/workflows/c-cpp.yml
+The tools required for the CI environment are listed in https://github.com/z88dk/z88dk/blob/master/.github/workflows/build-on-ubuntu.yml
 
 ## Docker usage
 
@@ -96,26 +96,39 @@ You will need the following libraries/packages installed to successfully build z
 
 ```
 build-essential
-dos2unix
-libboost-all-dev
-texinfo
-texi2html
-libxml2-dev
-subversion
 bison
 flex
+libxml2-dev
+subversion
 zlib1g-dev
 m4
-libtemplate-perl
-libtemplate-plugin-yaml-perl
-libfile-slurp-perl
 ragel
 re2c
+dos2unix
+texinfo
+texi2html
+gdb
+curl
+cpanminus
+ccache
+libboost-all-dev
+libmodern-perl-perl
+libyaml-perl
+liblocal-lib-perl
+libcapture-tiny-perl
+libpath-tiny-perl
+libtext-table-perl
+libdata-hexdump-perl
+libregexp-common-perl
+libclone-perl
+libfile-slurp-perl
 ```
 
 Then enter:
 
     cd z88dk
+    eval $(perl -I ~/perl5/lib/perl5/ -Mlocal::lib)
+    cpanm --local-lib=~/perl5 App::Prove CPU::Z80::Assembler Data::Dump Data::HexDump File::Path List::Uniq Modern::Perl Object::Tiny::RW Regexp::Common Test::Harness Text::Diff Text::Table YAML::Tiny
     export BUILD_SDCC=1
     chmod 777 build.sh
     ./build.sh
@@ -137,6 +150,7 @@ Modify the configuration as follows:
 
     export PATH=${PATH}:${HOME}/z88dk/bin
     export ZCCCFG=${HOME}/z88dk/lib/config
+    eval $(perl -I ~/perl5/lib/perl5/ -Mlocal::lib)
 
 A system install is not fully supported at the moment, however if you wish to install z88dk and merge it with your default system environment, then edit 'z88dk/Makefile' and set your preferred destination position (default is /usr/local), then type: `make install` or alternatively on systems where /bin/sh is actually dash (eg Ubuntu) `make SHELL=/bin/bash install`. 
 
