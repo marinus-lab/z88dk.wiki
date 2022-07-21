@@ -40,6 +40,12 @@ The build environment and test tools use Perl and the following modules:
 | libregexp-common-perl        | Regexp::Common| 2017060201  | module with common regular expressions
 | libclone-perl                | Clone         | 0.43        | module for recursively copying Perl datatypes
 
+
+To be able to install Perl modules without sudo, the following line has to be added to your .bashrc or similar shell startup script, and must be run before the next step:
+```
+eval "$(perl -I$HOME/perl5/lib/perl5 -Mlocal::lib)"
+```
+
 The following additional Perl modules have to be installed via CPAN:
 ```
 cpanm App::Prove File::Path CPU::Z80::Assembler Object::Tiny::RW List::Uniq
