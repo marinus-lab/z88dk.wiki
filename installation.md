@@ -95,11 +95,11 @@ This will create a populated z88dk directory in the current working directory. A
 You will need the following libraries/packages installed to successfully build z88dk:
 
     sudo apt install build-essential bison flex libxml2-dev subversion zlib1g-dev m4 ragel re2c dos2unix texinfo texi2html gdb curl perl cpanminus ccache libboost-all-dev libmodern-perl-perl libyaml-perl liblocal-lib-perl libcapture-tiny-perl libpath-tiny-perl libtext-table-perl libdata-hexdump-perl libregexp-common-perl libclone-perl libfile-slurp-perl
-    eval $(perl -I ~/perl5/lib/perl5/ -Mlocal::lib)
 
 You will also need the following Perl modules:
 
     cpanm --local-lib=~/perl5 App::Prove CPU::Z80::Assembler Data::Dump Data::HexDump File::Path List::Uniq Modern::Perl Object::Tiny::RW Regexp::Common Test::Harness Text::Diff Text::Table YAML::Tiny
+    eval $(perl -I ~/perl5/lib/perl5/ -Mlocal::lib)
 
 Then enter:
 
