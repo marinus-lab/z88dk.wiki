@@ -105,6 +105,7 @@ Then enter:
 
     cd z88dk
     export BUILD_SDCC=1
+    export BUILD_SDCC_HTTP=1
     chmod 777 build.sh
     ./build.sh
 
