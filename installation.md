@@ -95,6 +95,7 @@ This will create a populated z88dk directory in the current working directory. A
 You will need the following libraries/packages installed to successfully build z88dk:
 
     sudo apt install build-essential bison flex libxml2-dev subversion zlib1g-dev m4 ragel re2c dos2unix texinfo texi2html gdb curl perl cpanminus ccache libboost-all-dev libmodern-perl-perl libyaml-perl liblocal-lib-perl libcapture-tiny-perl libpath-tiny-perl libtext-table-perl libdata-hexdump-perl libregexp-common-perl libclone-perl libfile-slurp-perl
+    eval $(perl -I ~/perl5/lib/perl5/ -Mlocal::lib)
 
 You will also need the following Perl modules:
 
@@ -124,6 +125,7 @@ Modify the configuration as follows:
 
     export PATH=${PATH}:${HOME}/z88dk/bin
     export ZCCCFG=${HOME}/z88dk/lib/config
+    eval $(perl -I ~/perl5/lib/perl5/ -Mlocal::lib)
 
 A system install is not fully supported at the moment, however if you wish to install z88dk and merge it with your default system environment, then edit 'z88dk/Makefile' and set your preferred destination position (default is /usr/local), then type: `make install` or alternatively on systems where /bin/sh is actually dash (eg Ubuntu) `make SHELL=/bin/bash install`. 
 
