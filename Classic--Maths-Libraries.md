@@ -2,7 +2,7 @@ The classic library supports applications being compiled with different maths li
 
 ## Size of floating point number
 
-When compiling with zsdcc a float is always allocated 4 bytes in the C code, and is represented in IEEE 754 Single-precision format. However with sccz80, the size of a float depends on which maths library is being used. Traditionally, sccz80 has always allocated a 6 byte (48 bit) block for representing floats, but it also supports maths libraries that use a 4 byte (32 bit) float.
+When compiling with zsdcc a float in C code is always allocated 4 bytes, and is represented in IEEE 754 Single-precision format. However with sccz80, the size of a float depends on which maths library is being used. Traditionally, sccz80 has always allocated a 6 byte (48 bit) block for representing floats, but it also supports maths libraries that use a 4 byte (32 bit) float.
 
 Generally the 4 byte floating point libraries are substantially faster than the more accurate 6 byte libraries, as handling the additional mantissa resolution does not come for free. For non-critical applications, such as graphics and games, 4 byte floating point libraries will provide sufficient accuracy with either compiler.
 
