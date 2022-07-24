@@ -4,6 +4,7 @@
 * [Installation](installation)
 * [Docker Usage](Docker-Usage)
 * [Snap usage](Snap-usage)
+* [CMake usage](CMake)
 * [Licence](license)
 
 ## Classic Library
