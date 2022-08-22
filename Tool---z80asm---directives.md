@@ -175,7 +175,7 @@ Example:
 Declares symbols as external to the current module. These symbols are declared
 `PUBLIC` in some other module and the references are resolved during linking.
 
-### FLOAT expresion,...
+### FLOAT expression,...
 
 Defines a list of constant floating point expressions that are evaluated and 
 sent to the output in the current format set by `SETFLOAT`.
