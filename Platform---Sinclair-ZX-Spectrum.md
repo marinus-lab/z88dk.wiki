@@ -287,3 +287,5 @@ The screen can be passed in 'tap' or 'tzx' format too.
 [Black Star game, a Space Invaders clone + sources](https://www.usebox.net/jjm/blackstar/)
 
 [Introducción a Z88DK (Spanish)](http://wiki.speccy.org/cursos/z88dk/contenidos)
+
+[ZXVGS](http://zxvgs.yarek.com/en-index.html) is an operating system for ZX Spectrum compatible computers.
