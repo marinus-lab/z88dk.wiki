@@ -86,7 +86,7 @@ The classic CP/M target supports file access and distinguishes between text and 
 
 The default configuration provides space for 3 FCBs, to configure more use the pragma: `-pragma-define:CLIB_OPEN_MAX=nn`
 
-'stdin' and 'stdout' redirection is supported also at startup, by passing the "<filein" or ">fileout" command arguments, this will impact on the FCB usage.
+'stdin' and 'stdout' redirection is also supported at startup, by passing the "<filein" or ">fileout" command arguments, this will impact on the FCB usage.
 
 
 A fixed program name for argv[0] can be set with the following #pragma directive:
