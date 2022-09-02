@@ -269,9 +269,9 @@ Look for more informations on how to activate the WRX style HRG engine at the [Z
 
 
 
-![](images/zx81_mt_hrg.jpg)
+!["microman" demo running on a Memotech HRG board](https://raw.githubusercontent.com/wiki/z88dk/z88dk/images/zx81_mt_hrg.jpg)
 
-{{:library:zx81_mt_hrg.jpg|}} {{:library:wall-chroma-81.jpg|}}
+!["wall" on a recent colour expansion (Chroma-81, 2014)](https://raw.githubusercontent.com/wiki/z88dk/z88dk/images/wall-chroma-81.jpg)
 
 
 The pictures above show the "microman" demo running on a Memotech HRG board and "wall" on a recent colour expansion (Chroma-81, 2014), comatible with the WRX mode.
