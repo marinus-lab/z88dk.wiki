@@ -1,13 +1,19 @@
-### Interface 1 (`<zxinterface1.h`> `-lzxmdv`)
+ |            |                                                                                                                     | 
+ | ---------- | ------------------------------------------------------------------------------------------------------------------- | 
+ | Header     | [{z88dk}/zxinterface1.h](https://raw.githubusercontent.com/z88dk/z88dk/master/include/zxinterface1.h)               | 
+ | Source     | [{z88dk}/libsrc/target/zx/if1](https://github.com/z88dk/z88dk/tree/master/libsrc/target/zx/if1/)                    | 
+ | Include    | #include `<zxinterface1.h>`                                                                                         |
+ | Linking    | -lzxmdv                                                                                                             |
+ | Compile    | n/a                                                                                                                 |
+ | Comments   | n/a                                                                                                                 |
 
 Low level access to microdrives is available by linking to the `zxmdv` library. The library requires a working `malloc()` heap.
 
-### Data Structures
+# Data Structures
 
 All the Interface 1 data structures used for operations on "streams" begin in the same way.
 
 The common heading is the defined separately:
-
 
 ```c
     struct BASE_CHAN {
@@ -19,7 +25,7 @@ The common heading is the defined separately:
             u16_t   len;            /* length of channel                 */
     }; 
 ```
-### ZX Microdrive
+# ZX Microdrive
 
 This group of functions mainly work by calling directly the low level portion of the ROM routines (which are automatically localized for the three existing firmware versions) to overcome some limitations and bugs.
 The sector-seek loop has been totally recreated to avoid the BASIC interpreter imposing itself when an I/O error occurs.
@@ -70,76 +76,76 @@ The core element to access to a sector is the "channel definition", which includ
             mode_t  mode;
         };
 ```
-#### Functions - Diagnostics
+# Functions - Diagnostics
 
-`int if1_from_mdv()`
+## int if1_from_mdv()
 
 Returns true if the current program has been loaded from microdrive
 
-`int if1_installed()`
+## int if1_installed()
 
 Returns true if the system variables are already present
 
-`int zx_interface1()`
+## int zx_interface1()
 
 Returns true if the Interface 1 is present
 
-#### Functions - Microdrives
+# Functions - Microdrives
 
-`int if1_load_record (int drive, char *filename, int record, struct M_CHAN *buffer)`
+## int if1_load_record (int drive, char *filename, int record, struct M_CHAN *buffer)
 
 Load a sector identified by file name and record number, returning the current sector number, or '-1' if any error.
 
 *An M_CHAN buffer structure pointing to a valid memory space must be passed.*
 
-`int if1_load_sector (int drive, int sector, struct M_CHAN *buffer)`
+## int if1_load_sector (int drive, int sector, struct M_CHAN *buffer)
 
 Load a sector identified by the specified sector number returning the sector number being loaded, or '-1' if any error.
 
 *An M_CHAN buffer structure pointing to a valid memory space must be passed.*
 
-`int if1_write_sector (int drive, int sector, struct M_CHAN *buffer)`
+## int if1_write_sector (int drive, int sector, struct M_CHAN *buffer)
 
 Write the sector present in "buffer", returning '0' if everything goes fine, '-1' on error.
 
 *An M_CHAN buffer structure pointing to a valid memory space and initialized with the proper values must be passed.*
 
-`int if1_write_record (int drive, struct M_CHAN *buffer)`
+## int if1_write_record (int drive, struct M_CHAN *buffer)
 
 Add a record containing additional data in "buffer", returning '0' if everything goes fine, '-1' on error.
 
 *An M_CHAN buffer structure pointing to a valid memory space and initialized with the proper values must be passed.*
 
-`int if1_setname(char* name, char *location)`
+## int if1_setname(char* name, char *location)
 
 Put a 10 characters file name at the specified location; return with the file name length
 
-`char *if1_getname(char *location)`
+## char *if1_getname(char *location)
 
 Pick the file name at the given location and convert it into the C standard string format.
 
-`int if1_remove_file(int drive, char *filename)`
+## int if1_remove_file(int drive, char *filename)
 
 Delete a file
 
-`int if1_touch_file(int drive, char *filename)`
+## int if1_touch_file(int drive, char *filename)
 
 Create a file if it doesn't exist
 
-`int if1_init_file (int drive, char *filename, struct *M_CHAN buffer)`
+## int if1_init_file (int drive, char *filename, struct *M_CHAN buffer)
 
 Create a file and return a file handle.
 
 *An M_CHAN buffer structure pointing to a valid memory space must be passed.*
 
-`void if1_update_map (int drive, char *mdvmap)`
+## void if1_update_map (int drive, char *mdvmap)
 
 Load the map values for the specified drive
 
-`int if1_find_sector (int drive)`
+## int if1_find_sector (int drive)
 
 Find a free sector
 
-`int if1_find_sector_map (char *mdvmap)`
+## int if1_find_sector_map (char *mdvmap)
 
 Find a free sector in the specified map
