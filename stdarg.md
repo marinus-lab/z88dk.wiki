@@ -1,7 +1,8 @@
-# STDARG.H
+# STANDARD varargs STDARG.H
 
- | Include    | #include `<stdlib.h>`                                                                                              |                        
- | -------------------------------------------------------------------------------------------------------------------------------                        
+ |            |                                                                                                                  |                        
+ | -----------|------------------------------------------------------------------------------------------------------------------|                        
+ | Include    | #include `<stdarg.h>`                                                                                            |                        
  | Header     | [{z88dk}/include/_DEVELOPMENT/sccz80/stdarg.h](https://raw.githubusercontent.com/z88dk/z88dk/master/include/_DEVELOPMENT/sccz80/stdlib.h) |
  | | [{z88dk}/include/_DEVELOPMENT/sdcc/stdarg.h](https://raw.githubusercontent.com/z88dk/z88dk/master/include/_DEVELOPMENT/sdcc/stdlib.h) |               
  | Source     | -                      |                                                                                                                  
