@@ -1,12 +1,13 @@
 # STRING FUNCTIONS (string.h)
 
- | Header     | [{z88dk}/include/string.h](https://raw.githubusercontent.com/z88dk/z88dk/master/include/string.h?view=markup)          |
- | -------------------------------------------------------------------------------------------------------------------------------------
- | Source     | [{z88dk}/libsrc/strings](https://github.com/z88dk/z88dk/tree/master/libsrc/strings/)                         |          
- | Include    | #include `<string.h>`                                                                                             |       
- | Linking    | n/a                                                                                                             |       
- | Compile    | n/a                                                                                                             |       
- | Comments   | These library functions are compiled as part of each target’s implicit library.                                 |     
+ |            |                                                                                                                  |                        
+ | -----------|------------------------------------------------------------------------------------------------------------------|                        
+ | Header     | [{z88dk}/include/string.h](https://raw.githubusercontent.com/z88dk/z88dk/master/include/string.h?view=markup)    |
+ | Source     | [{z88dk}/libsrc/strings](https://github.com/z88dk/z88dk/tree/master/libsrc/strings/)                             |          
+ | Include    | #include `<string.h>`                                                                                            |       
+ | Linking    | n/a                                                                                                              |       
+ | Compile    | n/a                                                                                                              |       
+ | Comments   | These library functions are compiled as part of each target’s implicit library.                                  |     
 
 The usual set of string functions specified by the ANSI standard and many additional ones besides.  Most text descriptions are reproduced from another source. ((Descriptions of ANSI functions taken from __The C Programming Language, Second Edition__ by Kernighan and Ritchie))
 
