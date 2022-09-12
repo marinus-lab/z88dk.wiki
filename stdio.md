@@ -1,12 +1,12 @@
  ====== STANDARD I/O (stdio.h) ======
-
+ |            |                                                                                                            | 
+ | ---------- | ---------------------------------------------------------------------------------------------------------- | 
  | Header     | [{z88dk}/include/stdio.h](https://raw.githubusercontent.com/z88dk/z88dk/master/include/stdio.h)            |       
- | -------------------------------------------------------------------------------------------------------------------------       
- | Source     | [{z88dk}/libsrc/stdio](https://github.com/z88dk/z88dk/tree/master/libsrc/stdio/)                             |     
- | Include    | #include `<stdio.h>`                                                                                              |  
- | Linking    | n/a                                                                                                             |  
- | Compile    | n/a                                                                                                             |  
- | Comments   | These library functions are compiled as part of each target’s implicit library.                                 |
+ | Source     | [{z88dk}/libsrc/stdio](https://github.com/z88dk/z88dk/tree/master/libsrc/stdio/)                           |     
+ | Include    | #include `<stdio.h>`                                                                                       |  
+ | Linking    | n/a                                                                                                        |  
+ | Compile    | n/a                                                                                                        |  
+ | Comments   | These library functions are compiled as part of each target’s implicit library.                            |
 
 These are IO functions defined as part of the C standard with some additions to suit development on Z80 based machines.
 
