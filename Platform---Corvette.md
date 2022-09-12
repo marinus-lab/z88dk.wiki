@@ -4,6 +4,12 @@
 
 This command will build two files: "adventure.com" and "adventure.kdi", the first is a CPM-executable - you can put it on a disk or disk image, the second is a ready disk image that contains "adventure.com" on it - you can directly use it with your emulator.  This disk image is not bootable.
 
+To put an application on a bootable disk image you need to issue the next command.
+
+    zcc +cpm -clib=8080 -subtype corvboot -lm -o adventure -create-app adv_a.c -Cz--bootfile=xxxxx
+
+where xxxxx is the name of file that contains two system tracks (10 KB) of your boot disk image.
+
 ## Hints for emulators
 
 #### emu80
