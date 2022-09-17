@@ -8,7 +8,7 @@ To put an application on a bootable disk image you need to issue the next comman
 
     zcc +cpm -clib=8080 -subtype corvboot -lm -o adventure -create-app adv_a.c -Cz--bootfile=xxxxx
 
-where xxxxx is the name of the file that contains two system tracks (10 KB) of your boot disk image.
+where xxxxx is the name of a file that contains two system tracks (10 KB) of your boot disk image.
 
 ## Hints for emulators
 
