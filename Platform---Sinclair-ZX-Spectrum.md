@@ -66,7 +66,7 @@ Under some condition, with lots of preset data is provided, an option permits to
 
 This command will compile the program in [CP/M](Platform---CPM) mode permitting the use of some of the ZX Spectrum sound and graphics extensions.
 
-# 128k program generation
+## 128k program generation
 
 The classic +zx supports using the 128k banks for either code or data. When placing code, there is an assumed split of the memory space. If we take the default configuration where z88dk compiles to address `$8000`:
 
@@ -177,13 +177,11 @@ You can switch to using the ROM font by specifying the following options to the 
 
     -pragma-define:ansifont=15616 -pragma-define:ansifont_is_packed=0
 
-
 ## Math Libraries
 
 The ROM calculator is supported by use of the `-lmzx` library. A more compact version of the library is available with `-lmzx_tiny` however this version lacks support for conversion to and from `long` variable types and parsing of scientific notation.
 
 It should be noted that the ZX Maths libraries are of a lower precision than both genmath (`-lm`) and math48 (`-lmath48`) and are also less performant. As a trade off, the amount of memory used is much reduced.
-
 
 ## Generic File I/O
 
@@ -259,9 +257,7 @@ Provides facilities to use software sprites while using the classic library.
   
 Full details of this header are at [sp1.h](LIBRARY-SP1-Software-Sprites-(sp1.h))
 
-## The 'appmake' tool
-
-### Appmake Extras
+# 'appmake' Tool Extras
 
 The appmake tool can be run in “dumb” mode to generate the corresponding audio track of some external program. 
 
@@ -279,8 +275,7 @@ An advanced feature can glue together binary blocks to get a ready made package;
 
 The screen can be passed in 'tap' or 'tzx' format too.
 
-
-### Links
+# Links
 
 [Death Star game, ZX Interface 2 ROM version](http://www.fruitcake.plus.com/Sinclair/Interface2/Cartridges/Interface2_RC_New_3rdParty_DeathStar.htm)
 
