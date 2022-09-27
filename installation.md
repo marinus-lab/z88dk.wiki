@@ -91,7 +91,7 @@ Install [WSL1 following the standard Microsoft instructions](https://learn.micro
 
 ![Feature-WSL - Copy](https://user-images.githubusercontent.com/3955592/192456181-78fb2ea9-31f4-4f4d-8c46-e2a86f8a9a63.png)
 
-Install Ubuntu 22.04.x from the Microsoft store.
+Install Ubuntu 22.04.x LTS from the Microsoft store.
 
 ![Ubuntu-Microsoft-Store](https://user-images.githubusercontent.com/3955592/192453888-f9e94037-8146-4105-b023-aae1efec8a13.png)
 
