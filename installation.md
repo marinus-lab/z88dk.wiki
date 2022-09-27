@@ -179,7 +179,7 @@ To test if the install was successful, create the following program in a text ed
 Open a terminal or command prompt, change to the directory where the test program was saved and compile the program with:
 
 	
-	zcc +zx -vn test.c -o test -lndos
+	zcc +zx -vn test.c -o test.bin -lndos
 
 
 There should be no errors.
