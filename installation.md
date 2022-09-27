@@ -81,6 +81,36 @@ To update the install simply delete the old one, download a new nightly build an
 
 Any command prompt that is opened will be ready to compile using z88dk.
 
+## Windows Subsystem for Linux (WSL) - Ubuntu
+
+The Windows Subsystem for Linux (WSL) allows Linux / Unix distributions to use the Windows host computer. This instruction is based on Ubuntu 22.04 LTS, but other distributions will be similar.
+
+There is a [longstanding bug](https://github.com/microsoft/WSL/issues/4322) in connecting USB to Serial interfaces to the WSL2 system, so it is best to use the WSL1 as a platform for development.
+
+Install [WSL1 following the standard Microsoft instructions](https://learn.microsoft.com/en-us/windows/wsl/install).
+
+![Feature-WSL - Copy](https://user-images.githubusercontent.com/3955592/192456181-78fb2ea9-31f4-4f4d-8c46-e2a86f8a9a63.png)
+
+Install Ubuntu 22.04.x from the Microsoft store.
+
+![Ubuntu-Microsoft-Store](https://user-images.githubusercontent.com/3955592/192453888-f9e94037-8146-4105-b023-aae1efec8a13.png)
+
+Using the Windows command prompt, confirm that you are using WSL1 and that Ubuntu-22.04 is installed.
+
+    > wsl -l -v
+
+Then set the default distribution to Ubuntu-22.04.
+
+    > wsl -s Ubuntu-22.04
+
+![WSL-Version](https://user-images.githubusercontent.com/3955592/192453987-fa7329b2-a946-44b2-a43e-e5c5f58f6077.png)
+
+Open the Ubuntu 22.04 installation, and configure your installation according to your requirements.
+
+![Ubuntu22 04 1-WSL](https://user-images.githubusercontent.com/3955592/192454065-bf99aefd-c822-4ef1-b73f-58a993b9489e.png)
+
+Then follow the instructions for Linux / Unix below.
+
 ## Linux / Unix
 
 Download the latest nightly checked source package and unzip it:
