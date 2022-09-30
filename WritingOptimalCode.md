@@ -19,7 +19,7 @@ The sccz80 compiler does not perform any optimisation beyond (limited) constant 
 | lshift32 | Yes | Inline longer 32 bit left shifts | - | - |
 | rshift32 | Yes | Inline longer 32 bit right shifts | - | - |
 | intcompare | No | Inline some 16 bit comparisons | - | - |
-| longcompare | No | Inline 32 bit equality | - | - |
+| longcompare | No | Inline 32 bit equality and inequality | - | - |
 | inlineints | No | Inline getters and setters for 16 bit variables | get: +1, set +2 | -27T |
 | ucharmult | No | Inline uint8 * uint8 multiplication | +8 | 155T (average) |
 
