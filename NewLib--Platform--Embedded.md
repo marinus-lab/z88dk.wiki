@@ -781,7 +781,7 @@ And the preferred method as a wholly asm implementation that places the code int
 
 ## Interrupt Service Routines
 
-The [z80 restarts](libnew/target_embedded#implementing_the_z80_restarts_im1_and_nmi) section above describes how im0, im1 and nmi isrs can be implemented so this section will be about servicing im2 interrupts.
+The [z80 restarts](NewLib--Platform--Embedded#implementing-the-z80-restarts-im1-and-nmi) section above describes how im0, im1 and nmi isrs can be implemented so this section will be about servicing im2 interrupts.
 
 The z80's im2 mode is a vectored interrupt mode where interrupting devices supply an 8-bit identifier byte during the int acknowledge cycle.  The z80 combines the 8-bit **I** register in the high order byte with the device's identifier byte in the low order byte to form the memory address where the device's interrupt service routine address is stored.  The address of the isr is then read from memory and effectively called by the cpu.  In this way the z80 determines what device is interrupting and calls its associated isr without any software intervention.
 
