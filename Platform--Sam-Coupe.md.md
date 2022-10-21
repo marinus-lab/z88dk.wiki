@@ -173,3 +173,9 @@ Echo  ^^ %FILE% failed, press a key.
 pause 1> nul 2> nul
 :END
 ```
+
+
+# Emulator hints
+
+The SAM will load and start a z88dk generated disk when F9 is pressed. 
+Usually the emulators map F9 to the numeric keypad.
