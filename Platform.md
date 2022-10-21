@@ -24,12 +24,12 @@ _Not all columns are visible. Horizontal scroll to see them._
 [Casio FP-1100](Platform---Casio-FP1000) | No |  40x25,80x25 | 640x200,320x200 | No | No |
 [Casio PV-1000](Platform---Casio-PV1000) | No | 28x24 | 56x48 | No | No |
 [Casio PV-2000](Platform---Casio-PV2000) | No | 32x24 | 256x192 | No | PSG |
-[Cambridge Z88](Platform---Cambridge-Z88)| Yes | Yes| 256x64| Yes | 1 bit| Far memory support, ZSock + many other features | 
-[Camputers Lynx](Platform---Camputers-Lynx)| Yes | 32x32 | 64x64 | No | No | Support is at an initial stage| 
+[Cambridge Z88](Platform---Cambridge-Z88)| Yes | Yes| 256x64| Yes | 1 bit | Far memory support, ZSock + many other features | 
+[Camputers Lynx](Platform---Camputers-Lynx)| Yes | 32x32 | 64x64 | No | 1 bit, 4 bit | Support is at an initial stage| 
 [Colecovision](Platform--Colecovision)| No | 32x24 | 256x192 | No | PSG |
 [Colecovision Adam](Platform--Colecovision-Adam)| No | 32x24 | 256x192 | CP/M only | PSG | CP/M extension
 [Commodore 128 (z80)](Platform--Commodore-c128)| No | 40x25 | 80x50, 80x75, 640x200, 640x480 | CP/M only | SID + PSG + 1 bit| [Steve Goldsmith tools](library/c128/sgtools) are supported | 
-[CCE MC-1000](Platform---CCE-MC1000) | Yes | 24..85x24, (hires)/32x16 | 256×192| No | 1 bit| | 
+[CCE MC-1000](Platform---CCE-MC1000) | Yes | 24..85x24, (hires)/32x16 | 256×192| No | 1 bit | | 
 [CP/M](Platform---CPM) | OS calls | ADM-3a + Target specific | Target specific | Yes | No | | 
 [Corvette](Platform---Corvette) | CP/M | 64x16 | 512x256 | CP/M | No | | 
 [DAI](Platform---DAI) | Yes |No | No | No | No | |
