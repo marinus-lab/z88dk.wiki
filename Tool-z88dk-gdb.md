@@ -22,9 +22,9 @@ Start Fuse, select "Preferences", select "Debugger", select "Enable GDBServer"
 
 Install [spectranet-gdbserver](https://github.com/speccytools/spectranet-gdbserver) (requires Spectranet), connect to port 1667
 
-## Debugging from IDEs
+## Debugging with Visual Studio Code or CLion
 
-See [Debugging](https://github.com/z88dk/z88dk/wiki/debugging#debug-with-visual-studio-code) page
+See [z88dk-gdb-ide-test example](https://github.com/speccytools/z88dk-gdb-ide-test)
 
 ## Debugging from command line
 
