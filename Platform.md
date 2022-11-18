@@ -19,7 +19,7 @@ _Not all columns are visible. Horizontal scroll to see them._
 [Bandai Supervision 8000](Platform-Bandai-Supervision-8000) | No | 32x16, 32x12 | 32x16,256x96| No | PSG | |
 [Bondwell 12/14](Platform---Bondwell) | Yes | 80x25 | 160x75 | No | 1 bit, 4 bit |Extension library to the CP/M base |
 [Bondwell 2](Platform---Bondwell2) | Yes | No | 640x200 | No | No |Extension library to the CP/M base |
-[Gemini Galaxy](Platform---Gemini) | Yes | 80x25 40x25 32x24 | 75 | No | No |Extension library to the CP/M base |
+[Gemini Galaxy](Platform---Gemini) | Yes | 80x25, 40x25, 32x24 | 75 | No | No |Extension library to the CP/M base |
 [Knight 2000 (Aussie Byte)](Platform---Aussie) | Yes | 80x25| not yet | No | 1 bit| Untested and incomplete graphics lib| 
 [Canon X-07](Platform---Canon-X07) | Yes |  No | No | No | No | Initial stage | 
 [Casio FP-1100](Platform---Casio-FP1000) | No |  40x25,80x25 | 640x200,320x200 | No | No |
