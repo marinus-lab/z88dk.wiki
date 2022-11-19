@@ -54,11 +54,11 @@ _Not all columns are visible. Horizontal scroll to see them._
 [Lambda 8300](Platform---Lambda) |  32x24 (TXT)| No | 64x48 |  No | 1 bit* | (via tape output) | 
 [LM-80C](Platform--LM80C)| 32x24 | 32x24 | 256x192 | No | PSG |
 [Lviv/Lvov PK-01](Platform---Lviv)| Yes |  32x32 | 256x256 | No | No |
-[Osborne 1](Platform---Osborne)| 52x24 |  No | 104x48| No | No | Extension library to the CP/M base (* an official HW mod permitted higher resolutions)| 
-[Otrona Attachè](Platform---Otrona) | 80x25 (ADM3) | No |  320x240 | No | No | Extension library to the CP/M base | 
-[Memotech MTX](Platform---Memotech-MTX)| 40x24| [24..85x24](Platform---MSX#the-vtansi-console-driver) (Colour)| 256x192 | No | PSG (+ 1 bit)  | Most of GFXLIB by Rafael de Oliveira Jannone| 
+[Osborne 1](Platform---Osborne)| 52x24 |  No | 104x48| CP/M | No | Extension library to the CP/M base (* an official HW mod permitted higher resolutions)| 
+[Otrona Attachè](Platform---Otrona) | 80x25 (ADM3) | No |  320x240 | CP/M | No | Extension library to the CP/M base | 
+[Memotech MTX](Platform---Memotech-MTX)| 40x24| [24..85x24](Platform---MSX#the-vtansi-console-driver) (Colour)| 256x192 | CP/M | PSG (+ 1 bit)  | Most of GFXLIB by Rafael de Oliveira Jannone| 
 [Micro 8085](Platform--Micro8085) | - |  - | - | No | No |
-[MicroBee](Platform---Microbee)| Yes |  40x25,64x16,80x24 | 80x50,128x32,160x48 and optional 640x275, 512x256, 320x275, 160x75 | No | 1 bit| Native console: 64x16 when in RUNM mode, 80x24 when used as an extension library to the CP/M base | 
+[MicroBee](Platform---Microbee)| Yes |  40x25,64x16,80x24 | 80x50,128x32,160x48 and optional 640x275, 512x256, 320x275, 160x75 | CP/M | 1 bit| Native console: 64x16 when in RUNM mode, 80x24 when used as an extension library to the CP/M base | 
 [Mikro 80](Platform--Mikro80) | 64x32 |  64x32 | 128x64 | No | No |
 [Mitsubishi Multi8](Platform---Mitsubishi-Multi8)| Yes |  40x25, 80x25 | 640x200 | No | PSG |
 [MSX](Platform---MSX)| 40x24| [24..85x24](Platform---MSX#the-vtansi-console-driver) (Colour) |  256x192| No | 1 bit +PSG | GFXLIB by Rafael de Oliveira Jannone| 
@@ -93,7 +93,7 @@ _Not all columns are visible. Horizontal scroll to see them._
 [S1MP3](Platform---S1MP3)| No | Yes | No | No | No | | 
 [Exidy Sorcerer](Platform---Sorcerer)| 64x30| 64x30 | 128x60| No | No | '--300bps' extra mode in appmake| 
 [Sol20](Platform---Sol20)| No | 64x16 | 64x16 | No | No | | 
-[Sony SMC-70/SMC-777](Platform---SMC-777)| 80x24| 40x25 + 80x25 | 80x50, 160x50, 320x200, 640x200 | Yes | PSG | Extension library to CP/M.|
+[Sony SMC-70/SMC-777](Platform---SMC-777)| 80x24| 40x25 + 80x25 | 80x50, 160x50, 320x200, 640x200 | CP/M | PSG | Extension library to CP/M.|
 [SORD M5](Platform---Sord-M5)| 32x24| [24..85x24](Platform---MSX#the-vtansi-console-driver) (Colour)| 256x192 | No | PSG (+ 1 bit) | Most of GFXLIB by Rafael de Oliveira Jannone | 
 [S-OS (The Sentinel)](Platform---SOS)| OS calls | No  | No |  Yes | No | Multi platform OS published in a Japanese PC magazine | 
 [Специалист/Specialist](Platform--Special)| 48x32  | 48x32 | 384x256 | No | No |  |
