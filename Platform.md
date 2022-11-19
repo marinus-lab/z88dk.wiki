@@ -19,7 +19,6 @@ _Not all columns are visible. Horizontal scroll to see them._
 [Bandai Supervision 8000](Platform-Bandai-Supervision-8000) | No | 32x16, 32x12 | 32x16,256x96| No | PSG | |
 [Bondwell 12/14](Platform---Bondwell) | Yes | 80x25 | 160x75 | No | 1 bit, 4 bit |Extension library to the CP/M base |
 [Bondwell 2](Platform---Bondwell2) | Yes | No | 640x200 | No | No |Extension library to the CP/M base |
-[Gemini Galaxy](Platform---Gemini) | Yes | 80x25, 40x25, 32x24 | 160x75 | CP/M | No |Extension library to the CP/M base |
 [Knight 2000 (Aussie Byte)](Platform---Aussie) | Yes | 80x25| not yet | CP/M | 1 bit| Untested and incomplete graphics lib| 
 [Canon X-07](Platform---Canon-X07) | Yes |  No | No | No | No | Initial stage | 
 [Casio FP-1100](Platform---Casio-FP1000) | No |  40x25,80x25 | 640x200,320x200 | No | No |
@@ -41,6 +40,7 @@ _Not all columns are visible. Horizontal scroll to see them._
 [Enterprise 64/128](Platform---Enterprise64) | 40x25| No | 336x243*, 672x243*| No | Yes | *GFX via EXOS | 
 [Excalibur 64](Platform---Excalibur64) | No | 40x25, 80x25 | No | No | No |
 [Galaksija](Platform---Galaksija)| 32x16 (B&W) | 32x16 + 32x26 (Gal+) | 64x48 + 256x208 (Gal+)| No | 1 bit* + PSG (Gal+) | *via tape output | 
+[Gemini Galaxy](Platform---Gemini) | Yes | 80x25, 40x25, 32x24 | 160x75 | CP/M | No |Extension library to the CP/M base |
 [Genius Leader](Platform-Genius-Leader)| No | 20x2,20x4,30x12 | 240x100 (6000SL)| No | Yes (2000/4000) |
 [Hanimex Pencil II](Platform--Hanimex-Pencil-II)| No |32x24 | 256x192 | No | PSG |
 [Homelab 2](Platform---Homelab2) | No | 40x25 | 80x50 | No | No |
