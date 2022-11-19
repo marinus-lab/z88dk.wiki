@@ -1,0 +1,19 @@
+#  Gemini Galaxy
+
+Gemini is a company derived from Nascom. The Galaxy models were as flexible as the S100 computers but had a proprietary BUS. 
+They are CP/M compatible, so the [same base library](Platform---CPM) can be used, but extra functionalities are available.
+
+Library extras include the graphics support (160x75).
+
+
+### Command Line
+
+    zcc  +cpm -subtype=gemini -create-app program.c
+
+A disc image will be created in IMD format to be easily run on the xbeaver emulator.
+
+### Emulator hints
+
+Use the xbeaver emulator.
+Edit the .cfg file to include a boot disk image and the z88dk generated one in the second virtual drive. 
+
