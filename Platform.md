@@ -19,8 +19,8 @@ _Not all columns are visible. Horizontal scroll to see them._
 [Bandai Supervision 8000](Platform-Bandai-Supervision-8000) | No | 32x16, 32x12 | 32x16,256x96| No | PSG | |
 [Bondwell 12/14](Platform---Bondwell) | Yes | 80x25 | 160x75 | No | 1 bit, 4 bit |Extension library to the CP/M base |
 [Bondwell 2](Platform---Bondwell2) | Yes | No | 640x200 | No | No |Extension library to the CP/M base |
-[Gemini Galaxy](Platform---Gemini) | Yes | 80x25, 40x25, 32x24 | 160x75 | Yes | No |Extension library to the CP/M base |
-[Knight 2000 (Aussie Byte)](Platform---Aussie) | Yes | 80x25| not yet | No | 1 bit| Untested and incomplete graphics lib| 
+[Gemini Galaxy](Platform---Gemini) | Yes | 80x25, 40x25, 32x24 | 160x75 | CP/M | No |Extension library to the CP/M base |
+[Knight 2000 (Aussie Byte)](Platform---Aussie) | Yes | 80x25| not yet | CP/M | 1 bit| Untested and incomplete graphics lib| 
 [Canon X-07](Platform---Canon-X07) | Yes |  No | No | No | No | Initial stage | 
 [Casio FP-1100](Platform---Casio-FP1000) | No |  40x25,80x25 | 640x200,320x200 | No | No |
 [Casio PV-1000](Platform---Casio-PV1000) | No | 28x24 | 56x48 | No | No |
@@ -48,7 +48,7 @@ _Not all columns are visible. Horizontal scroll to see them._
 [Hübler/Evert-MC](Platform--HueblerEvertMC) | 64x24 |  64x24 | 64x24 | No | No |
 [Hübler Grafik-MC](Platform--HueblerGrafikMC) | 32x24 | 32x32 | 256x256 | No | No |
 [Jupiter Ace](Platform---Jupiter-Ace)| 32x24|  32x24 - default| 64x48, 64x72| No | 1 bit| | 
-[Kaypro](Platform---Kaypro) | 80x25 (ADM3) | No | 160x100('84) 80x50('83) | No | No | Extension library to the CP/M base| 
+[Kaypro](Platform---Kaypro) | 80x25 (ADM3) | No | 160x100('84) 80x50('83) | CP/M | No | Extension library to the CP/M base| 
 [Kramer-MC](Platform--KramerMC) | 64x16 |64x16 | 64x16 | No | No |
 [Krokha (tiny)](Platform--Krokha) | No | 48x32 | 96x64 | No | No |
 [Lambda 8300](Platform---Lambda) |  32x24 (TXT)| No | 64x48 |  No | 1 bit* | (via tape output) | 
