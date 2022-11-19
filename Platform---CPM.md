@@ -116,6 +116,7 @@ Some hardware specific functions have been adapted to run on both native platorm
 * `-subtype=bw2` ([Bondwell 2](Platform---Bondwell2))
 * `-subtype=einstein` ([Tatung Einstein](Platform---Tatung-Einstein))
 * `-subtype=px4` ([Epson PX4 (HC-40)](Platform---Epson-px4))
+* `-subtype=px8` ([Epson PX8 (HC-80)](Platform---Epson-px8))
 * `-subtype=gemini` ([Gemini Galaxy](Platform---Gemini))
 * `-subtype=microbee` ([MicroBEE](Platform---Microbee))
 * **-lnewbrain_cpm** ([Grundy NewBrain](Platform---Grundy-Newbrain))
