@@ -1,7 +1,7 @@
 #  Gemini Galaxy
 
 Gemini is a company derived from Nascom. The Galaxy models were as flexible as the S100 computers but had a proprietary BUS. 
-They are CP/M compatible, so the [same base library](Platform---CPM) can be used, but extra functionalities are available.
+They were usually CP/M compatible, so the [same base library](Platform---CPM) can be used, but extra functionalities are available.
 
 Library extras include the graphics support (160x75).
 
