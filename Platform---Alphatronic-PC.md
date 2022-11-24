@@ -20,6 +20,7 @@ The resulting .rom file can be loaded into mame and run as follows:
 The resulting .img file is a RAW disk image, valid for the xbeaver emulator (for unknown reasons it won't run on MAME).
 
 example on how to alter matmos.cfg:
+
     board 0xf0 aptflp -geometry 40.2.16.1.256 cpm.img  -geometry 40.2.16.1.256  a.img
 
 
