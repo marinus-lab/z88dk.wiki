@@ -135,7 +135,7 @@ Some hardware specific functions have been adapted to run on both native platorm
 * (untested) **-lgfxep**, **-lgfxephr** ([Enterprise 64 / 128](Platform---Enterprise64))
 * (untested) **-lgfx9001**, **-lgfx9001krt** ([Robotron Z9001, KC85/1, KC87](Platform---Robotron-Z9001))
 * `-subtype=svi` ([Spectravideo SVI](Platform---Spectravideo))
-* `-subtype=qc10` (Epson QX-10/QC-10`
+* `-subtype=qc10` (Epson QX-10/QC-10)
 * `-subtype=osborne1` (Osborne 1)
 * `-subtype=kayproii` ([Kaypro II](Platform---Kaypro))
 * `-subtype=mz2500` ([Sharp MZ2500](Platform---Sharp-MZ2500))
