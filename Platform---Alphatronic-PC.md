@@ -8,7 +8,7 @@
 
     zcc +alphatro world.c -create-app
 
-The resulting .rom file can be loaded into mame and run as follows:
+The resulting .rom file can be loaded into MAME and run as follows:
 
     mame64 alphatro -cartridge1 a.rom
 
@@ -40,7 +40,12 @@ Running the VT52/generic console test program:
 ![](images/platform/alphatro_ansivt.png)
 
 
-80 columns on CP/M:
+# Emulator hints
+
+## Xbeaver
+
+## MAME
+
 
 
 
