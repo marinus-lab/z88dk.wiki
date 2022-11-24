@@ -140,7 +140,7 @@ Some hardware specific functions have been adapted to run on both native platorm
 * `-subtype=kayproii` ([Kaypro II](Platform---Kaypro))
 * `-subtype=mz2500` ([Sharp MZ2500](Platform---Sharp-MZ2500))
 * `-subtype=smc777` ([Sony SMC-70/SMC-777](Platform---SMC-777))
-* `-subtype=msx` (MSX for use with MSXDOS)
+* `-subtype=msx` ([MSX](Platform---MSX) for use with MSXDOS)
 * `-subtype=bic` (A5105/BIC)
 * `-subtype=lynx` ([Camputers Lynx](Platform---Camputers-Lynx))
 * `-subtype=x1` ([Sharp X1](Platform---Sharp-X1))
