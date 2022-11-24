@@ -107,7 +107,7 @@ There are a couple of #pragma commands which might be used to cut down the size 
 
 Some hardware specific functions have been adapted to run on both native platorm and generic CP/M environment (the 'gfx' prefix is used for library modules including graphics extensions only).
 
-* `-subtype=alphatro` [Alphatronic PC](Platform---Alphatronic-PC)
+* `-subtype=alphatro` ([Alphatronic PC](Platform---Alphatronic-PC))
 * **-laussie** ([Aussie Byte](Platform---Aussie))
 * **-lcpccpm** ([Amstrad CPC](Platform---Amstrad-CPC))
 * **-lc128cpm**, **-lgfx128**, **-lgfx128hr**, **-lgfx128hr480** ([Commodore 128](Platform---Commodore-128))
