@@ -12,6 +12,17 @@ The resulting .rom file can be loaded into mame and run as follows:
 
     mame64 alphatro -cartridge1 a.rom
 
+
+#### CP/M mode
+
+    zcc  +cpm -lm -create-app -subtype=alphatro -oPROGRAM program.c
+
+The resulting .img file is a RAW disk image, valid for the xbeaver emulator (for unknown reasons it won't run on MAME).
+
+example on how to alter matmos.cfg:
+    board 0xf0 aptflp -geometry 40.2.16.1.256 cpm.img  -geometry 40.2.16.1.256  a.img
+
+
 # Generic console and graphics modes
 
 The Alphatronic PC supports 40 and 80 column modes and the corresponding lores graphical. You can switch modes using `console_ioctl()` with the following mode values:
@@ -28,9 +39,14 @@ Running the VT52/generic console test program:
 ![](images/platform/alphatro_ansivt.png)
 
 
+80 columns on CP/M:
+
+
+
 # Limitations
 
-* Although the machine has 64k RAM, only 16k cartridges can be generated until we can create disc images
+* Although the machine has 64k RAM, only 16k cartridges can be generated
+
 
 # Links
 
