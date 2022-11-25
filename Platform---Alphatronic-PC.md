@@ -56,6 +56,7 @@ Example on how to alter matmos.cfg:
 
 # External tools
 It is possible to use the original IMD tools to manually convert a RAW disk image to a valid IMD file and vice versa.
+
 An MSDOS emulator is required (even a simple wrapper at command line level).
 
     BIN2IMD.COM /2 N=40 SS=256 SM=1-16 DM=4 a.raw a.imd
