@@ -17,7 +17,7 @@ The resulting .rom file can be loaded into MAME and run as follows:
 
     zcc  +cpm -lm -create-app -subtype=alphatro -oPROGRAM program.c
 
-The resulting .imd file is a valid for the both the Xbeaver and MAME emulators.
+The resulting .imd file is a valid disk image for both the Xbeaver and MAME emulators.
 
 
 
