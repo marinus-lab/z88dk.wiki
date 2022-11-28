@@ -49,4 +49,5 @@ vnascom ROM=nassys1.nas RAM=adventure.nas KBD=E1000
 
 http://www.nascomhomepage.com
 
-http://www.myplace.nu/nascom
+https://web.archive.org/web/20060701084848/http://www.myplace.nu/nascom/
+
