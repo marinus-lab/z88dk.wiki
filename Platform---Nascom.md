@@ -5,6 +5,28 @@
 
 The code should work with both NASSYS and T MONITORs, and is located by default at $1000.
 
+## Classic library support (`+nascom`)
+
+* [x] Native console output
+* [x] Native console input
+* [x] ANSI vt100 engine
+* [x] Generic console
+    * [ ] Redefinable font 
+    * [ ] UDG support
+    * [ ] Paper colour
+    * [ ] Ink colour
+    * [ ] Inverse attribute
+    * [ ] Bold attribute
+    * [ ] Underline attribute
+* [x] Lores graphics
+* [ ] Hires graphics
+* [ ] PSG sound
+* [ ] One bit sound
+* [x] Inkey driver
+* [ ] Hardware joystick
+* [ ] File I/O
+* [ ] Interrupts
+* [ ] RS232
 
 # Quick start
 
