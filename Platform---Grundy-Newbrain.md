@@ -4,7 +4,7 @@
 * 32k RAM (default), 24kb ROM
 * Additional 1 line VF display
 
-## Classic library support (+multi8)
+## Classic library support (+newbrain)
 
 * [x] Native console output
 * [x] Native console input
