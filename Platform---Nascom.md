@@ -22,7 +22,7 @@ The code should work with both NASSYS and T MONITORs, and is located by default 
 * [ ] Hires graphics
 * [ ] PSG sound
 * [ ] One bit sound
-* [x] Inkey driver
+* [ ] Inkey driver
 * [ ] Hardware joystick
 * [ ] File I/O
 * [ ] Interrupts
