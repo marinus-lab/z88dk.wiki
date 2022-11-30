@@ -8,6 +8,29 @@ Library extras include the graphics support (160x75).
 
 ![gemini_adva_lr1](https://user-images.githubusercontent.com/10224992/202873172-3b69622b-894a-4d8b-8a3f-cc70d5ec2788.png)
 
+## Classic library support (`+gemini`)
+
+* [x] Native console output
+* [x] Native console input
+* [x] ANSI vt100 engine
+* [x] Generic console
+    * [x] Redefinable font 
+    * [x] UDG support
+    * [ ] Paper colour
+    * [ ] Ink colour
+    * [x] Inverse attribute
+    * [ ] Bold attribute
+    * [ ] Underline attribute
+* [x] Lores graphics
+* [ ] Hires graphics
+* [ ] PSG sound
+* [ ] One bit sound
+* [ ] Inkey driver
+* [ ] Hardware joystick
+* [x] File I/O (CP/M)
+* [ ] Interrupts
+* [ ] RS232
+
 ### Command Line
 
     zcc  +cpm -subtype=gemini -create-app program.c
