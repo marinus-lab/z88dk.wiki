@@ -154,4 +154,4 @@ Keep a copy of the file before closing the emulator.
 
 ### Links
 
-[https://newbrainemu.eu/](newbrainemu.eu) (please register to download)
+[newbrainemu.eu](https://newbrainemu.eu/) (please register to download)
