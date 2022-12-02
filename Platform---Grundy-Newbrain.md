@@ -144,9 +144,14 @@ Then you can use the LOAD command as usual.
 ### Using CP/M
 
 The [CP/M](Platform---CPM) target environment can be extended with Newbrain specific functions simply linking the "nbcpm" library.
-
 Refer to the [library documentation](library/newbrain) for details.
+
+To create a system disk for the MAME emulator the newbrain emulator (v.2.64) can be used:
+
+Launch the emulator in CP/M mode, it will create a temporary file in the "disks" directory named "cpmmaster.dsk".
+Keep a copy of the file before closing the emulator.
 
 
 ### Links
+
 [www.colinappleby.com on archive.org](https://web.archive.org/web/20131005081319/http://www.colinappleby.com/)
