@@ -147,3 +147,6 @@ The [CP/M](Platform---CPM) target environment can be extended with Newbrain spec
 
 Refer to the [library documentation](library/newbrain) for details.
 
+
+### Links
+[www.colinappleby.com on archive.org](https://web.archive.org/web/20131005081319/http://www.colinappleby.com/)
