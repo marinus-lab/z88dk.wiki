@@ -154,4 +154,4 @@ Keep a copy of the file before closing the emulator.
 
 ### Links
 
-[www.colinappleby.com on archive.org](https://web.archive.org/web/20131005081319/http://www.colinappleby.com/)
+[https://newbrainemu.eu/](newbrainemu.eu) (please register to download)
