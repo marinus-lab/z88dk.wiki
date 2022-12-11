@@ -385,6 +385,8 @@ Most of such systems were from Robotron, but some are from different manufacture
 
 ##### BIC A5105
 
+Already supported in CP/M mode, but high-res graphics support would be nice to have.
+
 The "A 5105" mounts a uPD7220 clone, called U82720.  It normally had floppy disks and a CP/M like OS
 
 [A5105 page](http://www.robotrontechnik.de/html/computer/a5105.htm)
@@ -430,8 +432,13 @@ A lot of expansions existed (video boards, I/O stuff, etc..): a possible approac
     PCH-20: 4K of RAM, Tiny BASIC, 32-character by 16-line text display, 64- by 64-pixel graphics.
     PCH-25: 16K of RAM, GFX 64 x 48 (8 colors) / 192 x 128 (4 colors) / 256 x 192 (4 colors)
 
-(the Hino Electronics [CEFUCOM 21](http://www.1000bit.it/scheda.asp?id=1767) looks like a PCH relative)
+The Seiko [MAP-1010](https://geolog.mydns.jp/www.geocities.jp/ahirudanna/zatsubun02.html) and the Hino Electronics [CEFUCOM 21](https://www.old-computers.com/museum/computer.asp?c=1320&st=1) are PCH relatives.
 
+The PCH-25 had some success in France, a few French software titles exist.
+
+[phc25.com web page (French)](http://phc25.com/) with docs, software and an [emulator](http://phc25.com/emulateur.htm)
+
+[KtJ Dragon's page about PHC-25/MAP-1010/CEFUCOM-21 (Japanese)](https://ktjdragon.com/nb/misc/arati_phc25)
 
 ##### MBC-200
 
@@ -444,11 +451,12 @@ CP/M systems w/460x400 graphics capabilities.
 They featured two z80 CPUs, the latter meant for graphics operations.
 
 
-
-
 ### Seiko MAP-1010
 
-[Japanese page about MAP-1010](http://www.geocities.jp/ahirudanna/zatsubun02.html)
+Compatible to the Sanyo PCH-25, see above.
+
+[Ahirudanna's page about MAP-1010 (Japanese)](https://geolog.mydns.jp/www.geocities.jp/ahirudanna/zatsubun02.html)
+
 
 ### Sharp
 
