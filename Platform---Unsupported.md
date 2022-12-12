@@ -426,15 +426,15 @@ A lot of expansions existed (video boards, I/O stuff, etc..): a possible approac
 
 ### Sanyo
 
-##### PHC-10, PHC-20, PCH-25
+##### PHC-10, PHC-20, PHC-25
 
-    PCH-10: (Built-in 1-line LCD screen)
-    PCH-20: 4K of RAM, Tiny BASIC, 32-character by 16-line text display, 64- by 64-pixel graphics.
-    PCH-25: 16K of RAM, GFX 64 x 48 (8 colors) / 192 x 128 (4 colors) / 256 x 192 (4 colors)
+    PHC-10: (Built-in 1-line LCD screen)
+    PHC-20: 4K of RAM, Tiny BASIC, 32-character by 16-line text display, 64- by 64-pixel graphics.
+    PHC-25: 16K of RAM, GFX 64 x 48 (8 colors) / 192 x 128 (4 colors) / 256 x 192 (4 colors)
 
-The Seiko [MAP-1010](https://geolog.mydns.jp/www.geocities.jp/ahirudanna/zatsubun02.html) and the Hino Electronics [CEFUCOM 21](https://www.old-computers.com/museum/computer.asp?c=1320&st=1) are PCH relatives.
+The Seiko [MAP-1010](https://geolog.mydns.jp/www.geocities.jp/ahirudanna/zatsubun02.html) and the Hino Electronics [CEFUCOM 21](https://www.old-computers.com/museum/computer.asp?c=1320&st=1) are PHC relatives.
 
-The PCH-25 had some success in France, a few French software titles exist.
+The PHC-25 had some success in France, a few French software titles exist.
 
 [phc25.com web page (French)](http://phc25.com/) with docs, software and an [emulator](http://phc25.com/emulateur.htm)
 
