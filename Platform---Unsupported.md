@@ -453,7 +453,7 @@ They featured two z80 CPUs, the latter meant for graphics operations.
 
 ### Seiko MAP-1010
 
-Compatible to the Sanyo PCH-25, see above.
+Compatible to the Sanyo PHC-25, see above.
 
 [Ahirudanna's page about MAP-1010 (Japanese)](https://geolog.mydns.jp/www.geocities.jp/ahirudanna/zatsubun02.html)
 
