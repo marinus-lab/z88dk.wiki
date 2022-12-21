@@ -40,7 +40,7 @@ The [new library](https://github.com/z88dk/z88dk/wiki/Introduction) supports a r
 
 This is a quick overview of the tools included in Z88DK.
 
-* **ZCC** is the toolchain's front end. zcc can generate an output binary out of any set of input source files.
+* **[ZCC](Tool---zcc)** is the toolchain's front end. zcc can generate an output binary out of any set of input source files.
 
 * **SCCZ80** is z88dk's native c compiler. sccz80 is derived from small c but has seen much development to the point that it is nearly c89 compliant as well features from later standards.
 
