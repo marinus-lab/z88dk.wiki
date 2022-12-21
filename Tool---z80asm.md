@@ -15,7 +15,7 @@ different sections, to match the target architecture.
 ### ... as assembler
 
 ```
-z80asm [options] file...
+z88dk-z80asm [options] file...
 ```
 
 By default, i.e. without any options, **z80asm** assembles each of the listed 
@@ -25,7 +25,7 @@ summary of all the options when called with the ```-h``` option.
 ### ... as linker
 
 ```
-z80asm -b [options] file...
+z88dk-z80asm -b [options] file...
 ```
 
 When called with the ```-b``` option, **z80asm** links the object files 
@@ -34,7 +34,7 @@ together into a set of binary files.
 ### ... as librarian
 
 ```
-z80asm -xlibrary.lib [options] file...
+z88dk-z80asm -xlibrary.lib [options] file...
 ```
 
 When called with the ```-x``` option, **z80asm** builds a library containing 
