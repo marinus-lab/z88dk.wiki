@@ -62,7 +62,7 @@ _Not all columns are visible. Horizontal scroll to see them._
 [Mikro 80](Platform--Mikro80) | 64x32 |  64x32 | 128x64 | No | No |
 [Mitsubishi Multi8](Platform---Mitsubishi-Multi8)| Yes |  40x25, 80x25 | 640x200 | No | PSG |
 [MSX](Platform---MSX)| 40x24| [24..85x24](Platform---MSX#the-vtansi-console-driver) (Colour) |  256x192| No | 1 bit +PSG | GFXLIB by Rafael de Oliveira Jannone| 
-[Nabu PC](Platform--Nabu)| 32x24 | 32x24 | 256x192 | No | PSG |
+[Nabu PC](Platform---Nabu)| 32x24 | 32x24 | 256x192 | No | PSG |
 [Nascom](Platform---Nascom)| 48x16 | 48x16 - default| 96x48 | (CP/M) | No | | 
 [Grundy Newbrain](Platform---Grundy-Newbrain)| Yes | No | No* | (CP/M) | No | * could work on expanded systems in non-standard mode, via [stream functions](Platform---Grundy-Newbrain#newbrain-specific-functions) | 
 [Nichibutsu My Vision](Platform---Nichibutsu-My-Vision) | No |  32x24 | 256x192 | No | PSG |
