@@ -42,6 +42,46 @@ RST $08
 DEFW expression
 ```
 
+### CU.WAIT ver, hor
+
+Calls the **z80n** copper unit, see [Copper unit](https://wiki.specnext.dev/Copper).
+
+Encoded as: (big-endian)
+
+    0x8000 + (hor << 9) + ver
+
+where:
+
+    0 <= ver <= 311, 0 <= hor <= 55
+
+### CU.MOVE reg, val
+
+Calls the **z80n** copper unit, see [Copper unit](https://wiki.specnext.dev/Copper).
+
+Encoded as: (big-endian)
+
+    (reg << 8) + val
+
+where:
+
+    0 <= reg <= 127, 0 <= val <= 255
+
+### CU.STOP
+
+Calls the **z80n** copper unit, see [Copper unit](https://wiki.specnext.dev/Copper).
+
+Encoded as:
+
+    0xFFFF
+
+### CU.NOP
+
+Calls the **z80n** copper unit, see [Copper unit](https://wiki.specnext.dev/Copper).
+
+Encoded as:
+
+    0x0000
+
 ### DEFB|DB|DEFM|DM|BYTE expression|"string"[,...]
 
 Stores a sequence of bytes at the current location. 
@@ -169,6 +209,34 @@ Example:
     v4    DS.Q 1          ; v4 = $4008
   }
 ```
+
+### DMA.WR0
+
+Calls the **z80n** DMA unit. See [DMA unit](https://wiki.specnext.dev/DMA).
+
+### DMA.WR1
+
+Calls the **z80n** DMA unit. See [DMA unit](https://wiki.specnext.dev/DMA).
+
+### DMA.WR2
+
+Calls the **z80n** DMA unit. See [DMA unit](https://wiki.specnext.dev/DMA).
+
+### DMA.WR3
+
+Calls the **z80n** DMA unit. See [DMA unit](https://wiki.specnext.dev/DMA).
+
+### DMA.WR4
+
+Calls the **z80n** DMA unit. See [DMA unit](https://wiki.specnext.dev/DMA).
+
+### DMA.WR5
+
+Calls the **z80n** DMA unit. See [DMA unit](https://wiki.specnext.dev/DMA).
+
+### DMA.WR6|DMA.CMD
+
+Calls the **z80n** DMA unit. See [DMA unit](https://wiki.specnext.dev/DMA).
 
 ### EXTERN|XREF|LIB name,...
 
