@@ -440,6 +440,15 @@ The PHC-25 had some success in France, a few French software titles exist.
 
 [KtJ Dragon's page about PHC-25/MAP-1010/CEFUCOM-21 (Japanese)](https://ktjdragon.com/nb/misc/arati_phc25)
 
+Status as of December 2022:
+
+_We have a placeholder already as a GitHub issue and even a very little bit of code written already._
+
+https://github.com/z88dk/z88dk/issues/836
+
+_The problem is that apparently the only known way to pass machine code to the PHC-25 is via a DATA READ/POKE loop in a BASIC program (as on the [ABC80](https://github.com/z88dk/z88dk/wiki/Platform---Luxor-ABC80))._
+
+
 ##### MBC-200
 
 Weird dual Z80 CPU system.
