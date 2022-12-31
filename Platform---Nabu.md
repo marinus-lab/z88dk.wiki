@@ -26,16 +26,18 @@
 * [ ] Inkey driver
 * [ ] Hardware joystick
 * [ ] File I/O
-* [ ] Interrupts
+* [x] Interrupts
 * [ ] RS232
 
 _This target is still being brought up_
+
+Code is shared between the native target and CP/M subtype.
 
 # Compilation
 
     zcc +nabu world.c -create-app
 
-A .nabu file will be generated which can be transferred using the Nabu internet gateway.
+A .nabu file will be generated which can be transferred using the Nabu internet gateway. The stack location defaults to `$1400` but can be adjusted using `-pragma-define:REGISTER_SP=nnnn`.
 
 # CP/M target
 
