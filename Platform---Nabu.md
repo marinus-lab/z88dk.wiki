@@ -1,10 +1,10 @@
 # Machine Specifications
 
-* CPU: Z80 @ 3.5Mhz
-* VDP: TMS9918, 16k VRAM
+* CPU: Z80 @ 3.57Mhz
+* VDP: TMS99x8, 16k VRAM
 * PSG: AY-3-8910
 * RAM: 64k
-* ROM: 2/4k IPL
+* ROM: 4k/8k IPL
 
 ## Classic library support (`+nabu`)
 
@@ -31,13 +31,13 @@
 
 _This target is still being brought up_
 
-Code is shared between the native target and CP/M subtype.
+Code is shared between the native target and CP/M subtype. Both versions are working correctly.
 
 # Compilation
 
     zcc +nabu world.c -create-app
 
-A .nabu file will be generated which can be transferred using the Nabu internet gateway. The stack location defaults to `$1400` but can be adjusted using `-pragma-define:REGISTER_SP=nnnn`.
+A .nabu file will be generated which can be transferred using a Nabu internet gateway. The stack location defaults to `$1400` but can be adjusted using `-pragma-define:REGISTER_SP=nnnn`.
 
 # CP/M target
 
@@ -49,6 +49,13 @@ To start Mame in CP/M mode:
 
      mame -window nabupc -option1 fdc -flop1 ~/leo1.img -bios ver14 -flop2 ~/z88dk/a.img
 
+To start Mame in non-CP/M mode and use a gateway:
+
+     mame -window nabupc -hcca null_modem -bitb socket.127.0.0.1:5816
+
+This has been successfully tested using [NabuNetworkEmulator](https://github.com/GryBsh/NabuNetworkEmulator)
+
+
 # Support 
 
 The VDP used by the NabuPC the same as the one in the MSX, as such many MSX examples will work. 
@@ -59,3 +66,4 @@ The WYZ and VT2 PSG engines are supported by this target.
 # Links
 
 * [Resources](https://nabu.ca)
+* [Nabu Mame Thread](https://forum.vcfed.org/index.php?threads/nabu-pc-emulation-under-mame.1241092/) - details on usage of Mame
