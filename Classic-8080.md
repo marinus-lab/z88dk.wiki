@@ -60,7 +60,7 @@ The following features from `<stdio.h>` are not available in the 8080/5 library:
 
 The following features from `<stdlib.h>`are not available in the 8080/5 library:
 
-* z88dk extensions: `inp`, `outp`, `extract_bits`
+* z88dk extension: `extract_bits`
 
 ### `<math.h>`
 
