@@ -13,6 +13,7 @@ The following targets support interrupt based playing:
 - Nichibutsu My Vision
 - Bandaivision SV8000 (untested)
 - PC88
+- Nabu
 
 The following are busy loop only:
 
