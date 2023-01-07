@@ -9,6 +9,7 @@ The TMS9918a/TMS9928a VDP chip is used by the following targets supported by z88
 * [LM-80C](Platform--LM80C)
 * [Memotech MTX](Platform---Memotech-MTX)
 * [MSX](Platform---MSX)
+* [Nabu](Platform---Nabu)
 * [Nichibutsu My Vision](Platform---Nichibutsu-My-Vision)
 * [Sega Master System](Platform---SMS)
 * [Spectravideo](Platform---Spectravideo)
