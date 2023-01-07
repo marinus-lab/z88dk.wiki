@@ -58,7 +58,7 @@ This has been successfully tested using [NabuNetworkEmulator](https://github.com
 
 # Support 
 
-The VDP used by the NabuPC the same as the one in the MSX, as such many MSX examples will work. 
+The NabuPC uses a [TMS99x8](Classic-TMS9918) and such, many MSX examples will work.
 
 The WYZ and VT2 PSG engines are supported by this target.
 
