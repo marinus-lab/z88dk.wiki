@@ -20,7 +20,7 @@
 * [ ] Inkey driver
 * [x] Hardware joystick
 * [x] File I/O
-* [ ] Interrupts
+* [x] Interrupts
 * [x] RS232
 
 _Warning: When running with the firmware enabled, the CPC reserves 40% of the register set for its own usage. z88dk installs handlers to allow compiled code to utilise all registers. This is essential when writing code that intends to be performant when using long, long long and floating point datatypes. Additionally, some sccz80 generated code will use the alternate register set._
