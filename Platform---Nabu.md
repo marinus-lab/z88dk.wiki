@@ -43,6 +43,7 @@ A .nabu file will be generated which can be transferred using a Nabu internet ga
 
 The Nabu can also run as a CP/M machine, and configuration is available by compiling with: `zcc +cpm -subtype=nabu -create-app`. With this configuration a raw disc image suitable for usage in mame is generated.
 
+
 # Mame usage
 
 To start Mame in CP/M mode:
@@ -62,6 +63,9 @@ The NabuPC uses a [TMS99x8](Classic-TMS9918) and such, many MSX examples will wo
 
 The WYZ and VT2 PSG engines are supported by this target.
 
+## Retronet
+
+The retronet functionality is available in `<arch/nabu/retronet.h>`, low-level HCCA access is available in `<arch/nabu/hcca.h>`. Access to the HCCA port is driven by interrupts.
 
 # Links
 
