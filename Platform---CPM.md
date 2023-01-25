@@ -51,19 +51,23 @@ By default, z88dk will generate code suitable for running on a z80 based machine
 
 	zcc +cpm -clib=8080 -lm -lndos -o adventure.com adv_a.c
 
+Alternatively for an 8085 machine:
+
+	zcc +cpm -clib=8085 -lm -lndos -o adventure.com adv_a.c
+
 ## Creating a disc
 
 appmake supports creating a number of CP/M disc formats that can be used directly by emulators or easily converted using 3rd party tools. Many of these can be produced as part of the compilation step using the `-subtype=XXXX -create-app` options.
 
 To create a disc image with a binary, you can use the following command:
 
-     appmake +cpmdisk -f [format] -b [binary file]
+     z88dk-appmake +cpmdisk -f [format] -b [binary file]
 
 The file will be created on disc with a .COM extension.
 
 The supported formats are displayed by specifying the `-h` option:
 
-     appmake +cpmdisk -h
+     z88dk-appmake +cpmdisk -h
 
 
 
@@ -143,6 +147,7 @@ Some hardware specific functions have been adapted to run on both native platorm
 * `-subtype=msx` (MSX for use with MSXDOS, the [MSX](Platform---MSX) specific target is generally preferrable)
 * `-subtype=bic` (A5105/BIC)
 * `-subtype=lynx` ([Camputers Lynx](Platform---Camputers-Lynx))
+* `-subtype=nabu`, `-subtype=nabubdos` ([NabuPC](Platform---Nabu))
 * `-subtype=x1` ([Sharp X1](Platform---Sharp-X1))
 * `-subtype=z80pack` Z80pack emulator floppy format
 
