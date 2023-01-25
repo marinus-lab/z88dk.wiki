@@ -41,8 +41,15 @@ A .nabu file will be generated which can be transferred using a Nabu internet ga
 
 # CP/M target
 
+## Hardware takeover (`-subtype=nabu`)
+
 The Nabu can also run as a CP/M machine, and configuration is available by compiling with: `zcc +cpm -subtype=nabu -create-app`. With this configuration a raw disc image suitable for usage in mame is generated.
 
+The disc based CP/M has a few issues in the BDOS which can cause odd effects when the BDOS is used to read the keyboard and z88dk graphics are being used. To mitigate this, this compilation mode reads the keyboard hardware directly and bypasses the bdos.
+
+## Cooperating with BDOS (`-subtype=nabubdos`)
+
+Compiling with this flag uses the BDOS for reading the keyboard which enables the hotkeys for handling 80 column screens by switching the display file.
 
 # Mame usage
 
