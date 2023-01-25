@@ -18,7 +18,7 @@ To specify command line options (which are picked up main in the `argc` and `arg
 
 ## CPU Features
 
-Ticks supports emulating the z80 (default), 8080 (-m8080), 8085 (-m8085), z180 (-mz180), ZX Next z80 extensions (-mz80-zxn) and Rabbit processors (-mr2k), reporting accurate timing information for each target. _Note:_ Not all Rabbit instructions are emulated.
+Ticks supports emulating the z80 (default), 8080 (`-m8080`), 8085 (`-m8085`), gbz80 (`-gbz80`), z180 (`-mz180`), ZX Next z80 extensions (`-mz80-zxn`) and Rabbit processors (`-mr2k`), reporting accurate timing information for each target. _Note:_ Not all Rabbit instructions are emulated.
 
 When emulating the ZX Next cpu, ZX Next style MMU paging is available.
 
@@ -51,3 +51,8 @@ Will show the number of clock cycles spent at each address.
 ## Stdio and File I/O
 
 Ticks provides a full stdio that will output to the console, alongside this, file I/O is supported as well.
+
+## Hardware emulation
+
+* Ticks provides an ACIA emulation that is accessed using ports 0x80 (Ctrl/status) and 0x81 (in/out) that can be used to simulate the serial port on an RC2014 board.
+* An emulated AM9511 maths co-processor is available on ports 0x42 and 0x43
