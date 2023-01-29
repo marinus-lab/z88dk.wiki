@@ -95,7 +95,7 @@ More details on the library can be found within the [repository](https://github.
 ## Machine specific libraries
 
 * `-lz88_math -fp-mode=z88` 6 bytes. 8 bit exponent, 32 bit mantissa. Cambridge z88
-* `-lmz` 6 bytes. 8 bit exponent, 32 bit mantissa. ZX Spectrum, ZX81 
+* `-lmzx` 6 bytes. 8 bit exponent, 32 bit mantissa. ZX Spectrum, ZX81 
 * `-lcpc_math` 6 bytes. 8 bit exponent, 32 bit mantissa. Amstrad CPC
 * `--math-mbf32`, as noted above. Various Microsoft BASIC machines.
 
