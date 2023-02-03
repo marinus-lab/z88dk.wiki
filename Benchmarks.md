@@ -23,7 +23,7 @@ IAR's last z80 compiler running under windows. Although it's not currently liste
 
 ## SDCC
 
-sdcc 4.2.0 (Linux)
+sdcc 4.2.0 r13131 (Linux)
 sdcc is a current open source C cross compiler targeting several small CPUs including the z80. Its primary feature is that it supports a large subset of modern C standards (C89, C99, C11, C23).<br>In these tests the new register based calling convention `__sdcccall(1)` is enabled.
 
 ## Z88DK/SCCZ80_CLASSIC
@@ -54,9 +54,9 @@ The work is to create binary trees - composed only of tree nodes all the way dow
 | Hitech-C Z80 v7.80 |	4247	| 240,336,355	| 60.09 sec       |
 | IAR Z80 V4.06A     |	4525	| 7,358,336,547	| 30 min 40 sec   |
 | SDCC	             |  7158	| 188,126,191	| 47.03 sec       |
-| Z88DK/SCCZ80_CLASSIC|	2924    | 153,408,086	| 38.52 sec       |
+| Z88DK/SCCZ80_CLASSIC|	3800    | 145,563,150	| __36.39 sec__   |
 | Z88DK/SCCZ80_NEW  |	2711	| 6,582,763,903	| 27 min 25 sec   |
-| Z88DK/SDCC_CLASSIC|   2978	| 150,508,687	| __37.63 sec__   |
+| Z88DK/SDCC_CLASSIC|   3536	| 150,118,736	| 37.52 sec       |
 | Z88DK/SDCC_NEW    | __2689__	| 6,576,349,618	| 27 min 24 sec   |
 
 Notes:
@@ -94,7 +94,7 @@ The fannkuch benchmark is defined by programs in Performing Lisp Analysis of the
 | Hitech-C Z80 v7.80 |	__868__	| 51,982,515	| __12.99 sec__   |
 | IAR Z80 V4.06A     |	1347	| 56,708,022	| 14.18 sec       |
 | SDCC	             |  962	| 57,325,388	| 14.33 sec       |
-| Z88DK/SCCZ80_CLASSIC|	1178	| 77,386,481	| 19.34 sec       |
+| Z88DK/SCCZ80_CLASSIC|	1763	| 75,381,296	| 18.84 sec       |
 | Z88DK/SCCZ80_NEW  |	957	| 77,386,481	| 19.35 sec       |
 | Z88DK/SDCC_CLASSIC|   1304	| 59,756,269	| 14.94 sec       |
 | Z88DK/SDCC_NEW    |   1070	| 56,090,095	| 14.02 sec       |
