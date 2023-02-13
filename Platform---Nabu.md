@@ -49,7 +49,7 @@ The disc based CP/M has a few issues in the BDOS which can cause odd effects whe
 
 ## Cooperating with BDOS (`-subtype=nabubdos`)
 
-Compiling with this flag uses the BDOS for reading the keyboard which enables the hotkeys for handling 80 column screens by switching the display file.
+Should you wish to compile generically for CP/M but create a Nabu disc, use the `-subtype=nabubdos` option. With this option no Nabu hardware extensions are available out of the box. In particular, the HCCA, VDP and Keyboard interrupts are not hooked.
 
 # Mame usage
 
