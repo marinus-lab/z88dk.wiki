@@ -37,7 +37,7 @@ Code is shared between the native target and CP/M subtype. Both versions are wor
 
     zcc +nabu world.c -create-app
 
-A .nabu file will be generated which can be transferred using a Nabu internet gateway. The stack location defaults to `$1400` but can be adjusted using `-pragma-define:REGISTER_SP=nnnn`.
+A .nabu file will be generated which can be transferred using a Nabu internet gateway. The stack location defaults to `$ff00` but can be adjusted using `-pragma-define:REGISTER_SP=nnnn`.
 
 # CP/M target
 
