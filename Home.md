@@ -64,7 +64,7 @@ This is a quick overview of the tools included in Z88DK.
 
 * **Z88DK-ZX0** and **Z88DK-ZX7** are PC side data compression tools with companion decompression functions in the z80 library.
 
-* **Z88DK-ZX0** and **Z88DK-ZX7** are  PC-side decompressor counterparts to the z88dk-zx0 and z88dk-zx7.
+* **Z88DK-DZX0** and **Z88DK-DZX7** are  PC-side decompressor counterparts to the z88dk-zx0 and z88dk-zx7.
 
 These tools are not normally directly invoked by the user:
 
