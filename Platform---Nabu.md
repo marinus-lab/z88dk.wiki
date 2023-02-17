@@ -43,13 +43,11 @@ A .nabu file will be generated which can be transferred using a Nabu internet ga
 
 The Nabu can also run as a CP/M machine, and configuration is available by compiling with: `zcc +cpm -subtype=nabu -create-app`. With this configuration a raw disc image suitable for usage in mame is generated.
 
-The disc based CP/M has a few issues in the BDOS which can cause odd effects when the BDOS is used to read the keyboard and z88dk graphics are being used. To mitigate this, this link the library `-lnabu_int` which takes over the interrupts and rectifies this behaviour. 
+The disc based CP/M has a few issues in the BDOS which can cause odd effects when the BDOS is used to read the keyboard and z88dk graphics are being used. To mitigate this, link the library `-lnabu_int` which takes over the interrupts and rectifies this behaviour. 
 
 ## Harddrive image (`-subtype=naburn`)
 
-Should you wish to compile generically for CP/M but create a disc image suitable for use with Cloud CP/M, use the `-subtype=naburn` option.
-
-Cloud CP/M fixes the issues with the floppy based CP/M so there's no need to use the `nabu_int` library 
+Cloud CP/M fixes the issues found in the floppy based CP/M so the `nabu_int` library isn't used. However it doesn't seem to support mounting floppy disc images. To create a disc image suitable for use with Cloud CP/M, use the `-subtype=naburn` option.
 
 
 # Mame usage
