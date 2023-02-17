@@ -39,23 +39,22 @@ A .nabu file will be generated which can be transferred using a Nabu internet ga
 
 # CP/M target
 
-## Hardware takeover (`-subtype=nabu`)
+## Floppy disc image (`-subtype=nabu`)
 
 The Nabu can also run as a CP/M machine, and configuration is available by compiling with: `zcc +cpm -subtype=nabu -create-app`. With this configuration a raw disc image suitable for usage in mame is generated.
 
-The disc based CP/M has a few issues in the BDOS which can cause odd effects when the BDOS is used to read the keyboard and z88dk graphics are being used. To mitigate this, this compilation mode reads the keyboard hardware directly and bypasses the bdos.
+The disc based CP/M has a few issues in the BDOS which can cause odd effects when the BDOS is used to read the keyboard and z88dk graphics are being used. To mitigate this, this link the library `-lnabu_int` which takes over the interrupts and rectifies this behaviour. 
 
-## Cooperating with BDOS (`-subtype=nabubdos`)
+## Harddrive image (`-subtype=naburn`)
 
-Should you wish to compile generically for CP/M but create a Nabu disc, use the `-subtype=nabubdos` option. With this option no Nabu hardware extensions are available out of the box. In particular, the HCCA, VDP and Keyboard interrupts are not hooked.
+Should you wish to compile generically for CP/M but create a disc image suitable for use with Cloud CP/M, use the `-subtype=naburn` option.
 
-## Cooperating with BDOS (`-subtype=naburn`)
+Cloud CP/M fixes the issues with the floppy based CP/M so there's no need to use the `nabu_int` library 
 
-Should you wish to compile generically for CP/M but create a disc image suitable for use with Cloud CP/M, use the `-subtype=naburn` option. With this option no Nabu hardware extensions are available out of the box. In particular, the HCCA, VDP and Keyboard interrupts are not hooked.
 
 # Mame usage
 
-To start Mame in CP/M mode:
+To start Mame in floppy based CP/M mode:
 
      mame -window nabupc -option1 fdc -flop1 ~/leo1.img -bios ver14 -flop2 ~/z88dk/a.img
 
@@ -74,7 +73,7 @@ The WYZ and VT2 PSG engines are supported by this target.
 
 ## Retronet
 
-The retronet functionality is available in `<arch/nabu/retronet.h>`, low-level HCCA access is available in `<arch/nabu/hcca.h>`. Access to the HCCA port is driven by interrupts.
+The retronet functionality is available in `<arch/nabu/retronet.h>`, low-level HCCA access is available in `<arch/nabu/hcca.h>`. Access to the HCCA port is driven by interrupts and is available by default in the `+nabu` target.
 
 # Links
 
