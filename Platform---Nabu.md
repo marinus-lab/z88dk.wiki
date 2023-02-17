@@ -49,6 +49,10 @@ The disc based CP/M has a few issues in the BDOS which can cause odd effects whe
 
 Should you wish to compile generically for CP/M but create a Nabu disc, use the `-subtype=nabubdos` option. With this option no Nabu hardware extensions are available out of the box. In particular, the HCCA, VDP and Keyboard interrupts are not hooked.
 
+## Cooperating with BDOS (`-subtype=naburn`)
+
+Should you wish to compile generically for CP/M but create a disc image suitable for use with Cloud CP/M, use the `-subtype=naburn` option. With this option no Nabu hardware extensions are available out of the box. In particular, the HCCA, VDP and Keyboard interrupts are not hooked.
+
 # Mame usage
 
 To start Mame in CP/M mode:
