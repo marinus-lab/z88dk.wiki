@@ -29,8 +29,6 @@
 * [x] Interrupts
 * [ ] RS232
 
-_This target is still being brought up_
-
 Code is shared between the native target and CP/M subtype. Both versions are working correctly.
 
 # Compilation
