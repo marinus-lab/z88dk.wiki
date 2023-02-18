@@ -27,7 +27,7 @@ sccz80 makes no assumptions about registers that need to be preserved, however t
       #endasm
     }
 
-passing two 8-bit values share a 16-bit stack location.
+passing two 8-bit values share a 16-bit stack location (zsdcc).
 
     void myfunc(char x, char y) __stdc
     {
