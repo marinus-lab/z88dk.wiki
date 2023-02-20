@@ -356,6 +356,8 @@ Assemble a group of code at the current position, but resolve all the addresses
 as if `ORG expression` had been called. Allows code to be stored at an address 
 and to be copied by the runtime to another address.
 
+`PHASE` is only applied at assembly time. The linker has no knowledge about `PHASE`.
+
 ### PUBLIC|XDEF|XLIB name,...
 
 Declares symbols as exported from the current module. These symbols are 
