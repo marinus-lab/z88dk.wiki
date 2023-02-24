@@ -233,7 +233,7 @@ char  *background;
 
 background=malloc( 4 + (width/8+1) * (height) );
 sprintf(background, "%c%c",width,height);
-bksave(x,y,back);
+bksave(x,y,background);
 ```
 
 ## `void bkrestore(void *sprite)`
