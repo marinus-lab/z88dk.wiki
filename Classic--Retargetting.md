@@ -27,6 +27,8 @@ Again, it's easiest just to copy the file from a similar target and adjust memor
 
 `int fputc_cons_native(char c)` is the function that will output a character to the display device. The file should be located in `{z88dk}/libsrc/target/[machineid]/stdio/fputc_cons_native.asm`. Typically this routine will consist of a call to the machine's firmware.
 
+_Note_ although the function is named `fputc_cons_native`, both library and user code call the function named `fputc_cons`. The crt0 (via `lib/crt/classic/crt_runtime_selection.asm`) sets up an alias `fputc_cons=fputc_cons_native` should printing by the firmware be the desired output.
+
 Once you've got the function it's time to create a library file. The contents of a library file are (by convention) defined in `{z88dk}/libsrc/machineid.lst`. The minimal contents of that file would be:
 
     target/[machineid]/stdio/fputc_cons_native
@@ -51,7 +53,7 @@ TOCREATE += $(call check_target,machine,machine_clib.lib)
 The classic library does not disturb the iy register, however it will use the ix register. As a result if your machine requires that ix is preserved then the last line of the rule should look like this:
 
 ```
-        TARGET=[machineid] TYPE=ixiy $(LIBLINKER) --IXIY -DSTANDARDESCAPECHARS -DFOR[machineid] -x$(OUTPUT_DIRECTORY)/[machineid]_clib @$(LISTFILE_DIRECTORY)/[machineid].lst
+        TARGET=[machineid] TYPE=ixiy $(LIBLINKER) -IXIY -DSTANDARDESCAPECHARS -DFOR[machineid] -x$(OUTPUT_DIRECTORY)/[machineid]_clib @$(LISTFILE_DIRECTORY)/[machineid].lst
 ```
 
 This will force the library to be assembled in such way that where ix is used in a source file, it will be replaced with iy in the resulting binary.
