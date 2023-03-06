@@ -24,7 +24,10 @@
     * [x] Underline attribute
 * [ ] Lores graphics
 * [x] Hires graphics
-* [x] PSG sound (etracker player available)
+* [x] PSG sound 
+    * [x] ETracker (SAA tracker)
+    * [x] WYZ Player (via AY8192 emulation)
+    * [ ] Vortex tracker
 * [x] One bit sound
 * [x] Inkey driver
 * [x] Hardware joystick
