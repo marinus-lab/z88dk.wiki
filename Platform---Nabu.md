@@ -22,6 +22,8 @@
 * [ ] Lores graphics
 * [x] Hires graphics
 * [x] PSG sound
+    * [x] WYZ Player
+    * [x] Vortex tracker
 * [ ] One bit sound
 * [ ] Inkey driver
 * [x] Hardware joystick
