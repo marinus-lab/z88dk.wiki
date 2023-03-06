@@ -32,6 +32,8 @@ The Japanese series of PC-6001 computers includes the following systems:
 * [x] Lores graphics
 * [x] Hires graphics
 * [x] PSG sound
+    * [x] WYZ Player
+    * [ ] Vortex tracker
 * [ ] One bit sound
 * [x] Inkey driver
 * [x] Hardware joystick
