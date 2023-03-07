@@ -19,7 +19,7 @@
     * [x] WYZ Player
     * [x] Vortex tracker
 * [ ] One bit sound
-* [ ] Inkey driver
+* [x] Inkey driver
 * [x] Hardware joystick
 * [x] File I/O
 * [x] Interrupts
