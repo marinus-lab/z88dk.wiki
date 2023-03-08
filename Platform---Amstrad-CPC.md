@@ -178,16 +178,16 @@ Failure to do so *will* result in crashes and other multicolour screen effects.
 
 ## Interrupt handling
 
-Due to issues coexisting with the firmware, there is a choice when it comes to handling interrupts:
+There are two options for installing an interrupt manager:
 
-1. (default) The firmware interrupt handler is invoked
-2. The firmware interrupt handler isn't invoked (`-pragma-define:CRT_DISABLE_FIRMWARE_ISR=1`)
+1. (default) The firmware interrupt manager is invoked
+2. The firmware interrupt manager isn't invoked (`-pragma-define:CRT_DISABLE_FIRMWARE_ISR=1`)
 
-The firmware interrupt handler amongst other things scans the keyboard, so if it is not enabled the zcc option `--hardware-keyboard` should be provided which reads the keyboard without calling the firmware.
+The firmware interrupt manager amongst other things scans the keyboard, so if it is not enabled the zcc option `--hardware-keyboard` should be provided which reads the keyboard hardware directly.
 
-It is still possible to call firmware routines when the firmware interrupt handler is disabled, however interrupts will be skipped.
+Note, when calling the firmware, interrupts will be missed _regardless_ of which manager is used.
 
-z88dk offers two available interrupt handlers: `cpc_add_vsync_isr()` (aliased to `add_raster_int()`) which is called at 50Hz and `cpc_add_fast_isr()` which is called at 300Hz. 
+z88dk offers two available ISR frequencies: `cpc_add_vsync_isr()` (aliased to `add_raster_int()`) which is called at 50Hz and `cpc_add_fast_isr()` which is called at 300Hz. 
 
 ## 128k program generation
 
