@@ -187,9 +187,7 @@ The firmware interrupt handler amongst other things scans the keyboard, so if it
 
 It is still possible to call firmware routines when the firmware interrupt handler is disabled, however interrupts will be skipped.
 
-z88dk offers two available interrupt handlers: `add_raster_int()` which is called at 50Hz and `cpc_add_fast_isr()` which is called at 300Hz. When the firmware interrupt handler is enabled the 50Hz timing is best effort.
-
-_For games, it's recommended that the following options are used: `--hardware-keyboard -pragma-define:CRT_DISABLE_FIRMWARE_ISR=1`_
+z88dk offers two available interrupt handlers: `cpc_add_vsync_isr()` (aliased to `add_raster_int()`) which is called at 50Hz and `cpc_add_fast_isr()` which is called at 300Hz. 
 
 ## 128k program generation
 
