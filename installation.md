@@ -171,7 +171,7 @@ More details can found in `.travis.yml` which defines the required packages for 
 
 ## MacOS X
 
-The MacOS X build contains prebuilt binaries to simplify installation. Download the latest package and unzip to a directory:
+The MacOS X build contains prebuilt binaries to simplify installation - the oldest supported version is 10.10 (Yosemite). Download the latest package and unzip to a directory:
 
     curl -O http://nightly.z88dk.org/z88dk-osx-latest.zip
     unzip z88dk-osx-latest.zip
