@@ -19,7 +19,7 @@
     * [x] WYZ Player
     * [x] Vortex tracker
 * [ ] One bit sound
-* [ ] Inkey driver
+* [x] Inkey driver
 * [x] Hardware joystick
 * [x] File I/O
 * [x] Interrupts
@@ -33,17 +33,15 @@ To create a disk image:
 
     zcc +cpc -lcpcfs -lm -subtype=dsk -create-app -o program program.c
 
-To create a CP/M disk image:
-
-    zcc +cpm -subtype=cpc -create-app -lm -o program program.c
-
 To create a tape file:
 
     zcc +cpc -lndos -lm -subtype=wav -create-app -o program program.c
 
+Adding `-subtype=fastwav` can shorten the loading time by producing a non standard audio format.
 
-'-subtype=fastwav' can shorten the loading time by producing a non standard audio format.
+A CP/M target is also available for the CPC. To create a CP/M disk image:
 
+    zcc +cpm -subtype=cpc -create-app -lm -o program program.c
 
 ## Loading programs
 
@@ -178,6 +176,20 @@ defw call_address
 
 Failure to do so *will* result in crashes and other multicolour screen effects.
 
+## Interrupt handling
+
+Due to issues coexisting with the firmware, there is a choice when it comes to handling interrupts:
+
+1. (default) The firmware interrupt handler is invoked
+2. The firmware interrupt handler isn't invoked (`-pragma-define:CRT_DISABLE_FIRMWARE_ISR=1`)
+
+The firmware interrupt handler amongst other things scans the keyboard, so if it is not enabled the zcc option `--hardware-keyboard` should be provided which reads the keyboard without calling the firmware.
+
+It is still possible to call firmware routines when the firmware interrupt handler is disabled, however interrupts will be skipped.
+
+z88dk offers two available interrupt handlers: `add_raster_int()` which is called at 50Hz and `cpc_add_fast_isr()` which is called at 300Hz. When the firmware interrupt handler is enabled the 50Hz timing is best effort.
+
+_For games, it's recommended that the following options are used: `--hardware-keyboard -pragma-define:CRT_DISABLE_FIRMWARE_ISR=1`_
 
 # Tricks using the WinAPE emulator
 
