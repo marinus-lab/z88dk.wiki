@@ -191,6 +191,23 @@ z88dk offers two available interrupt handlers: `add_raster_int()` which is calle
 
 _For games, it's recommended that the following options are used: `--hardware-keyboard -pragma-define:CRT_DISABLE_FIRMWARE_ISR=1`_
 
+## 128k program generation
+
+The +cpc supports using the 128k banks for either code or data. When placing code, there is an assumed split of the memory space. If we take the default configuration where z88dk compiles to address `$1200`:
+
+```
+0000 - 1fff = common page - contains library support routines
+4000 - 7fff = banks are paged in here
+```
+
+To place functions into banks, you should use the #pragma bank NN directive, where NN is a decimal number between 0 and 7.
+
+Take care when placing data/code into banks - some of the banks are already used in the regular address space.
+
+z88dk supports generating banked applications in both cas and dsk formats.
+
+Due to technical reasons, the loader is always present within the crt0 (even when it is inert), to remove this code if you are tight for space add the option: `-pragma-define:CRT_DISABLELOADER=1`
+
 # Tricks using the WinAPE emulator
 
 When using the WinAPE Amstrad CPC emulator, if the opcode 0xED, 0xFF is executed, then it activates a Breakpoint and show the debugger.
