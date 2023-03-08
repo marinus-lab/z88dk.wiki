@@ -73,7 +73,7 @@ Some environment variables will have to be defined.  On Windows 8, this can be d
 | ZCCCFG   | {z88dk}\lib\config |
 
 
-Finally, add ";{z88dk}\bin" to Path.
+Finally, add ";{z88dk}\bin" to Path for 64 bit windows, or ";{z88dk}\bin" for 32 bit windows.
 
 In the above "{z88dk}" is the full path to the z88dk directory created.
 
@@ -171,7 +171,7 @@ More details can found in `.travis.yml` which defines the required packages for 
 
 ## MacOS X
 
-The MacOS X build contains prebuilt binaries to simplify installation. Download the latest package and unzip to a directory:
+The MacOS X build contains prebuilt binaries to simplify installation - the oldest supported version is 10.10 (Yosemite). Download the latest package and unzip to a directory:
 
     curl -O http://nightly.z88dk.org/z88dk-osx-latest.zip
     unzip z88dk-osx-latest.zip
