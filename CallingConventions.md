@@ -10,8 +10,8 @@ z88dk supports the following calling conventions:
 
 |  Decorator|Stack cleanup  | Description|
 |--|--|--|
-|`__smallc`  | Caller  | The default calling convention used by sccz80. The parameters are pushed onto the stack from left to right. For sccz80, a char is pushed onto the stack as word. **Note** A bug in zsdcc means that chars are pushed as a single byte when accessing `__smallc` functions. Return values are in hl, or dehl. |
-|`__stdc` | Caller | The parameters are pushed in reverse order (from right to left). A char is pushed onto the stack as word. Return values are in hl or dehl.|
+|`__smallc`  | Caller  | The default calling convention used by sccz80. The parameters are pushed onto the stack from left to right. For sccz80, a char is pushed onto the stack as word. Return values are in hl, or dehl. |
+|`__stdc` | Caller | The parameters are pushed in reverse order (from right to left). A char is pushed onto the stack as word. Return values are in hl or dehl. Supported only by sccz80|
 |`__z88dk_sdccdecl` | Caller | The default convention for zsdcc. The parameters are pushed onto the stack from right to left. A char is pushed onto the stack as a single byte. Return values are held in l, hl, or dehl.|
 
 ### Calling convention modifiers
