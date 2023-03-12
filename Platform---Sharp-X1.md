@@ -25,6 +25,11 @@ This machine can run software natively (`+x1`), via CP/M (`+cpm -subtype=x1`) an
 * [ ] Lores graphics 
 * [x] Hires graphics (320x200 + 640x200)
 * [x] PSG sound
+    * [ ] ETracker (SAA tracker)
+    * [ ] PSG Lib (SN76489)
+    * [ ] Arkos2 Player (AY)
+    * [ ] WYZ Player (AY)
+    * [ ] Vortex tracker (AY)
 * [ ] One bit sound
 * [x] Inkey driver
 * [ ] Hardware joystick

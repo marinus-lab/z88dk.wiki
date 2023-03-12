@@ -14,7 +14,12 @@
     * [ ] Bold attribute
     * [ ] Underline attribute
 * [x] Hires graphics
-* [ ] PSG sound (DK'Tronics)
+* [x] PSG sound (DK'Tronics) (AY)
+    * [ ] ETracker (SAA tracker)
+    * [ ] PSG Lib (SN76489)
+    * [ ] Arkos2 Player (AY)
+    * [ ] WYZ Player (AY)
+    * [ ] Vortex tracker (AY)
 * [ ] Inkey driver
 * [ ] Hardware joystick
 * [x] File I/O

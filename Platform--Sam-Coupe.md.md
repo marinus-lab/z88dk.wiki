@@ -26,9 +26,10 @@
 * [x] Hires graphics
 * [x] PSG sound 
     * [x] ETracker (SAA tracker)
-    * [ ] Arkos2 Player
+    * [ ] PSG Lib (SN76489)
+    * [ ] Arkos2 Player (AY)
     * [x] WYZ Player (via AY8192 emulation)
-    * [ ] Vortex tracker
+    * [ ] Vortex tracker (AY)
 * [x] One bit sound
 * [x] Inkey driver
 * [x] Hardware joystick

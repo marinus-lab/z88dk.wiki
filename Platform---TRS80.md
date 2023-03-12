@@ -26,6 +26,11 @@ Many companies all around the world produced [clones of such system](http://www.
 * [x] Lores graphics
 * [x] Hires graphics
 * [x] PSG sound
+    * [ ] ETracker (SAA tracker)
+    * [ ] PSG Lib (SN76489)
+    * [ ] Arkos2 Player (AY)
+    * [ ] WYZ Player (AY)
+    * [ ] Vortex tracker (AY)
 * [x] One bit sound
 * [x] Inkey driver
 * [ ] Hardware joystick

@@ -32,9 +32,11 @@ The Japanese series of PC-6001 computers includes the following systems:
 * [x] Lores graphics
 * [x] Hires graphics
 * [x] PSG sound
-    * [ ] Arkos2 Player
-    * [x] WYZ Player
-    * [ ] Vortex tracker
+    * [ ] ETracker (SAA tracker)
+    * [ ] PSG Lib (SN76489)
+    * [ ] Arkos2 Player (AY)
+    * [x] WYZ Player (AY)
+    * [ ] Vortex tracker (AY)
 * [ ] One bit sound
 * [x] Inkey driver
 * [x] Hardware joystick

@@ -23,6 +23,11 @@
 * [x] Lores graphics (80x72 and 80x48)
 * [ ] Hires graphics
 * [x] PSG sound
+    * [ ] ETracker (SAA tracker)
+    * [ ] PSG Lib (SN76489)
+    * [ ] Arkos2 Player (AY)
+    * [ ] WYZ Player (AY)
+    * [ ] Vortex tracker (AY)
 * [x] One bit sound  (on the keyboard speaker)
 * [x] Inkey driver
 * [ ] Hardware joystick

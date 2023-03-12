@@ -30,6 +30,11 @@ As a result the machine has been tested under the `+pasiopia7` target.
 * [x] Lores graphics
 * [ ] Hires graphics
 * [x] PSG sound
+    * [ ] ETracker (SAA tracker)
+    * [x] PSG Lib (SN76489)
+    * [ ] Arkos2 Player (AY)
+    * [ ] WYZ Player (AY)
+    * [ ] Vortex tracker (AY)
 * [x] One bit sound
 * [x] Inkey driver
 * [x] Hardware joystick

@@ -24,6 +24,11 @@ As well as producing native binaries, this machine can run both CP/M and S-OS an
 * [x] Lores graphics
 * [x] Hires graphics
 * [x] PSG sound
+    * [ ] ETracker (SAA tracker)
+    * [ ] PSG Lib (SN76489)
+    * [ ] Arkos2 Player (AY)
+    * [ ] WYZ Player (AY)
+    * [ ] Vortex tracker (AY)
 * [ ] One bit sound
 * [ ] Inkey driver
 * [x] Hardware joystick

@@ -23,6 +23,11 @@
 * [ ] Lores graphics
 * [x] Hires graphics
 * [x] PSG sound
+    * [ ] ETracker (SAA tracker)
+    * [x] PSG Lib (SN76489)
+    * [ ] Arkos2 Player (AY)
+    * [ ] WYZ Player (AY)
+    * [ ] Vortex tracker (AY)
 * [ ] One bit sound
 * [x] Inkey driver
 * [x] Hardware joystick

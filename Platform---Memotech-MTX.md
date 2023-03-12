@@ -2,6 +2,13 @@
 
 ![](images/platform/mtx.jpg)
 
+# Machine Specifications
+
+* CPU: Z80 @ 4 Mhz
+* VDP: TMS9918/28, 16k VRAM
+* PSG: SN76489
+* RAM: 32k, 64 - 512k
+
 
 ## Classic library support (`+mtx`)
 
@@ -19,6 +26,11 @@
 * [ ] Lores graphics
 * [x] Hires graphics
 * [x] PSG sound (_In theory, but may not work_)
+    * [ ] ETracker (SAA tracker)
+    * [x] PSG Lib (SN76489)
+    * [ ] Arkos2 Player (AY)
+    * [ ] WYZ Player (AY)
+    * [ ] Vortex tracker (AY)
 * [ ] One bit sound
 * [ ] Inkey driver
 * [x] Hardware joystick

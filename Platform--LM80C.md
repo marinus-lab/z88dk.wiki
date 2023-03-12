@@ -24,6 +24,11 @@ The 64k model is also supported.
 * [ ] Lores graphics
 * [x] Hires graphics
 * [x] PSG sound
+    * [ ] ETracker (SAA tracker)
+    * [ ] PSG Lib (SN76489)
+    * [ ] Arkos2 Player (AY)
+    * [x] WYZ Player (AY)
+    * [x] Vortex tracker (AY)
 * [ ] One bit sound
 * [ ] Inkey driver
 * [ ] Hardware joystick
