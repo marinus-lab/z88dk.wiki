@@ -263,3 +263,17 @@ The -crt0 will force z88dk to use the file named `crt0.asm` that's in the curren
 
 The next steps are detailed in the [retargetting](Classic--Retargetting) page and involve adding the target to the library so that the hardware bindings can be shared between projects and not copied between them.
 
+## Why is the generated executable so big?
+
+By default, z88dk tries to make things "just work", so with the default configuration there may be extraneous things that your application doesn't need, but another one might. 
+
+For example, in this tutorial, we've been using `printf()` without any format parameters. This means that a lot of unnecessary formatters are dragged in by default. To remove them, add the following to world.c: `#pragma printf ""`
+
+## It's still not small enough!
+
+On the [pragmas](Classic-Pragmas) page there's some tips to do with this, the easiest is to replace the call to `printf()` with a call to `printk()` and add the pragma: `-pragma-define:CRT_ENABLE_STDIO=0`
+
+If you want to go further, remove the `#pragma printf` line and replace the call to `printk()` with a call to `puts_cons()`
+
+With these few changes we've gone just under 2k, to under 200 bytes. There's more tuning options that we've not applied here that can reduce the size even more.
+
