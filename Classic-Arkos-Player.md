@@ -27,7 +27,7 @@ extern void __LIB__ ply_akg_playsoundeffect( uint16_t effect, uint16_t channel, 
 The main function is `ply_akg_play()` which should be called on the interrupt or periodically - note it uses all available registers so 
 if called on the interrupt, main, alternate and index registers should be saved.
 
-## Converting WYZTracker output to usable files
+## Converting Arkos Tracker output to usable files
 
 The directory `support/arkos` contains tools to convert between the exported format from Arkos Tracker into a format that can be used by
 a z88dk project.
