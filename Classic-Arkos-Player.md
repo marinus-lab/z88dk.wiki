@@ -24,7 +24,7 @@ extern void __LIB__ ply_akg_initsoundeffects( void *effects_table[] ) __z88dk_fa
 extern void __LIB__ ply_akg_playsoundeffect( uint16_t effect, uint16_t channel, uint16_t inv_volume ) __z88dk_callee __smallc;
 ```
 
-The main function is `ply_akg_play()` which should be called on the interrupt or periodically - note it uses all available registers so 
+The main function is `ply_akg_play()` which should be called _with interrupts disabled_ on the interrupt or periodically - note it uses all available registers so 
 if called on the interrupt, main, alternate and index registers should be saved.
 
 ## Converting Arkos Tracker output to usable files
