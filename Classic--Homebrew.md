@@ -80,7 +80,7 @@ We can see that a sensible symbolic disassembly is achieved which means that we'
 
 ### Monitor entry points
 
-The "Monitor/OS" for this machine exposes a couple of functions that permit reading and writing to the console. What that console is (serial, crt, TCP/IP connection) is of the concern. We just have the following entry points:
+The "Monitor/OS" for this machine exposes a couple of functions that permit reading and writing to the console. What that console is (serial, crt, TCP/IP connection) is of no concern to us. We just have the following entry points that we could call:
 
 * `$1000` - print character to console (character in a)
 * `$1003` - wait for console (returns a=chaacter read from keyboard)
