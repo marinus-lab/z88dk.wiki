@@ -49,6 +49,9 @@ The following are only available in sccz80 (see [Issue #156](https://github.com/
 | `-pragma-define:CRT_ENABLE_COMMANDLINE=0` | Disables gathering argc and argv for main on that targets that support command line arguments. When this pragma is supplied, argc=0 and argv=NULL are supplied to the main function. |
 | `-pragma-define:CRT_COMMANDLINE_REDIRECTION=0` | Disables the file redirection ('<', '>') behaviour when parsing command line arguments.  |
 | `-pragma-define:CLIB_DEFAULT_SCREEN_MODE=n` | Sets the startup screen mode, not available for all platforms |
+| `-pragma-define:CRT_ENABLE_EIDI=n` | (+z80) Sets whether ei/di willl be set on startup and exit. Bit flags 0x01 = insert di on start, 0x02 = insert ei on start, 0x10 = insert di on exit, 0x20 = insert ei on exit |
+| `-pragma-define:CRT_ENABLE_RESTART=n` | (+z80) Non-zero has the crt restart the program on exit; otherwise CRT_ON_EXIT determines exit behaviour.  (on restart any command line will be empty) |
+| `-pragma-define:CRT_ON_EXIT=n` | (+z80) DEfault is 0x10001. Determines behaviour on program exit:  < 0x10000 (jump to this address), 0x10001 = Halt, 0x10002 = Return to caller, 0x10004 = Jump to caller, 0x10008 = Restart program. CRT_ENABLE_RESTART overrides  |
 
 ## Generic console (VT52) behaviour
 
