@@ -233,6 +233,19 @@ For this tutorial we've mostly relied on the default configurations for various 
 
 This tutorial has used the default `sccz80` compiler. You can switch to using sdcc by adding the command line option `-compiler=sdcc` however if you do, you should ensure that hardware/firmware file is either written in assembler or compiled itself with sccz80.
 
+## Custom CRT0
 
+The crt0 code is the first code that runs. It's possible that you may want to customise it to include a jump table at the start (for example if you are writing the monitor program!). In this case you will need to override the crt0 that's used by default.
 
+Thankfully, there's an option for that:
+
+```
+zcc +z80 -clib=classic -crt0=crt0.asm ....
+```
+
+The -crt0 will force z88dk to use the file named `crt0.asm` that's in the current directory. It's probably easiest to copy and then customise the crt0 that's located at `lib/target/z80/classic/z80_crt0.asm`.
+
+## Next Steps
+
+The next steps are detailed in the [retargetting](Classic--Retargetting) page and involve adding the target to the library so that the hardware bindings can be shared between projects and not copied between them.
 
