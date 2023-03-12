@@ -11,7 +11,7 @@ Three tracker players are supported by the 819x based machines:
 
 * [WYZ Player](Classic-WYZ-Player) `<psg/wyz.h>` [Example](https://github.com/z88dk/z88dk/tree/master/examples/sound/wyz)
 * VortexTracker `<psg/vt2.h>` [Example](https://github.com/z88dk/z88dk/tree/master/examples/sound/vt2)
-* [Arkos 2](Classic-Arkos=Player) `<psg/arkos.h>` [Example](https://github.com/z88dk/z88dk/tree/master/examples/sound/arkos)
+* [Arkos 2](Classic-Arkos-Player) `<psg/arkos.h>` [Example](https://github.com/z88dk/z88dk/tree/master/examples/sound/arkos)
 
 ## SN76489
 
