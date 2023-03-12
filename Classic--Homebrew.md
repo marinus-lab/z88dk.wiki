@@ -112,10 +112,12 @@ And now compile that along with world.c:
 
 ```
 zcc +z80 -clib=classic world.c monitor.c -pragma-define:CRT_ORG_CODE=0x2000 -create-app -m
-
 ```
 
 You should now be able to transfer the `.rom` onto your homebrew hardware, execute it and see `Hello from z88dk` printed on the console.
+
+
+
 
 ### Reading from the console (waiting)
 
@@ -221,6 +223,17 @@ Note that this time, we've not specified a `CRT_ORG_CODE` address since the defa
 
 You can now burn the binary to an EPROM, and see your program running on your homebrew machine.
 
+Should you require an Intel Hex output, just add the option `-Cz--ihex`:
+
+```
+zcc +z80 -clib=classic world.c monitor.c -pragma-define:CRT_ORG_CODE=0x2000 -create-app -m -Cz--ihex
+```
+
+To pad to an eprom size, add the option `-Cz--romsize=NNN`, for example, to create a 16k ROM:
+
+```
+zcc +z80 -clib=classic world.c monitor.c -pragma-define:CRT_ORG_CODE=0x2000 -create-app -m -Cz--ihex -CZ--romsize=16384
+```
 
 ## 808x Machine
 
