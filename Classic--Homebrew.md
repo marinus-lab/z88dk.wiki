@@ -45,6 +45,7 @@ a.rom
 
 The first two files are intermediate files. `a.map` contains a listing of all the symbols and their addresses and `a.rom` is binary containing the result of the compilation.
 
+At this stage there's no point attempting to run the generated code - it will most likely crash or hang your machine. Let's go on, and try to make something that is runnable.
 
 
 ## Z80 Machine, "Monitor/OS" already loaded
