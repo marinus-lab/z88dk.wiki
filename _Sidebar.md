@@ -18,6 +18,7 @@
 * [Platform List](Platform)
 * [Unsupported Platforms](Platform---Unsupported)
 * [i8080/5 Support](Classic-8080)
+* [Homebrew hardware quickstart](Classic--Homebrew)
 * [Retargetting](Classic--Retargetting)
 * [Building the libraries](Classic-Building-the-libraries)
 * [Pragmas](Classic--Pragmas)
