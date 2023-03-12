@@ -18,6 +18,7 @@ It's complicated, see https://en.wikipedia.org/wiki/PC-8800_series for details
 * [x] Lores graphics
 * [x] Hires graphics
 * [x] PSG sound
+    * [ ] Arkos2 Player
     * [x] WYZ Player
     * [ ] Vortex tracker
 * [x] One bit sound

@@ -18,6 +18,7 @@
 * [x] Lores graphics
 * [x] Hires graphics (`-subtype=galaxyp`)
 * [x] PSG sound
+    * [ ] Arkos2 Player
     * [x] WYZ Player
     * [x] Vortex tracker
 * [x] One bit sound

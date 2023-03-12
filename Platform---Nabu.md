@@ -22,6 +22,7 @@
 * [ ] Lores graphics
 * [x] Hires graphics
 * [x] PSG sound
+    * [ ] Arkos2 Player
     * [x] WYZ Player
     * [x] Vortex tracker
 * [ ] One bit sound

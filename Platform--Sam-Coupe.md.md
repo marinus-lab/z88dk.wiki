@@ -26,6 +26,7 @@
 * [x] Hires graphics
 * [x] PSG sound 
     * [x] ETracker (SAA tracker)
+    * [ ] Arkos2 Player
     * [x] WYZ Player (via AY8192 emulation)
     * [ ] Vortex tracker
 * [x] One bit sound

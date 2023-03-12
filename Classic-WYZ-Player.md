@@ -4,7 +4,7 @@ WYZPlayer is a cross-platform music and sound effects player for targets contain
 
 ## Machine support
 
-The following targets support interrupt based playing:
+The following targets (at least) support interrupt based playing:
 
 - MSX
 - ZX Spectrum
@@ -19,6 +19,7 @@ The following are busy loop only:
 
 - Multi 8 
 - PC6001
+- Tatug Einstein
 
 ## Playing music
 

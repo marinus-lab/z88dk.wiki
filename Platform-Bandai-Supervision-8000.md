@@ -17,6 +17,7 @@
 * [x] Lores graphics (32x16)
 * [x] Hires graphics (256x96)
 * [x] PSG sound
+    * [ ] Arkos2 Player
     * [x] WYZ Player
     * [ ] Vortex tracker
 * [ ] One bit sound
