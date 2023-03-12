@@ -1,4 +1,4 @@
-# Homebrew hardware
+# Homebrew hardware quickstart
 
 Building a toolchain for your homebrew hardware using z88dk allows you to take advantage
 of the z88dk's highly optimised standard library and hardware support.
