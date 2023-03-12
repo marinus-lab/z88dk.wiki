@@ -6,7 +6,7 @@ of the z88dk's highly optimised standard library and hardware support.
 Although the process of adding a new target using the [standard method](Classic--Retargetting)
 is fairly easy, the sheer amount of code in the standard libraries can appear overwhelming 
 initially, and [building on windows](Classic-Building-the-libraries) requires some additional
-third party tools on Windows.
+third party tools.
 
 From observations of some projects, it seems a common way to bring up hardware when using
 other toolchains is to _"slam everything into a single file and link together"_. This adhoc method also works with z88dk but is perhaps not obvious from the documentation.
