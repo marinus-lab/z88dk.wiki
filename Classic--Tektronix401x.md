@@ -42,6 +42,6 @@ void __tek_outc(int c) __z88dk_fastcall
 * Teraterm on Windows can also be used
 
 
-## REGis terminal
+## ReGIS driver
 
 ....to be implemented
