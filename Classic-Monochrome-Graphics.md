@@ -2,11 +2,10 @@
 
 The graphics API provides a portable abstraction for drawing graphics primitives onto the displays of target platforms.
 
-Classic graphics supports targets with screen sizes ranging from 64x64 to 1024x512 and as such when writing code that is meant to run on many targets, it is important that these difference are held in mind.
+Classic graphics supports targets with screen sizes ranging from 64x64 to 1024x768 and beyond. As such when writing code that is meant to run on many targets, it is important that these difference are held in mind.
 
 Traditionally, the graphics subsystem has been monochrome, and as such all functions do not take a colour parameter. However, on many targets the colour of a plotted pixel can be chosen by calling the `textcolor()` function with the appropriate colour defined in `<conio.h>`. This is a result of many targets supporting graphics based on hardware semi-graphics modes.
 
-.
 
 ## Plotting primitives `<graphics.h>`
 

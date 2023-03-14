@@ -92,6 +92,8 @@ There are the following effective levels of support:
 
 A variety of drawing primitives and higher level functions are supplied by [`<graphics.h>`](Classic-Monochrome-Graphics). 
 
+
+
 ## X11 emulation
 
 This is an experimental library to emulate some basic behaviour fo the [Xlib](xlib) functions.
@@ -106,6 +108,9 @@ The [3D Libraries](lib3d) include a standard set of functions for making your ow
 
 The [TMS9918a/TMS9928a](Classic-TMS9918) VDP is used by a number of targets supported by z88dk. A common library is available across all of those targets allowing both high- and low- level access to the chip.
 
+## Tektronix 4010 support
+
+Classic provides a library to provide graphical support for headless targets using a [Tektronix 4010](Classic--Tektronix401x) terminal or emulation.
 
 ## SP1 Sprite Library
 
