@@ -12,7 +12,7 @@ This must have been a very common question in the 1970s, because there were seve
 
 A [Tektronix](https://en.wikipedia.org/wiki/Tektronix_4010) terminal was one of the cheaper ways to obtain a graphics capable terminal in the 1970s. 
 
-The base model (4010) provided an effective 1024x768 resolution monochrome display.
+The base model (4014) provided an effective 1024x768 resolution monochrome display.
 
 The design of the hardware means that the graphical display is "write once" - it can't be read and pixels can't be reset. This means that only the `plot`,`draw` part of the monochrome graphics library is available - `unplot`, `undraw`, `xorplot`, `xordraw` etc are not implemented.
 
