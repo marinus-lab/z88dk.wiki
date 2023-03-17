@@ -44,4 +44,33 @@ void __tek_outc(int c) __z88dk_fastcall
 
 ## ReGIS driver
 
-....to be implemented
+ReGIS was supported by VT125 and VT340 terminals. As a terminal, the drawing primitive support is more fully featured, providing circle, fills and unplotting. The supported resolution is lower than the Tektronix, providing a 768x480 display.
+
+The terminal is unusual in that commands are queued up and only displayed when a special command is issued. This command has been encapsulated in the z88dk method `gfx_refresh()` which should be called periodically. 
+
+### Linking to the library
+
+The z88dk library can be linked by adding the option `-lgfxregis` to the command line. _Note_ Adding the option will override any existing monochrome graphics library for your target.
+
+You will also need to supply a single function to permit linking, this function has the following prototype:
+
+```
+void __regis_outc(int c) __z88dk_fastcall
+```
+
+Which should output the supplied character to the Tektronix device. For example, for the `+test` target, the simplest implementation is the following which just outputs to its console and lets the attached terminal determine what to do.
+
+```
+#include <stdio.h>
+void __regis_outc(int c) __z88dk_fastcall
+{
+    fputc_cons(c);
+}
+```
+
+### Usage
+
+The only known program supporting ReGIS graphics is xterm when configured with the `--enable-regis` option. Once compiled, you should launch it with `xterm -ti vt340`.
+
+
+
