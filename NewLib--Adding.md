@@ -26,6 +26,7 @@ _my_library_func:
     pop hl       ;; HL = arg
     push bc      ;; restore retaddr
     jp asm_my_library_func
+;; end of function
 ```
 ...but in SDCC_IX mode the tail call optimization cannot be used, and instead it should be like this:
 
@@ -40,4 +41,5 @@ _my_library_func:
     call asm_my_library_func
     pop ix       ;; restore IX
     ret
+;; end of function
 ```
