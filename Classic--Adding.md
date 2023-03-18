@@ -1,4 +1,8 @@
-# Adding content to the classic library
+# Adding content to the Classic library
+
+Please read some [previous guidelines](Adding-new-software) on adding new software to Classic.
+
+Things to consider:
 
 - Paths:
     - Under `libsrc`:
