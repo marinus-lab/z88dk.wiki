@@ -8,11 +8,11 @@ Here are some general guidelines to take into account if you want to add or inte
 
 - Try to have a single source tree and use it for both C library flavors. You can do the necessary tricks with paths in LST files to ensure this.
 
-- Be careful with the calling conventions used by different compilers. The same source with no decorators generates different code depending on the compiler.
+- Be careful with the calling conventions used by different compilers when using function arguments. The same source with no function decorators generates different code depending on the compiler: SCCZ80 pushes arguments on the stack from left to right, and SDCC does it right to left.
 
-- Ensure the C stubs in assembler match the [calling conventions and decorators](CallingConventions) used for the functions declared in the library `#include` files.
+- Ensure the C stubs in assembler match the [calling conventions and decorators](CallingConventions) used for the functions declared in the library `#include` files. Remember to pop function arguments in the ASM stub in the reverse order as they appear in the C declaration.
 
-Detailed instructions for each of the C Library flavors (Classic and Newlib):
+Specific instructions for each of the C Library flavors (Classic and Newlib):
 
 - [How to add software to the Classic C Library](Classic--Adding)
 
