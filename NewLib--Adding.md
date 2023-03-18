@@ -1,5 +1,9 @@
 # Adding content to NewLib
 
+Please read some [previous guidelines](Adding-new-software) on adding new software to NewLib.
+
+Things to consider:
+
 - Paths:
   - Under `libsrc/_DEVELOPMENT`:
     - Target independent code: just in `libsrc/_DEVELOPMENT`or subdirectory under it for better organization.
