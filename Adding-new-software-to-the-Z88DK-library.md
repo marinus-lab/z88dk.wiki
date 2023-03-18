@@ -6,7 +6,7 @@ Here are some general guidelines to take into account if you want to add or inte
 
 - Try to have a single source tree and use it for both C library flavors. You can do the necessary tricks with paths in LST files to ensure this.
 
-Here follow the detailed instructions for each of the C Library flavors (Classic and Newlib):
+Detailed instructions for each of the C Library flavors (Classic and Newlib):
 
 - [How to add software to the Classic C Library](Classic--Adding)
 
