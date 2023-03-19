@@ -13,7 +13,7 @@ Things to consider:
   - Under `include/_DEVELOPMENT`:
     - Include files: create an M4 proto in `include/_DEVELOPMENT/proto` (see below)
 
-- Library list files (LST) are specified for each target in `libsrc/_DEVELOPMENT/arch/<target>/library/{sccz80,sdcc_ix,sdcc_iy}/*.lst`. They can be used as a starting point for identificating which other LST files to modify in order to include the new code in the compiled C library for the target.
+- The main C Library list files (LST) for each target are stored in `libsrc/_DEVELOPMENT/arch/<target>/library/{sccz80,sdcc_ix,sdcc_iy}/*.lst`. They can be used as a starting point for identificating which other LST files to modify in order to include the new code in the compiled C library for the target.
 
 - Compiled libraries are generated under `libsrc/_DEVELOPMENT/lib/{sccz80,sdcc_ix,sdcc_iy}` _and they are used by the compiler in that location!_
 
@@ -23,27 +23,27 @@ Things to consider:
 
 - Remember that the SDCC_IX flavor of Newlib compilation shares the IX register between program code and the library. This means that any library calls must preserve IX, so e.g. a C assembler stub for a function which uses tail call optimization, could look like this for SDCC_IY mode:
 
-```
-;; void my_library_func( uint16_t arg ) __z88dk_callee;
-_my_library_func:
-    pop bc       ;; save return address
-    pop hl       ;; HL = arg
-    push bc      ;; restore retaddr
-    jp asm_my_library_func
-;; end of function
-```
-...but in SDCC_IX mode the tail call optimization cannot be used, and instead it should be like this:
+  ```
+  ;; void my_library_func( uint16_t arg ) __z88dk_callee;
+  _my_library_func:
+      pop bc       ;; save return address
+      pop hl       ;; HL = arg
+      push bc      ;; restore retaddr
+      jp asm_my_library_func
+  ;; end of function
+  ```
+  ...but in SDCC_IX mode the tail call optimization cannot be used, and instead it should be like this:
 
-```
-;; void my_library_func( uint16_t arg ) __z88dk_callee;
-_my_library_func:
-    pop bc       ;; save return address
-    pop hl       ;; HL = arg
-    push bc      ;; restore retaddr
-
-    push ix      ;; save IX for sdcc_ix
-    call asm_my_library_func
-    pop ix       ;; restore IX
-    ret
-;; end of function
-```
+  ```
+  ;; void my_library_func( uint16_t arg ) __z88dk_callee;
+  _my_library_func:
+      pop bc       ;; save return address
+      pop hl       ;; HL = arg
+      push bc      ;; restore retaddr
+  
+      push ix      ;; save IX for sdcc_ix
+      call asm_my_library_func
+      pop ix       ;; restore IX
+      ret
+  ;; end of function
+  ```
