@@ -32,7 +32,7 @@ The VDP screen modes use the following VDP addresses across all targets:
 
 | Mode | Pattern Name | Colour table | Pattern Generator | Sprite Generator | Sprite Attribute |
 |-|-|-|-|-|-|
-| 0 | $0000 | $2000 | $800 | - | - |
+| 0 | $0000 | | $800 | - | - |
 | 1 | $1800 | $2000 | $0000 | $3800 | $1b00 |
 | 2 | $1800 | $2000 | $0000 | $3800 | $1b00 |
 | 3 | $800 | - | $0000 | $3800 | $1b00 |
