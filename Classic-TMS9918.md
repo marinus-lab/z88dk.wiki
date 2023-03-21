@@ -78,13 +78,20 @@ In this mode, sprites are supported.
 
 Enter this mode using `vdp_set_mangled_mode()`.
 
+## Removing code for unused screenmodes
+
+A compilation for a VDP target that uses the ansi terminal, generic console, or graphics will by default include code for setting all of the available screen modes. It's possible to avoid linking code for screen modes that your application doesn't use by specifying one, or any of the following pragmas:
+
+* -pragma-define:CLIB_DISABLE_MODE0=1 (or #pragma define CLIB_DISABLE_MODE0=1)
+* -pragma-define:CLIB_DISABLE_MODE1=1 (or #pragma define CLIB_DISABLE_MODE1=1) - also disables "mangled"/1_2 mode
+* -pragma-define:CLIB_DISABLE_MODE2=1 (or #pragma define CLIB_DISABLE_MODE2=1)
+* -pragma-define:CLIB_DISABLE_MODE3=1 (or #pragma define CLIB_DISABLE_MODE3=1)
 
 
 ## Raster interrupt
 
 Calling `add_raster_int()` will add an interrupt connected to the VDP interrupt on all platforms apart from the Adam.
 
-# `-lmsxbios` mode
+# Firmware implementation
 
-On the MSX and SVI machines, it is possible to use the firmware to drive the VDP.
-
+On the MSX and SVI machines, it is possible to use the firmware to drive the VDP using the library `-lmsxbios`
