@@ -1,5 +1,3 @@
-**Note. The screen modes and VDP address mappings changed in October 2019 to match the default MSX settings.**
-
 The TMS9918a/TMS9928a VDP chip is used by the following targets supported by z88dk:
 
 * [Casio PV-2000](Platform---Casio-PV2000)
@@ -18,11 +16,12 @@ The TMS9918a/TMS9928a VDP chip is used by the following targets supported by z88
 * [Tatung Einstein](Platform---Tatung-Einstein)
 
 
-The classic library supplies a library, based on the Hitech-C library by Rafael de Oliveira Jannone. The library provides both high- and low-level access to the VDP chip. The following features are supported:
+The classic library supplies a library, based on the Hitech-C library by Rafael de Oliveira Jannone. The library provides both high- and low-level access to the VDP chip using the header `<video/tms99x8.h>`. The following features are supported:
 
 * ANSI vt100 console using VDP mode 2
 * vt52 console using VDP modes 0,1,2
-* High resolution graphics (256x192)
+* High resolution graphics (256x192), multicolour graphics (64x48)
+* Entering "mangled" mode
 * Raster interrupt handler
 * Sprite control
 
@@ -38,6 +37,7 @@ The VDP screen modes use the following VDP addresses across all targets:
 | 3 | $800 | - | $0000 | $3800 | $1b00 |
 | 1_2 | $1800 | $2000 | $0000 | $3800 | $1b00 |
 
+These addresses and mode names match with the MSX convention
 
 ### Mode 0 (Text 40x24)
 
