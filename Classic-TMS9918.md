@@ -76,7 +76,7 @@ In this mode, sprites are supported.
 
 ### Mode 1_2 (mangled mode)
 
-Enter this mode using `vdp_set_mangled_road()`.
+Enter this mode using `vdp_set_mangled_mode()`.
 
 
 
