@@ -36,6 +36,8 @@ The VDP screen modes use the following VDP addresses across all targets:
 | 1 | $1800 | $2000 | $0000 | $3800 | $1b00 |
 | 2 | $1800 | $2000 | $0000 | $3800 | $1b00 |
 | 3 | $800 | - | $0000 | $3800 | $1b00 |
+| 1_2 | $1800 | $2000 | $0000 | $3800 | $1b00 |
+
 
 ### Mode 0 (Text 40x24)
 
@@ -65,11 +67,18 @@ The font used is that defined by `-pragma-redirect:CRT_FONT=...`, it is possible
 
 In this mode, sprites are supported. Screen scrolling in this mode is notably slower than in the other modes.
 
-### Mode 3 (Multicolour, graphics 64x48)
+
+### Mode 3 (Multicolour, graphics 64x48)
 
 Mode 3 can be switched to, however text is not supported in this mode. The monochrome graphics library can be used, with the pixel colour changed using `textcolour()`
 
 In this mode, sprites are supported.
+
+### Mode 1_2 (mangled mode)
+
+Enter this mode using `vdp_set_mangled_road()`.
+
+
 
 ## Raster interrupt
 
