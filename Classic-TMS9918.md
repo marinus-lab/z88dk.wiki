@@ -6,7 +6,7 @@ The TMS9918a/TMS9928a VDP chip is used by the following targets supported by z88
 * [Hanimex Pencil II](Platform--Hanimex-Pencil-II)
 * [LM-80C](Platform--LM80C)
 * [Memotech MTX](Platform---Memotech-MTX)
-* [MSX](Platform---MSX)
+* [MSX & MSX2](Platform---MSX)
 * [Nabu](Platform---Nabu)
 * [Nichibutsu My Vision](Platform---Nichibutsu-My-Vision)
 * [Sega Master System](Platform---SMS)
@@ -29,15 +29,27 @@ The classic library supplies a library, based on the Hitech-C library by Rafael 
 
 The VDP screen modes use the following VDP addresses across all targets:
 
-| Mode | Pattern Name | Colour table | Pattern Generator | Sprite Generator | Sprite Attribute |
-|-|-|-|-|-|-|
-| 0 | $0000 | | $800 | - | - |
-| 1 | $1800 | $2000 | $0000 | $3800 | $1b00 |
-| 2 | $1800 | $2000 | $0000 | $3800 | $1b00 |
-| 3 | $800 | - | $0000 | $3800 | $1b00 |
-| 1_2 | $1800 | $2000 | $0000 | $3800 | $1b00 |
+| z88dk Mode | MSX Screen | Text Resolution | Graphics Resolution | Pattern Name | Colour table | Pattern Generator | Sprite Generator | Sprite Attribute | Sprite Mode |
+|-|-|-|-|-|-|-|-|-|-|
+| 0 | SCREEN 0 | 40x24 | - | $0000 | | $800 | - | - | - |
+| 1 | SCREEN 1 | 32x24 | - | $1800 | $2000 | $0000 | $3800 | $1b00 | 1 |
+| 2 | SCREEN 2 | 32x24 | 256x192 | $1800 | $2000 | $0000 | $3800 | $1b00 | 1 |
+| 3 | SCREEN 3 | - | 64x48 | $800 | - | $0000 | $3800 | $1b00 | 1 |
+| 81 (mangled 1_2 mode) | - | 32x24 | - | $1800 | $2000 | $0000 | $3800 | $1b00 | 1 |
 
 These addresses and mode names match with the MSX convention
+
+## V9938 Screen Modes
+
+The library has been extended to support the additional screen modes available on the V9938. At present, only the MSX2 is supported, but should another target that supports the chip becomes known, it can be easily extended.
+
+| z88dk Mode | MSX Screen | Text Resolution | Graphics Resolution | Pattern Name | Colour table | Pattern Generator | Sprite Generator | Sprite Attribute | Sprite Mode |
+|-|-|-|-|-|-|-|-|-|-|
+| 80 | SCREEN 0: TEXT 80 | 80x24 | - | $0000 | $0800 | $1000 | - | - | - |
+| 4 | SCREEN 4 | 32x24 | 256x192 | $1800 | $2000 | $0000 | $3800 | $1b00 | 2 |
+| 5 | SCREEN 5| 32x24 | 256x192 | $0000 |  - | - | $7a00 | $7600 | 2 | 
+| 6 | SCREEN 6  | 64x24 | - (*) | $0000 | - | - | $7a00 | $7600 | 2 |
+
 
 ### Mode 0 (Text 40x24)
 
