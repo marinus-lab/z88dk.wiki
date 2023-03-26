@@ -49,7 +49,7 @@ The library has been extended to support the additional screen modes available o
 | 4 | SCREEN 4 | 32x24 | 256x192 | $1800 | $2000 | $0000 | $3800 | $1b00 | 2 |
 | 5 | SCREEN 5| 32x24 | 256x192 | $0000 |  - | - | $7a00 | $7600 | 2 | 
 | 6 | SCREEN 6  | 64x24 | 256x192 (*) | $0000 | - | - | $7a00 | $7600 | 2 |
-| 8 | SCREEN 8  | (*) | 256x192 | $0000 | - | - | $f000 | $fa00 | 2 |
+| 8 | SCREEN 8  | 32x24 | 256x192 | $0000 | - | - | $f000 | $fa00 | 2 |
 
 (*) Mode6 works in so called fatpix mode which ensures the aspect ratio looks correct at the loss of horizontal resolution.
 
