@@ -133,6 +133,10 @@ To place functions into banks, you should use the `#pragma bank NN` directive, w
 
 z88dk provides a [TMS9918a](Classic-TMS9918) library that allows hardware access to the VDP chip. All graphical functionality supplied by z88dk uses these functions and such is hardware independent.
 
+### MSX2 Support
+
+In addition to the MSXDOS2 library, an additional library `-lmsx2` provides support for new screen modes and makes use of VDP commands to accelerate drawing and scrolling.
+
 ### The VT/ANSI console driver
 
 The ANSI driver provides a VT100 emulation, accepting escape codes that are compatible across the platforms that support the ANSI driver and of course unix terminals.
