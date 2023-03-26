@@ -93,7 +93,7 @@ In this mode, sprites are supported.
 Enter this mode using `vdp_set_mangled_mode()`.
 
 
-## Removing code for unused screenmodes
+## Removing code for unused screen modes
 
 A compilation for a VDP target that uses the ansi terminal, generic console, or graphics will by default include code for setting all of the available screen modes. It's possible to avoid linking code for screen modes that your application doesn't use by specifying one, or any of the following pragmas:
 
@@ -102,6 +102,7 @@ A compilation for a VDP target that uses the ansi terminal, generic console, or 
 * -pragma-define:CLIB_DISABLE_MODE2=1 (or #pragma define CLIB_DISABLE_MODE2=1)
 * -pragma-define:CLIB_DISABLE_MODE3=1 (or #pragma define CLIB_DISABLE_MODE3=1)
 
+And so on for the V9938 modes as well.
 
 ## Raster interrupt
 
