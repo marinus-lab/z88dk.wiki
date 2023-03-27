@@ -1,4 +1,4 @@
-The classic library supports the use of pragmas to change the behaviour of the program at compilation time.
+The classic library supports the use of pragmas to change the behaviour of the program at link time.
 
 An example of a compiler-generated pragma with the classic C library is sccz80's scan of `printf` and `scanf` format strings. sccz80 will keep track of what format specifiers are used and determine which handlers should be linked in. This way the compiler can automatically reduce the size of the output binary by selecting the smallest printf implementation allowable.
 
