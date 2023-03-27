@@ -1,8 +1,10 @@
 The classic library supports the use of pragmas to change the behaviour of the program at link time.
 
+Pragmas may be generated automatically by the compiler, inferred from header files, or specified by the user.
+
 An example of a compiler-generated pragma with the classic C library is sccz80's scan of `printf` and `scanf` format strings. sccz80 will keep track of what format specifiers are used and determine which handlers should be linked in. This way the compiler can automatically reduce the size of the output binary by selecting the smallest printf implementation allowable.
 
-These pragmas are written to a file (temporary) "zcc_opt.def" as assembler define directives during compilation.  When an executable is generated, the crt is assembled as part of the last step of the compile and after "zcc_opts.def" is complete.  The crt includes the "zcc_opt.def" file and uses the options specified to perform whatever initialization is necessary to implement the options. 
+Pragmas are written to a file (temporary) "zcc_opt.def" as assembler define directives during compilation.  When an executable is generated, the crt is assembled as part of the last step of the compile and after "zcc_opt.def" is complete.  The crt includes the "zcc_opt.def" file and uses the options specified to perform whatever initialization is necessary to implement the options. 
 
 This file is started afresh for each invocation of zcc, so if you are using a single line compilation then you can write pragmas within source files. However, when using a makefile the project is normally split into many source files that are individually compiled to object files, as a result it's recommended that all `#pragma` statements should be located into a single file, say `zpragma.inc` and an linker option added: `-pragma-include:zpragma.inc`.
 
