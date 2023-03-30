@@ -70,7 +70,7 @@ void __regis_outc(int c) __z88dk_fastcall
 
 ### Usage
 
-The only known program supporting ReGIS graphics is xterm when configured with the `--enable-regis` option. Once compiled, you should launch it with `xterm -ti vt340`.
+The only known program supporting ReGIS graphics is xterm when compiled configured with the `--enable-regis` option, as ReGIS is not enabled by default. Once compiled, you should launch it with `xterm -ti vt340`.
 
 
 
