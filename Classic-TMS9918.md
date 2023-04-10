@@ -25,6 +25,8 @@ The classic library supplies a library, based on the Hitech-C library by Rafael 
 * Raster interrupt handler
 * Sprite control
 
+For targets with a V9938, `<video/v9938.h>` is available with additional features.
+
 ## VDP Screen Modes
 
 The VDP screen modes use the following VDP addresses across all targets:
@@ -110,4 +112,4 @@ Calling `add_raster_int()` will add an interrupt connected to the VDP interrupt 
 
 # Firmware implementation
 
-On the MSX and SVI machines, it is possible to use the firmware to drive the VDP using the library `-lmsxbios`
+On the MSX 1 and SVI machines, it is possible to use the firmware to drive the VDP using the library `-lmsxbios`
