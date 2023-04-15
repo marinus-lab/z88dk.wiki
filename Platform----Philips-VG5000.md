@@ -27,7 +27,7 @@ The Philips VG-5000 was a computer marketed mostly in France, about 70000 machin
 * [x] Inkey driver
 * [x] Hardware joystick
 * [ ] File I/O
-* [ ] Interrupts
+* [x] Interrupts
 * [ ] RS232
 
 # Quick start
