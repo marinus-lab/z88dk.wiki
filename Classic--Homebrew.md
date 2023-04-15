@@ -271,7 +271,7 @@ For example, in this tutorial, we've been using `printf()` without any format pa
 
 ## It's still not small enough!
 
-On the [pragmas](Classic-Pragmas) page there's some tips to do with this, the easiest is to replace the call to `printf()` with a call to `printk()` and add the pragma: `-pragma-define:CRT_ENABLE_STDIO=0`
+On the [pragmas](Classic--Pragmas) page there's some tips to do with this, the easiest is to replace the call to `printf()` with a call to `printk()` and add the pragma: `-pragma-define:CRT_ENABLE_STDIO=0`
 
 If you want to go further, remove the `#pragma printf` line and replace the call to `printk()` with a call to `puts_cons()`
 

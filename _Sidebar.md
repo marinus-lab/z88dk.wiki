@@ -22,6 +22,7 @@
 * [Retargetting](Classic--Retargetting)
 * [Building the libraries](Classic-Building-the-libraries)
 * [Pragmas](Classic--Pragmas)
+* [Adding to Classic](Classic--Adding)
 
 ## New Library
 
@@ -40,6 +41,8 @@
 * [Assembly Language](Assembly-Language)
 * [Library in Depth](Library-in-Depth)
 * [Embedded Platform](NewLib--Platform--Embedded)
+* [Adding to NewLib](NewLib--Adding)
+
 
 ## Misc
 
