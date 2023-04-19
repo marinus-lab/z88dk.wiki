@@ -197,7 +197,7 @@ z88dk offers two available ISR frequencies: `cpc_add_vsync_isr()` (aliased to `a
 The +cpc supports using the 128k banks for either code or data. When placing code, there is an assumed split of the memory space. If we take the default configuration where z88dk compiles to address `$1200`:
 
 ```
-0000 - 1fff = common page - contains library support routines
+0000 - 3fff = common page - contains library support routines
 4000 - 7fff = banks are paged in here
 ```
 
