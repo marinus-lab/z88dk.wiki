@@ -142,6 +142,8 @@ Some hardware specific functions have been adapted to run on both native platorm
 * `-subtype=qc10` (Epson QX-10/QC-10)
 * `-subtype=osborne1` (Osborne 1)
 * `-subtype=kayproii` ([Kaypro II](Platform---Kaypro))
+* `-subtype=mbc1100` (Sanyo MBC-1000/1100/1150, or MBC-1250 on drive F:)
+* `-subtype=mbc1160` (Sanyo MBC-1160 or MBC-1200/1250 with no extra lib)
 * `-subtype=mz2500` ([Sharp MZ2500](Platform---Sharp-MZ2500))
 * `-subtype=smc777` ([Sony SMC-70/SMC-777](Platform---SMC-777))
 * `-subtype=msx` (MSX for use with MSXDOS, the [MSX](Platform---MSX) specific target is generally preferrable)
