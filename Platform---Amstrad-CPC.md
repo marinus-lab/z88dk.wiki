@@ -130,12 +130,6 @@ double pi();
 
 Return the value of pi.
 
-```
-double pow10(int x);
-```
-
-Returns 10^x
-
 ## File IO
 
 Support for file IO on the CPC has been added. This uses the CAS_ interface
