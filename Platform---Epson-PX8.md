@@ -21,11 +21,18 @@ ROM file formats:
 
     zcc +cpm -subtype=px8ansi -clib=ansi -create-app -oname name.c
 
+A 32k ROM can be generated using:
+
+    zcc +cpm -subtype=px8 -Cz-32k -create-app -oname name.c
+
 
 
 ## Emulator Hints
 
-The HC-80 Takeda's emulator can be used to test the programs by creating a 32K ROM image and renaming it to "BASIC.ROM".     In the latest versions smaller images are supported too.
+The HC-80 Takeda's emulator can be used to test the programs by creating a 32K ROM image and renaming it to "BASIC.ROM".    
+
+
+In the latest versions smaller images are supported too.
 
 
 ## Links
