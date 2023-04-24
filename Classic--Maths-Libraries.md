@@ -28,6 +28,14 @@ The BBC maths library provides a 32 bit mantissa and 8 bit exponent. It's the sa
 
 __BBC Maths can only be used with the sccz80 compiler.__
 
+
+## CPC Maths - (40 bit maths from Amstrad CPC) - z80/z180/z80n
+
+The CPC maths library provides a 32 bit mantissa and 8 bit exponent. It's the same library as the native maths library on the z88. It can be linked with the options: `--math-cpc`. It utilises both index registers so care must be taken when using it.
+
+__CPC Maths can only be used with the sccz80 compiler.__
+
+
 ## MBF32 - (32 bit maths extracted from Microsoft BASIC) - 8080/8085/gbz80/z80/z180/z80n
 
 Support has been added for the 4 byte (32 bit, 8 bit exponent, 24 bit mantissa) Microsoft single-precision library. 
@@ -118,6 +126,7 @@ Aliases are provided to make usage of maths libraries straight forward. Includin
 * __`--math-dai32`__ is alias for<br>`-Cc-fp-mode=am9511 -ldaimath32 -pragma-define:CLIB_32BIT_FLOATS=1 -Cc-D__MATH_DAI32 -Ca-D__MATH_DAI32 -D__MATH_DAI32`
 * __`--math-dai32_8080`__ is alias for<br>`-Cc-fp-mode=am9511 -ldaimath32_8080 -pragma-define:CLIB_32BIT_FLOATS=1 -Cc-D__MATH_DAI32 -Ca-D__MATH_DAI32 -D__MATH_DAI32`
 * __`--math-am9511_8085`__ is alias for<br>`-Cc-fp-mode=ieee -lam9511_8085 -pragma-define:CLIB_32BIT_FLOATS=1 -Cc-D__MATH_AM9511 -Ca-D__MATH_AM9511 -D__MATH_AM9511`
+* __`--math-cpc`__ is alias for<br>`-Cc-fp-mode=z88     -lcpcz80_math -D__MATH_CPC`
 
 ## classic + newlib
 
