@@ -54,7 +54,7 @@ The following are only available in sccz80 (see [Issue #156](https://github.com/
 | `-pragma-define:CRT_ENABLE_EIDI=n` | (+z80) Sets whether ei/di willl be set on startup and exit. Bit flags 0x01 = insert di on start, 0x02 = insert ei on start, 0x10 = insert di on exit, 0x20 = insert ei on exit |
 | `-pragma-define:CRT_ENABLE_RESTART=n` | (+z80) Non-zero has the crt restart the program on exit; otherwise CRT_ON_EXIT determines exit behaviour.  (on restart any command line will be empty) |
 | `-pragma-define:CRT_ON_EXIT=n` | (+z80) Default is 0x10001. Determines behaviour on program exit:  < 0x10000 (jump to this address), 0x10001 = Halt, 0x10002 = Return to caller, 0x10004 = Jump to caller, 0x10008 = Restart program. CRT_ENABLE_RESTART overrides  |
-
+| `-pragma-define:CRT_DISABLE_FIRMWARE_ISR=n | (+cpc, +vg5k) Default is 0. If non-zero disables calling the firmware isr. |
 ## Generic console (VT52) behaviour
 
 | Option | Description |
