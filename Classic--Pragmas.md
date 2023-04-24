@@ -25,6 +25,8 @@ The pragmas below are in the format specified on the command line, to place them
 | `-pragma-define:CRT_MODEL=1` | Applicable for ROM compiles only. The data section is copied from ROM into RAM on program start. |
 | `-pragma-define:CRT_MODEL=2` | Applicable for ROM compiles only. The data section is stored compressed in ROM and decompressed into RAM on program start. The compression used is zx7. |
 | `-pragma-define:CRT_MODEL=3` | Applicable for ROM compiles only. The data section is stored compressed in ROM and decompressed into RAM on program start. The compression used is zx0. zx0 yields better compression results than zx7. |
+| `-pragma-define:CRT_ORG_BANK_x = nn` | Set the org for a particular bank on targets that support banked memory. The default value allows full use of the bank |
+
 
 ## Controlling the output section names
 
@@ -50,11 +52,20 @@ The following are only available in sccz80 (see [Issue #156](https://github.com/
 | `-pragma-define:CLIB_OPEN_MAX=xx`. | When generating CP/M and MSXDOS1 applications configures the number of FCBs allocated by the program. This defaults to 3. If set to 0, then it's recommended that `-lndos` is added to the command line. |
 | `-pragma-define:CRT_ENABLE_COMMANDLINE=0` | Disables gathering argc and argv for main on that targets that support command line arguments. When this pragma is supplied, argc=0 and argv=NULL are supplied to the main function. |
 | `-pragma-define:CRT_COMMANDLINE_REDIRECTION=0` | Disables the file redirection ('<', '>') behaviour when parsing command line arguments.  |
-| `-pragma-define:CLIB_DEFAULT_SCREEN_MODE=n` | Sets the startup screen mode, not available for all platforms |
 | `-pragma-define:CRT_ENABLE_EIDI=n` | (+z80) Sets whether ei/di willl be set on startup and exit. Bit flags 0x01 = insert di on start, 0x02 = insert ei on start, 0x10 = insert di on exit, 0x20 = insert ei on exit |
 | `-pragma-define:CRT_ENABLE_RESTART=n` | (+z80) Non-zero has the crt restart the program on exit; otherwise CRT_ON_EXIT determines exit behaviour.  (on restart any command line will be empty) |
 | `-pragma-define:CRT_ON_EXIT=n` | (+z80) Default is 0x10001. Determines behaviour on program exit:  < 0x10000 (jump to this address), 0x10001 = Halt, 0x10002 = Return to caller, 0x10004 = Jump to caller, 0x10008 = Restart program. CRT_ENABLE_RESTART overrides  |
 | `-pragma-define:CRT_DISABLE_FIRMWARE_ISR=n` | (+cpc, +vg5k) Default is 0. If non-zero disables calling the firmware isr. |
+| `-pragma-define:CRT_DISABLELOADER=1` | Disable the bank loader for those targets that support banked memory. |
+
+## Screen driver
+
+| Option | Description |
+| - | - | 
+| `-pragma-define:CLIB_DEFAULT_SCREEN_MODE=n` | Sets the startup screen mode, not available for all targets |
+| `-pragma-define:CLIB_DISABLE_MODEx=1` | Disables code for screen mode x - may reduce the size of binary. Not available for all targets. |
+
+
 ## Generic console (VT52) behaviour
 
 | Option | Description |
