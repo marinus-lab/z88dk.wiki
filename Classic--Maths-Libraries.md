@@ -1,8 +1,8 @@
-The classic library supports applications being compiled with different maths libraries. Selecting a different library will have implications regarding the size, performance and which machine configuration an application can run in.
+The classic library supports applications being compiled with different floating point maths libraries. Selecting a different library will have implications regarding the size, performance and which machine configuration an application can run in.
 
 ## Size of floating point number
 
-When compiling with zsdcc a float in C code is always allocated 4 bytes, and is represented in IEEE 754 single-precision format. However with sccz80, the size of a float depends on which maths library is being used. Traditionally, sccz80 has always allocated a 6 byte (48 bit) block for representing floats, but it also supports maths libraries that use a 4 byte (32 bit) float.
+When compiling with zsdcc a float in C code is always allocated 4 bytes, and is represented in IEEE 754 single-precision format. However with sccz80, the size of a float depends on which maths library is being used. Traditionally, sccz80 has always allocated a 6 byte (48 bit) block for representing floats, but it also supports maths libraries that use a 4 byte (32 bit) and a 8 byte (64 bit) floating point number.
 
 Generally the 4 byte floating point libraries are substantially faster than the more accurate 6 byte libraries, as handling the additional mantissa resolution does not come for free. For non-critical applications, such as graphics and games, single-precision 4 byte floating point libraries will provide sufficient accuracy with either compiler.
 
@@ -24,14 +24,14 @@ math48 can be used with both sccz80 and zsdcc compilers, and is marginally faste
 
 ## BBC Maths - (40 bit maths from BBC BASIC for z80) - z80/z180/z80n
 
-The BBC maths library provides a 32 bit mantissa and 8 bit exponent. It's the same library as the native maths library on the z88. It can be linked with the options: `--math-bbc`. It can be used on ix/iy switched platforms with `-fp-mode=z88 -lbbc_math_iy`.
+The BBC maths library provides a 32 bit mantissa and 8 bit exponent. It's the same library as the native maths library on the z88. The library makes extensive use of the alternate register set. It can be linked with the options: `--math-bbc`. It can be used on ix/iy switched platforms with `-fp-mode=z88 -lbbc_math_iy`.
 
 __BBC Maths can only be used with the sccz80 compiler.__
 
 
 ## CPC Maths - (40 bit maths from Amstrad CPC) - z80/z180/z80n
 
-The CPC maths library provides a 32 bit mantissa and 8 bit exponent. It's the same library as the native maths library on the z88. It can be linked with the options: `--math-cpc`. It utilises both index registers so care must be taken when using it.
+The CPC maths library provides a 32 bit mantissa and 8 bit exponent. It's the same library as the native maths library on the CPC. It can be linked with the options: `--math-cpc`. It utilises both index registers so care must be taken when using it.
 
 __CPC Maths can only be used with the sccz80 compiler.__
 
