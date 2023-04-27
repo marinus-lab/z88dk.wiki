@@ -121,7 +121,7 @@ Aliases are provided to make usage of maths libraries straight forward. Includin
 * __`--math-mbf32_8080`__ is alias for<br>`-Cc-fp-mode=mbf32 -lmbf32_8080 -pragma-define:CLIB_32BIT_FLOATS=1 -Cc-D__MATH_MBF32 -Ca-D__MATH_MBF32 -D__MATH_MBF32`
 * __`--math-mbf32_8085`__ is alias for<br>`-Cc-fp-mode=mbf32 -lmbf32_8085 -pragma-define:CLIB_32BIT_FLOATS=1 -Cc-D__MATH_MBF32 -Ca-D__MATH_MBF32 -D__MATH_MBF32`
 * __`--math-mbf32_gbz80`__ is alias for<br>`-Cc-fp-mode=mbf32 -lmbf32_gbz80 -pragma-define:CLIB_32BIT_FLOATS=1 -Cc-D__MATH_MBF32 -Ca-D__MATH_MBF32 -D__MATH_MBF32`
-* __`--math-mbf64`__ is alias for<br>`-Cc-fp-mode=mbf64 -lmbf64`
+* __`--math-mbf64`__ is alias for<br>`-Cc-fp-mode=mbf64 -pragma-define:CLIB_64BIT_FLOATS=1 --lmbf64`
 * __`--math-bbc`__ is alias for<br>`-Cc-fp-mode=z88 -lbbc_math`
 * __`--math-dai32`__ is alias for<br>`-Cc-fp-mode=am9511 -ldaimath32 -pragma-define:CLIB_32BIT_FLOATS=1 -Cc-D__MATH_DAI32 -Ca-D__MATH_DAI32 -D__MATH_DAI32`
 * __`--math-dai32_8080`__ is alias for<br>`-Cc-fp-mode=am9511 -ldaimath32_8080 -pragma-define:CLIB_32BIT_FLOATS=1 -Cc-D__MATH_DAI32 -Ca-D__MATH_DAI32 -D__MATH_DAI32`
