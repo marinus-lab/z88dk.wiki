@@ -10,13 +10,13 @@ To obtain maximum floating point granularity the combination of sccz80 and math4
 
 When using sdcc the additional granularity of the 6 byte floating point libraries is not useful, as the compiler internal IEEE 754 single-precision 4 byte floating point format abandons the least significant 16 bits of the mantissa on each conversion.
 
-## 48 bit genmath - z80/z80n - `-lm`
+### 48 bit genmath - z80/z80n - `-lm`
 
 Genmath is z88dk's traditional maths library. It uses a 6 byte (48 bit) floating point format, with an 8 bit exponent and a 40 bit mantissa. It utilises a single index register and runs on all of classic's targets (subject to memory). It should be noted that the library makes extensive use of the ixh and ixy registers and as such cannot be used on the Z180 or clones that do not support them.
 
 __Genmath can only be used with the sccz80 compiler.__
 
-## 48 bit maths by Anders Hejlsberg - z80/z180/z80n - `-lmath48`
+### 48 bit maths by Anders Hejlsberg - z80/z180/z80n - `-lmath48`
 
 math48 is the default newlib floating point library, and it has been imported into classic from the newlib. It uses a 6 byte (48 bit) floating point format, with an 8 bit exponent and a 40 bit mantissa. It utilises the z80 alternate register set and therefore can't run on all classic targets.
 
@@ -29,14 +29,14 @@ The BBC maths library provides a 32 bit mantissa and 8 bit exponent. It's the sa
 __BBC Maths can only be used with the sccz80 compiler.__
 
 
-## CPC Maths - (40 bit maths from Amstrad CPC) - z80/z180/z80n
+### CPC Maths - (40 bit maths from Amstrad CPC) - z80/z180/z80n
 
 The CPC maths library provides a 32 bit mantissa and 8 bit exponent. It's the same library as the native maths library on the CPC. It can be linked with the options: `--math-cpc`. It utilises both index registers so care must be taken when using it.
 
 __CPC Maths can only be used with the sccz80 compiler.__
 
 
-## MBF32 - (32 bit maths extracted from Microsoft BASIC) - 8080/8085/gbz80/z80/z180/z80n
+### MBF32 - (32 bit maths extracted from Microsoft BASIC) - 8080/8085/gbz80/z80/z180/z80n
 
 Support has been added for the 4 byte (32 bit, 8 bit exponent, 24 bit mantissa) Microsoft single-precision library. 
 
@@ -54,7 +54,7 @@ Some basic optimisation for the 8085 (using undocumented instructions) and z80 h
 
 __MBF32 can only be used with the sccz80 compiler.__
 
-## DAI32 Maths - (32 bit maths extracted from the DAI target ROM) - 8080/z80/z180/z80n
+### DAI32 Maths - (32 bit maths extracted from the DAI target ROM) - 8080/z80/z180/z80n
 
 This maths library was extracted from the DAI computer, it offers, a 4 byte, 7 bit exponent, 24 bit mantissa floating point number. It's of particular interest since the floating point format is compatible with the AM9511.
 
@@ -71,7 +71,7 @@ Support has been added for the (8 byte, 8 bit exponent, 56 bit mantissa) Microso
 
 __mbf64 can only be used with the sccz80 compiler.__
 
-## 32 bit maths using IEEE-754 format - z80/z180/z80n - `--math32`
+### 32 bit maths using IEEE-754 format - z80/z180/z80n - `--math32`
 
 math32 provides a 32 bit floating point format that is mostly compliant with IEEE-754, which is also the native floating point format of zsdcc. The library can be used with both sccz80 and zsdcc.
 
@@ -81,7 +81,7 @@ The intrinsic functions are written in assembler. The higher level functions (tr
 
 More details on the library can be found within the [repository](https://github.com/z88dk/z88dk/tree/master/libsrc/_DEVELOPMENT/math/float/math32).
 
-## 16 bit maths using IEEE-754 format - z80/z180/z80n - `--math16`
+### 16 bit maths using IEEE-754 format - z80/z180/z80n - `--math16`
 
 math16 provides a 16 bit floating point format that is mostly compliant with IEEE-754. The library can be used with both sccz80 and zsdcc.
 
@@ -100,7 +100,7 @@ The `math16` library is considered an adjunct library. When printing format conv
 
 More details on the library can be found within the [repository](https://github.com/z88dk/z88dk/tree/master/libsrc/_DEVELOPMENT/math/float/math16).
 
-## Machine specific libraries
+### Machine specific libraries
 
 * `-lz88_math -fp-mode=z88` 6 bytes. 8 bit exponent, 32 bit mantissa. Cambridge z88
 * `-lmzx` 6 bytes. 8 bit exponent, 32 bit mantissa. ZX Spectrum, ZX81 
@@ -111,11 +111,11 @@ All of these libraries use the floating point package located in the machine's R
 
 __These libraries can only be used with the sccz80 compiler.__
 
-# Maths library aliases
+## Maths library aliases
 
 Aliases are provided to make usage of maths libraries straight forward. Including the alias in the zcc invocation will provide all necessary configuration options relevant for each maths library.
 
-## classic
+### classic
 
 * __`--math-mbf32`__ is alias for<br>`-Cc-fp-mode=mbf32 -lmbf32 -pragma-define:CLIB_32BIT_FLOATS=1 -Cc-D__MATH_MBF32 -Ca-D__MATH_MBF32 -D__MATH_MBF32`
 * __`--math-mbf32_8080`__ is alias for<br>`-Cc-fp-mode=mbf32 -lmbf32_8080 -pragma-define:CLIB_32BIT_FLOATS=1 -Cc-D__MATH_MBF32 -Ca-D__MATH_MBF32 -D__MATH_MBF32`
@@ -128,7 +128,7 @@ Aliases are provided to make usage of maths libraries straight forward. Includin
 * __`--math-am9511_8085`__ is alias for<br>`-Cc-fp-mode=ieee -lam9511_8085 -pragma-define:CLIB_32BIT_FLOATS=1 -Cc-D__MATH_AM9511 -Ca-D__MATH_AM9511 -D__MATH_AM9511`
 * __`--math-cpc`__ is alias for<br>`-Cc-fp-exponent-bias=128 -Cc-fp-mantissa-size=5 -lcpcz80_math -D__MATH_CPC`
 
-## classic + newlib
+### classic + newlib
 
 The `--math16` and `--math32` aliases are supported across z80, z180, and z80n (SpectrumNext) architectures, and automatically provides each target with the correct hardware multiply opcodes (or for z80 emulation code) to enable best performance.
 
@@ -138,7 +138,7 @@ The `math16` library uses 16-bit (integer) memory moves extensively, and therefo
 * __`--math32`__ is alias for<br>`-Cc-fp-mode=ieee -lmath32 -pragma-define:CLIB_32BIT_FLOATS=1 -Cc-D__MATH_MATH32 -Ca-D__MATH_MATH32 -D__MATH_MATH32`
 * __`--am9511`__ is alias for<br>`-Cc-fp-mode=ieee -lam9511 -pragma-define:CLIB_32BIT_FLOATS=1 -Cc-D__MATH_AM9511 -Ca-D__MATH_AM9511 -D__MATH_AM9511`
 
-# Benchmarks
+## Benchmarks
 
 The maths libraries have been lightly benchmarked using a couple of test programs within the [repository](https://github.com/z88dk/z88dk/tree/master/libsrc/_DEVELOPMENT/EXAMPLES/benchmarks). These were tested using the classic library and the following compilation line:
 
@@ -146,7 +146,7 @@ The maths libraries have been lightly benchmarked using a couple of test program
 
 As a result, the numbers include the time spent printing, however this isn't particularly time consuming in the overall scheme:
 
-## [n-body](https://github.com/z88dk/z88dk/tree/master/libsrc/_DEVELOPMENT/EXAMPLES/benchmarks/n-body)
+### [n-body](https://github.com/z88dk/z88dk/tree/master/libsrc/_DEVELOPMENT/EXAMPLES/benchmarks/n-body)
 
 Library                  | Compiler | Value 1       | Value 2       | Ticks
 -|-|-|-|-
@@ -162,7 +162,7 @@ math32                   | sccz80   | -0.1690752    | -0.1690867    | 0_993_265_
 math32_z80n              | sccz80   | -0.1690752    | -0.1690867    | 0_576_942_516 [*](https://github.com/z88dk/z88dk/blob/master/libsrc/_DEVELOPMENT/math/float/math32/readme.md#n-body)
 math32_z180              | sccz80   | -0.1690752    | -0.1690867    | 0_563_700_933 [*](https://github.com/z88dk/z88dk/blob/master/libsrc/_DEVELOPMENT/math/float/math32/readme.md#n-body)
 
-## [spectral-norm](https://github.com/z88dk/z88dk/tree/master/libsrc/_DEVELOPMENT/EXAMPLES/benchmarks/spectral-norm)
+### [spectral-norm](https://github.com/z88dk/z88dk/tree/master/libsrc/_DEVELOPMENT/EXAMPLES/benchmarks/spectral-norm)
 
 Library                  | Compiler |  Value         | Ticks
 -|-|-|-
@@ -179,7 +179,7 @@ mbf32 (z80)              | sccz80   | 1.274220      | 06_754_491_551
 math32_z80n              | sccz80   | 1.274219      | 06_396_544_633
 math32_z180              | sccz80   | 1.274219      | 06_120_760_761
 
-## [mandelbrot](https://github.com/z88dk/z88dk/tree/master/libsrc/_DEVELOPMENT/EXAMPLES/benchmarks/mandelbrot)
+### [mandelbrot](https://github.com/z88dk/z88dk/tree/master/libsrc/_DEVELOPMENT/EXAMPLES/benchmarks/mandelbrot)
 
 Library                  | Compiler | Ticks
 -|-|-
