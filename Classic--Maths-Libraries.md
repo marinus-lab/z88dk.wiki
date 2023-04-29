@@ -1,6 +1,14 @@
-The classic library supports applications being compiled with different floating point maths libraries. Selecting a different library will have implications regarding the size, performance and which machine configuration an application can run in.
 
-## Size of floating point number
+## Fixed point maths
+
+z88dk provides a Q8.8 fixed point maths library that is defined via `<math/math_fix88.h>`. A full range of mathematical functions are available, however due to the limited size of the data type accuracy may be limited.
+
+If you need to print fixed point numbers, the `fix88_t` value should be converted to a floating point value using the `FIX88_TO_FLOAT(x)` macro.
+
+
+## Floating point maths
+
+The classic library supports applications being compiled with different floating point maths libraries. Selecting a different library will have implications regarding the size, performance and which machine configuration an application can run in.
 
 When compiling with zsdcc a float in C code is always allocated 4 bytes, and is represented in IEEE 754 single-precision format. However with sccz80, the size of a float depends on which maths library is being used. Traditionally, sccz80 has always allocated a 6 byte (48 bit) block for representing floats, but it also supports maths libraries that use a 4 byte (32 bit) and a 8 byte (64 bit) floating point number.
 
