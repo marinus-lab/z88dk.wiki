@@ -1,10 +1,11 @@
 
-## Fixed point maths
+## Fixed point maths (z80/Rabbit)
 
-z88dk provides a Q8.8 fixed point maths library that is defined via `<math/math_fix88.h>`. A full range of mathematical functions are available, however due to the limited size of the data type accuracy may be limited.
+The classic library provides a Q8.8 fixed point maths library that is defined via `<math/math_fix88.h>`. A full range of mathematical functions are available, however due to the limited size of the data type accuracy may be limited.
 
-If you need to print fixed point numbers, the `fix88_t` value should be converted to a floating point value using the `FIX88_TO_FLOAT(x)` macro.
+If you need to print fixed point numbers, the `fix88_t` value should be converted to a floating point value (using any floating point library described below) using the `FIX88_TO_FLOAT(x)` macro.
 
+No additional compiler options are needed to use fixed point maths.
 
 ## Floating point maths
 
