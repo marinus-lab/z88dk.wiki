@@ -1,5 +1,5 @@
 
-## Fixed point maths (z80/Rabbit)
+## Fixed point maths (z80/z80n/Rabbit)
 
 The classic library provides a Q8.8 fixed point maths library that is defined via `<math/math_fix88.h>`. A full range of mathematical functions are available, however due to the limited size of the data type accuracy may be limited.
 
