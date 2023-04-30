@@ -7,9 +7,7 @@ The Q8.8 is defined as type `fix88_t` and is not natively supported by either co
 
 Mathematical operations are provided and can be accessed by suffixing `fix88` to the usual floating point function name, for example to call the sin function, use `sinfix88()`.
 
-Conversions are provided to convert from Q8.8 to integer `FIX88_TO_INT(x)` and floating point `FIX88_TO_FLOAT()` formats. Conversion from an integer is available via `FIX88_FROM_INT(x)`. These conversions are constant operations and can be evaluated at compile time if necessary.
-
-Conversion from a floating point number `FIX88_FROM_FLOAT(x)` is at present a runtime conversion.
+Conversions are provided to convert from Q8.8 to integer `FIX88_TO_INT(x)` and floating point `FIX88_TO_FLOAT()` formats. Conversion from an integer is available via `FIX88_FROM_INT(x)` and from a floating point number with `FIX88_FROM_FLOAT(x)`. These conversions are constant operations and can be evaluated at compile time if necessary.
 
 If you need to print fixed point numbers, the `fix88_t` value should be converted to a floating point value (using any floating point library described below) using the `FIX88_TO_FLOAT(x)` macro.
 
