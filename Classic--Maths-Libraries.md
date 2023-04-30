@@ -3,6 +3,14 @@
 
 The classic library provides a Q8.8 fixed point maths library that is defined via `<math/math_fix88.h>`. A full range of mathematical functions are available, however due to the limited size of the data type accuracy may be limited.
 
+The Q8.8 is defined as type `fix88_t` and is not natively supported by either compiler, as a result arithmetical operations need to be performed by calling `mulfix88`, `divfix88` functions. Due to the properties of the data type, addition and subtraction can be performed using the +/- operators, though `addfix88` and `subfix88` are provided for completeness.
+
+Mathematical operations are provided and can be accessed by suffixing `fix88` to the usual floating point function name, for example to call the sin function, use `sinfix88()`.
+
+Conversions are provided to convert from Q8.8 to integer `FIX88_TO_INT(x)` and floating point `FIX88_TO_FLOAT()` formats. Conversion from an integer is available via `FIX88_FROM_INT(x)`. These conversions are constant operations and can be evaluated at compile time if necessary.
+
+Conversion from a floating point number `FIX88_FROM_FLOAT(x)` is at present a runtime conversion.
+
 If you need to print fixed point numbers, the `fix88_t` value should be converted to a floating point value (using any floating point library described below) using the `FIX88_TO_FLOAT(x)` macro.
 
 No additional compiler options are needed to use fixed point maths.
