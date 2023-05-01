@@ -1,7 +1,7 @@
 
 ## Fixed point maths (z80/z80n/Rabbit)
 
-The classic library provides a Q8.8 fixed point maths library that is defined via `<math/math_fix88.h>`. A full range of mathematical functions are available, however due to the limited size of the data type accuracy may be limited.
+The classic library provides a Q8.8 fixed point ( 1 sign bit, 7 bits integer, 8 bits fraction) maths library that is defined via `<math/math_fix88.h>`. A full range of mathematical functions are available, however due to the limited size of the data type accuracy may be limited.
 
 The Q8.8 is defined as type `fix88_t` and is not natively supported by either compiler, as a result arithmetical operations need to be performed by calling `mulfix88`, `divfix88` functions. Due to the properties of the data type, addition and subtraction can be performed using the +/- operators, though `addfix88` and `subfix88` are provided for completeness.
 
