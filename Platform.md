@@ -56,7 +56,7 @@ _Not all columns are visible. Horizontal scroll to see them._
 [Lviv/Lvov PK-01](Platform---Lviv)| Yes |  32x32 | 256x256 | No | No |
 [Osborne 1](Platform---Osborne)| 52x24 |  No | 104x48| CP/M | No | Extension library to the CP/M base (* an official HW mod permitted higher resolutions)| 
 [Otrona Attachè](Platform---Otrona) | 80x25 (ADM3) | No |  320x240 | CP/M | No | Extension library to the CP/M base | 
-[Sanyo MBC-200/1200](Platform---Sanyo) | 80x33 | No | 640x400 | No | 1 bit |
+[Sanyo MBC-200/1200](Platform---Sanyo) | 80x33 | No | 640x400 | No | 1 bit | Extension library to the CP/M base |
 [Memotech MTX](Platform---Memotech-MTX)| 40x24| [24..85x24](Platform---MSX#the-vtansi-console-driver) (Colour)| 256x192 | CP/M | PSG | Most of GFXLIB by Rafael de Oliveira Jannone| 
 [Micro 8085](Platform--Micro8085) | - |  - | - | No | No |
 [MicroBee](Platform---Microbee)| Yes |  40x25,64x16,80x24 | 80x50,128x32,160x48 and optional 640x275, 512x256, 320x275, 160x75 | CP/M | 1 bit| Native console: 64x16 when in RUNM mode, 80x24 when used as an extension library to the CP/M base | 
