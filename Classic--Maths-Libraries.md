@@ -1,15 +1,15 @@
 
 ## Fixed point maths (z80/z80n/Rabbit)
 
-The classic library provides a Q8.8 fixed point ( 1 sign bit, 7 bits integer, 8 bits fraction) maths library that is defined via `<math/math_fix88.h>`. A full range of mathematical functions are available, however due to the limited size of the data type accuracy may be limited.
+The classic library provides a Q8.8 fixed point ( 1 sign bit, 7 bits integer, 8 bits fraction) maths library that is defined via `<math/math_fix16.h>`. A full range of mathematical functions are available, however due to the limited size of the data type accuracy may be limited.
 
-The Q8.8 is defined as type `fix88_t` and is natively supported by sccz80 as the `_Accum` type but not by sdcc. As a result, with sccz80 the regular arithmetical operators can be used, but with sdcc, `mulfix88`, `divfix88` functions need to be called explicitly. Due to the properties of the data type, addition and subtraction can be performed using the +/- operators, though `addfix88` and `subfix88` are provided for completeness.
+The Q8.8 is defined as type `Accum` and is natively supported by sccz80 as the `_Accum` type but not by sdcc. As a result, with sccz80 the regular arithmetical operators can be used, but with sdcc, `mulk`, `divk` functions need to be called explicitly. Due to the properties of the data type, addition and subtraction can be performed using the +/- operators, though `addfix88` and `subfix88` are provided for completeness.
 
-Mathematical operations are provided and can be accessed by suffixing `fix88` to the usual floating point function name, for example to call the sin function, use `sinfix88()`.
+Mathematical operations are provided and can be accessed by suffixing `k` to the usual floating point function name, for example to call the sin function, use `sink()`.
 
-Conversions are provided to convert from Q8.8 to integer `FIX88_TO_INT(x)` and floating point `FIX88_TO_FLOAT()` formats. Conversion from an integer is available via `FIX88_FROM_INT(x)` and from a floating point number with `FIX88_FROM_FLOAT(x)`. These conversions are constant operations and can be evaluated at compile time if necessary.
+Conversions are provided to convert from Q8.8 to integer `FIX16_TO_INT(x)` and floating point `FIX16_TO_FLOAT()` formats. Conversion from an integer is available via `FIX16_FROM_INT(x)` and from a floating point number with `FIX16_FROM_FLOAT(x)`. These conversions are constant operations and can be evaluated at compile time if necessary.
 
-If you need to print fixed point numbers, the `fix88_t` value should be converted to a floating point value (using any floating point library described below) using the `FIX88_TO_FLOAT(x)` macro.
+If you need to print fixed point numbers, the `Accum` value should be converted to a floating point value (using any floating point library described below) using the `FIX16_TO_FLOAT(x)` macro.
 
 No additional compiler options are needed to use fixed point maths.
 
