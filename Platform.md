@@ -13,7 +13,7 @@ _Not all columns are visible. Horizontal scroll to see them._
 [Amstrad CPC](Platform---Amstrad-CPC)| Yes |  Yes | 640x200[+graylib](library/graylib)| Yes | PSG | CPCRSlib partially imported (no tiles) |
 [Amstrad NC100/NC150](Platform---Amstrad-NC) | Yes | No | 480x64| No | No | | 
 [Amstrad NC200](Platform---Amstrad-NC) | Yes |  No | 480x128 | No | No | | 
-[Amstrad PCW](Platform---Amstrad-PCW) | Yes |  No | 720x256 | No | No |Extension library to the CP/M base |
+[Amstrad PCW](Platform---Amstrad-PCW) | Yes |  No | 720x256 | CP/M | No |Extension library to the CP/M base |
 [Mattel Aquarius](Platform---Mattel-Aquarius)| Yes | 40x24 | 80x72 | No | 1 bit +PSG | | 
 [Bandai RX-78](Platform-Bandai-RX-78) | Yes | 24x23 | 192x184 | No | PSG |
 [Bandai Supervision 8000](Platform-Bandai-Supervision-8000) | No | 32x16, 32x12 | 32x16,256x96| No | PSG | |
@@ -108,7 +108,7 @@ _Not all columns are visible. Horizontal scroll to see them._
 [TI83+](Platform---TI-Calculators)| 16x8 | 32x8 (B&W)  | 128x64 [+graylib](library/graylib)| No | 1 bit| Sound output via infrared port|
 [TI85](Platform---TI-Calculators)| 21x8 | 32x8 (B&W)  | 128x64| No | 1 bit| Sound output via infrared port| 
 [TI86](Platform---TI-Calculators)| 21x8 | 32x8 (B&W)  | 128x64| No | 1 bit| Sound output via infrared port| 
-[TIKI-100](Platform---Tiki100) | Yes | 128x32,64x32,32x32 | 1024x256 | No | PSG only | Extension library to the CP/M base| 
+[TIKI-100](Platform---Tiki100) | Yes | 128x32,64x32,32x32 | 1024x256 | CP/M | PSG only | Extension library to the CP/M base| 
 [Toshiba Pasopia 7](Platform---Toshiba-Pasopia7) | No | 40x25 | 80x25 | No | No | |
 [TRS-80](Platform---TRS80) | 64x16  | 64x16 - default| 128x48 384x192 512x192 640x240 | No | 1 bit| Sound output via cassette port|
 [TRS80 M100, & Kyotronic compatibles](Platform---M100) | 40x8  | No |  240X64 | No | No | | 
