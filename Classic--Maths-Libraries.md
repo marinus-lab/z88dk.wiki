@@ -3,7 +3,7 @@
 
 The classic library provides a Q8.8 fixed point ( 1 sign bit, 7 bits integer, 8 bits fraction) maths library that is defined via `<math/math_fix16.h>`. A full range of mathematical functions are available, however due to the limited size of the data type accuracy may be limited.
 
-The Q8.8 is defined as type `Accum` and is natively supported by sccz80 as the `_Accum` type but not by sdcc. As a result, with sccz80 the regular arithmetical operators can be used, but with sdcc, `mulk`, `divk` functions need to be called explicitly. Due to the properties of the data type, addition and subtraction can be performed using the +/- operators, though `addfix88` and `subfix88` are provided for completeness.
+The Q8.8 is defined as type `Accum` and is natively supported by sccz80 as the `_Accum` type but not by sdcc. As a result, with sccz80 the regular arithmetical operators can be used, but with sdcc, `mulk`, `divk` functions need to be called explicitly. Due to the properties of the data type, addition and subtraction can be performed using the +/- operators, though `addk` and `subk` are provided for completeness.
 
 Mathematical operations are provided and can be accessed by suffixing `k` to the usual floating point function name, for example to call the sin function, use `sink()`.
 
