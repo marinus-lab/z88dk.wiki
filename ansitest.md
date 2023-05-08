@@ -265,7 +265,7 @@ It will create a file named "ansitest.83p"; the following picture shows its outp
 
 Compile it with the following command:
 
-    zcc +ti8x -clib=ansi -create-app -oansitest ansitest.c
+    zcc +ti83p -clib=ansi -create-app -oansitest ansitest.c
 
 It will create a file named "ansitest.8xp"; the following picture shows its output when run in the "ION" shell:
 

@@ -12,7 +12,7 @@ zcc +ti82 -lm -o adv_a -create-app adv_a.c
 
 zcc +ti83 -lm -o adv_a -create-app adv_a.c
 
-zcc +ti8x -lm -o adv_a -create-app adv_a.c
+zcc +ti83p -lm -o adv_a -create-app adv_a.c
 
 zcc +ti85 -lm -o adv_a -create-app adv_a.c
 
@@ -106,7 +106,7 @@ Assembly programming notes on [WikiTI](https://web.archive.org/web/2009012104053
 
 ## TI83 Plus
 
-To compile programs for this platform you need to specify the "+ti8x" parameter.
+To compile programs for this platform you need to specify the "+ti83p" parameter.
 The default supported shell is "**ION**", but you can change this behaviour by passing "-startup=X" parameter, where 'X' can be:
 
     1  - Ion (default)
