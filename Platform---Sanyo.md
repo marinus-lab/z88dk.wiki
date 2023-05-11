@@ -96,7 +96,39 @@ The file A.COM is built together with the packaged A.IMD
 
 ## Custom library
 
-The `<arch/mbc200.h>` header supplies a set of functions that perform non-portable x1 specific behaviour.
+The `<arch/mbc200.h>` header supplies a set of functions that perform non-portable MBC-200 specific behaviour.
+
+
+_Send a byte to the video section (faster than putc)_
+
+mbc_sendchar(int chr)
+
+
+_CLS effect (text characters shifted right)_
+
+mbc_fade()
+
+
+_Get a byte from the video section (untested)_
+
+mbc_getbyte()
+
+
+_Receive a little-endian word from the video section (untested)_
+
+mbc_getword()
+
+
+_Set console cursor position, top-left=(0;0)_
+
+mbc_setcursorpos(int x, int y)
+
+
+_Set a single register in the 6845 CRTC_
+    
+set_crtc_reg(unsigned char register, unsigned char value)
+
+
 
 # Links
 
