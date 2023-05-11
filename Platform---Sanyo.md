@@ -136,63 +136,63 @@ It is possible to use CPMTOOLS to edit existing disk images for the Sanyo MBC co
 
 <code>
 
-# SAN1 Sanyo MBC-1000/1100/1150 - DSDD 48 tpi 5.25" - 256 x 16
-diskdef san1
-seclen 256
-tracks 80
-sectrk 16
-blocksize 2048
-maxdir 64
-skew 3
-boottrk 2
-os 2.2
-end
+_# SAN1 Sanyo MBC-1000/1100/1150 - DSDD 48 tpi 5.25" - 256 x 16_
+_diskdef san1_
+_seclen 256_
+_tracks 80_
+_sectrk 16_
+_blocksize 2048_
+_maxdir 64_
+_skew 3_
+_boottrk 2_
+_os 2.2_
+_end_
 
-# Sanyo MBC-1200/1250 - DSDD 96 tpi 5.25" - 256 x 16
-# Probably valid also for MBC-250/225/200
-# 256 byte sector, 1-16, 1:1, 96 tpi
+_# Sanyo MBC-1200/1250 - DSDD 96 tpi 5.25" - 256 x 16_
+_# Probably valid also for MBC-250/225/200_
+_# 256 byte sector, 1-16, 1:1, 96 tpi_
 
-diskdef san2
-  seclen 256
-#  tracks 160
-  sectrk 16
-  blocksize 4096
-  maxdir 128
-  skew 3
-   tracks 80
-   heads 2
-   sides outback
-  boottrk 4
-  os 2.2
-end
-
-
-# Sanyo MBC-2000 - SSDD 96 tpi 5.25" - 256 x 16
-diskdef san3
-  seclen 256
-  tracks 80
-  sectrk 16
-  blocksize 2048
-  maxdir 64
-  skew 5
-  boottrk 4
-  os 2.2
-end
+_diskdef san2_
+  _seclen 256_
+_#  tracks 160_
+  _sectrk 16_
+  _blocksize 4096_
+  _maxdir 128_
+  _skew 3_
+   _tracks 80_
+   _heads 2_
+   _sides outback_
+  _boottrk 4_
+  _os 2.2_
+_end_
 
 
-# Sanyo MBC-3000 - DSDD 8" - 256 x 26
-diskdef san4
-  seclen 256
-   heads 2
-   sides outback
-  sectrk 26
-  blocksize 4096
-  maxdir 128
-  skew 6
-  boottrk 4
-  os 2.2
-  offset 3328
-end
+_# Sanyo MBC-2000 - SSDD 96 tpi 5.25" - 256 x 16_
+_diskdef san3_
+  _seclen 256_
+  _tracks 80_
+  _sectrk 16_
+  _blocksize 2048_
+  _maxdir 64_
+  _skew 5_
+  _boottrk 4_
+  _os 2.2_
+_end_
+
+
+_# Sanyo MBC-3000 - DSDD 8" - 256 x 26_
+_diskdef san4_
+  _seclen 256_
+   _heads 2_
+   _sides outback_
+  _sectrk 26_
+  _blocksize 4096_
+  _maxdir 128_
+  _skew 6_
+  _boottrk 4_
+  _os 2.2_
+  _offset 3328_
+_end_
 
 </code>
 
