@@ -196,7 +196,11 @@ _end_
 
 </code>
 
-Moreover the following appmake subtypes can be used:
+Moreover the following cpm subtypes can be used:
+
+mbc200 or mbc1160 :   DSDD 96 tpi 5.25" 
+
+mbc1100 :   DSDD 48 tpi 5.25"  (also readable as F: by the MBC200 series)
 
 
 
