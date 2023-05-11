@@ -37,7 +37,7 @@ A .imd disc image (and a .COM file) will be created as a result.
 
 ### Native terminal ESC sequences
 
-All the Sanyo models (including MBC1000/2000/3000) share the character set and the basic ESC sequences. 
+All the Sanyo models (including MBC1000/2000/3000, all identified by the __SANYO__ define) share the character set and the basic ESC sequences. 
 The MBC200/1200 models have extra ESC functions and graphics capabilities. 
 
 <code>
@@ -93,6 +93,10 @@ After the CP/M boot, change the virtual floppy disk image (choose A.IMD).
 In the future drive B will be valid on MAME (-flop2 a.imd)
 
 The file A.COM is built together with the packaged A.DSK
+
+## Custom library
+
+The `<arch/mbc200.h>` header supplies a set of functions that perform non-portable x1 specific behaviour.
 
 # Links
 
