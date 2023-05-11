@@ -130,6 +130,76 @@ set_crtc_reg(unsigned char register, unsigned char value)
 
 
 
+# Different Sanyo MBC models and disk formats
+
+It is possible to use CPMTOOLS to edit existing disk images for the Sanyo MBC computers family
+
+<code>
+
+# SAN1 Sanyo MBC-1000/1100/1150 - DSDD 48 tpi 5.25" - 256 x 16
+diskdef san1
+seclen 256
+tracks 80
+sectrk 16
+blocksize 2048
+maxdir 64
+skew 3
+boottrk 2
+os 2.2
+end
+
+# Sanyo MBC-1200/1250 - DSDD 96 tpi 5.25" - 256 x 16
+# Probably valid also for MBC-250/225/200
+# 256 byte sector, 1-16, 1:1, 96 tpi
+
+diskdef san2
+  seclen 256
+#  tracks 160
+  sectrk 16
+  blocksize 4096
+  maxdir 128
+  skew 3
+   tracks 80
+   heads 2
+   sides outback
+  boottrk 4
+  os 2.2
+end
+
+
+# Sanyo MBC-2000 - SSDD 96 tpi 5.25" - 256 x 16
+diskdef san3
+  seclen 256
+  tracks 80
+  sectrk 16
+  blocksize 2048
+  maxdir 64
+  skew 5
+  boottrk 4
+  os 2.2
+end
+
+
+# Sanyo MBC-3000 - DSDD 8" - 256 x 26
+diskdef san4
+  seclen 256
+   heads 2
+   sides outback
+  sectrk 26
+  blocksize 4096
+  maxdir 128
+  skew 6
+  boottrk 4
+  os 2.2
+  offset 3328
+end
+
+</code>
+
+Moreover the following appmake subtypes can be used:
+
+
+
 # Links
 
 * System disks: http://www.retroarchive.org/maslin/disks/sanyo/index.html
