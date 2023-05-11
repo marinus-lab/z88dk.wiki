@@ -92,7 +92,7 @@ The command line options to boot CP/M and use the created disk image will be som
 After the CP/M boot, change the virtual floppy disk image (choose A.IMD).
 In the future drive B will be valid on MAME (-flop2 a.imd)
 
-The file A.COM is built together with the packaged A.DSK
+The file A.COM is built together with the packaged A.IMD
 
 ## Custom library
 
