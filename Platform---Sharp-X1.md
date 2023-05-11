@@ -69,7 +69,7 @@ Loading data into the PCG is horrendously slow, so it's recommended that your ap
 
 ## Custom library
 
-The `<x1.h>` header supplies a set of functions that perform non-portable x1 specific behaviour.
+The `<arch/x1.h>` header supplies a set of functions that perform non-portable x1 specific behaviour.
 
 # Emulators
 
