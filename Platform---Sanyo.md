@@ -36,6 +36,10 @@ Library extras include the high resolution graphics support (640x400).
 A .imd disc image (and a .COM file) will be created as a result.
 
 ### Native terminal ESC sequences
+
+All the Sanyo models (including MBC1000/2000/3000) share the character set and the basic ESC sequences. 
+The MBC200/1200 models have extra ESC functions and graphics capabilities. 
+
 <code>
 $07 -> BEL
 $08 -> BS backspace, does NOT touch the right side of the text line
