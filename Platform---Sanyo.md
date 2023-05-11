@@ -130,7 +130,7 @@ set_crtc_reg(unsigned char register, unsigned char value)
 
 
 
-# Different Sanyo MBC models and disk formats
+## Different Sanyo MBC models and disk formats
 
 It is possible to use CPMTOOLS to edit existing disk images for the Sanyo MBC computers family
 
