@@ -35,6 +35,46 @@ Library extras include the high resolution graphics support (640x400).
 
 A .imd disc image (and a .COM file) will be created as a result.
 
+### Native terminal ESC sequences
+<code>
+$07 -> BEL
+$08 -> BS backspace, does NOT touch the right side of the text line
+$09 -> TAB
+$0A -> LF
+$0D -> CR
+$1A -> CLS
+
+$1B (ESC)
+
+ESC "Q"
+ESC "K"
+ESC "A" <<<--- 40 lines mode (not all the text attributes are supported, slow scroll)
+ESC "F"
+ESC "C" YY XX ?
+ESC "=" 32+Y 32+X -> change current text cursor/position (considering 0,0 as top-left position)
+ESC "S" YY XX -> set pixel
+ESC "R" YY XX -> reset pixel
+ESC "T" -> clear text up to end of the current line
+ESC "I" -> insert line at the current cursor position (scroll down the remaining text)
+ESC "B" -> delete line at the current cursor position (scroll up the remaining text)
+ESC "L" <length> #..# ---> Upload custom routine at $2000, lenght follows (MSB/LSB), max 3960 bytes
+ESC "JP" ---> Jump to custom routine at $2000
+ESC "G"
+ESC "M" <<<--- 33 lines mode (default)
+ESC "D" -> disable..?
+ESC "E" -> enable..?
+ESC "P0" YY XX YY XX
+ESC "P1" YY XX YY XX
+ESC "HR" -> get dump data from screen ($7D00 bytes)
+ESC "HT" n nnnn -> dump data to screen ($7D00 bytes)
+ESC "N" -> Invert the current picture
+ESC "?" -> reset terminal (cold reset)
+ESC "t" 0 -> attributes off
+ESC "t" 2 -> underline
+ESC "t" 4 -> Inverse on
+ESC "t" 6 -> Inverse on "+ underline"
+ESC "t" 8 -> line on top of the the text
+</code>
 
 ### Emulator hints
 
