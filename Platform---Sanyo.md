@@ -198,11 +198,11 @@ _end_
 
 Moreover the following cpm subtypes can be used:
 
-mbc200 or mbc1160 :   DSDD 96 tpi 5.25" 
+* mbc200 or mbc1160 :   DSDD 96 tpi 5.25" 
 
-mbc1100 :   DSDD 48 tpi 5.25"  (also readable as F: by the MBC200 series)
+* mbc1100 :   DSDD 48 tpi 5.25"  (also readable as F: by the MBC200 series)
 
-mbc2000 :   SSDD 96 tpi 5.25", 8085 CPU
+* mbc2000 :   SSDD 96 tpi 5.25", 8085 CPU
 
 # Links
 
