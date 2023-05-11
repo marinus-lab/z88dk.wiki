@@ -27,6 +27,7 @@ The Sanyo MBC models are CP/M compatible, so the [same base library](Platform---
 
 Library extras include the high resolution graphics support (640x400).
 
+![](https://user-images.githubusercontent.com/10224992/235151458-aa3e0854-4eda-4c19-9243-52eb54e195ea.png)
 
 ### Command Line
 
