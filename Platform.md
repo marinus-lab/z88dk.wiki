@@ -117,6 +117,7 @@ _Not all columns are visible. Horizontal scroll to see them._
 [Videoton TV Computer](Platform--TVC)| 16x24, 32x24 - default, 64x24 | No  | No | No | No | graphics.h partially supported |
 [VTech Laser 350/500/700](Platform--Laser-350-500-700) | 40x24  | 40x24 and 80x24 | 80x48,160x48,320x192 | No | 1 bit | |
 [VZ/Laser 200](Platform---VZ200) | 32x16| 32x12 (B&W)| 128x64 + 64x32| No | 1 bit| | 
+[Xerox 820 / Ferguson BigBoard](Platform---Xerox-820) | 80x24| 80x24 | 80x24| CP/M | 1bit (820ii only) | CP/M base libraries| 
 [Xircom Rex 6000](Platform---Xircom-REX6000) | No  | No | No | No | No | Graham Cobb's stdio library was due to be integrated into z88dk v1.6. The Rex supplies has its own library mostly divergent from the standard z88dk library | 
 [Z80 TV Game](Platform--Z80TVGame) | No  | 21x26 | 168x208 | no | 1bit | |
 [ZX80](Platform---Sinclair-ZX80) | 32x24| 32x24 (TXT)| 32x24 - default| 64x48[+graylib](library/graylib) | as for ZX81| Good compatibility with ZX81, tricks to try keeping the display stable| 
