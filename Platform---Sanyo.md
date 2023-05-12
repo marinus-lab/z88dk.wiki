@@ -132,6 +132,15 @@ set_crtc_reg(unsigned char register, unsigned char value)
 
 ## Different Sanyo MBC models and disk formats
 
+zcc is configured to chain appmake for the following disk types:
+
+* mbc200 or mbc1160 :   DSDD 96 tpi 5.25"  (with or without mbc200/1200 extras)
+
+* mbc1100 :   DSDD 48 tpi 5.25"  (also readable as F: by the MBC200 series)
+
+* mbc2000 :   SSDD 96 tpi 5.25", 8085 CPU
+
+
 It is possible to use CPMTOOLS to edit existing disk images for the Sanyo MBC computers family
 
 <code>
@@ -196,13 +205,6 @@ _end_
 
 </code>
 
-Moreover the following cpm subtypes can be used:
-
-* mbc200 or mbc1160 :   DSDD 96 tpi 5.25" 
-
-* mbc1100 :   DSDD 48 tpi 5.25"  (also readable as F: by the MBC200 series)
-
-* mbc2000 :   SSDD 96 tpi 5.25", 8085 CPU
 
 # Links
 
