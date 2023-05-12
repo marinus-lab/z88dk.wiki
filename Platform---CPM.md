@@ -154,9 +154,8 @@ Some hardware specific functions have been adapted to run on both native platorm
 * `-subtype=nabu`, `-subtype=nabubdos` ([NabuPC](Platform---Nabu))
 * `-subtype=v1050` (Visual Technology 1050)
 * `-subtype=x1` ([Sharp X1](Platform---Sharp-X1))
-* `-subtype=bigboard` (Xerox 820 / Ferguson BigBoard, 8" 77trk disk image format)
-* `-subtype=x820` (Xerox 820 / Ferguson BigBoard, 5" 40trk disk image format)
-* **-lx820ii** (Xerox 820ii sound and extras)
+* `-subtype=bigboard` ([Xerox 820 / Ferguson BigBoard](Platform---Xerox-820), 8" 77trk disk image format)
+* `-subtype=x820` ([Xerox 820 / Ferguson BigBoard](Platform---Xerox-820), 5" 40trk disk image format)
 * `-subtype=z80pack` Z80pack emulator floppy format
 
 Additionally, the following options support the following S100 video cards which were
