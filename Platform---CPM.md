@@ -142,7 +142,7 @@ Some hardware specific functions have been adapted to run on both native platorm
 * `-subtype=qc10` (Epson QX-10/QC-10)
 * `-subtype=osborne1` (Osborne 1)
 * `-subtype=kayproii` ([Kaypro II](Platform---Kaypro))
-* `-subtype=mbc200` (Sanyo MBC-200/225/1200/1250)
+* `-subtype=mbc200` ([Sanyo MBC-200/225/1200/1250](Platform---Sanyo))
 * `-subtype=mbc1100` (Sanyo MBC-1000/1100/1150, or MBC-1250 on drive F:)
 * `-subtype=mbc1160` (Sanyo MBC-1160 or MBC-200/1200/1250 with no extra lib)
 * `-subtype=mbc2000` (Sanyo MBC-2000)
