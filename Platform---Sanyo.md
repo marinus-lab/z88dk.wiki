@@ -209,3 +209,4 @@ _end_
 # Links
 
 * System disks: http://www.retroarchive.org/maslin/disks/sanyo/index.html
+* ROM and BIOS disassembly: https://github.com/z88dk/techdocs/tree/master/targets
