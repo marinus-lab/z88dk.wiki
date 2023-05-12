@@ -33,7 +33,7 @@ Library extras include the high resolution graphics support (640x400).
 
     zcc  +cpm -subtype=mbc200 -create-app program.c
 
-A .imd disc image (and a .COM file) will be created as a result.
+A .imd disc image (including a .COM file) will be created as a result.
 
 ### Native terminal ESC sequences
 
