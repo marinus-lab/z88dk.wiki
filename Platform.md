@@ -54,10 +54,6 @@ _Not all columns are visible. Horizontal scroll to see them._
 [Lambda 8300](Platform---Lambda) |  32x24 (TXT)| No | 64x48 |  No | 1 bit* | (via tape output) | 
 [LM-80C](Platform--LM80C)| 32x24 | 32x24 | 256x192 | No | PSG |
 [Lviv/Lvov PK-01](Platform---Lviv)| Yes |  32x32 | 256x256 | No | No |
-[Osborne 1](Platform---Osborne)| 52x24 |  No | 104x48| CP/M | No | Extension library to the CP/M base (* an official HW mod permitted higher resolutions)| 
-[Otrona Attachè](Platform---Otrona) | 80x25 (ADM3) | No |  320x240 | CP/M | No | Extension library to the CP/M base | 
-[Sanyo MBC-200/1200](Platform---Sanyo) | 80x33 | No | 640x400 | CP/M | 1 bit | Extension library to the CP/M base |
-[Memotech MTX](Platform---Memotech-MTX)| 40x24| [24..85x24](Platform---MSX#the-vtansi-console-driver) (Colour)| 256x192 | CP/M | PSG | Most of GFXLIB by Rafael de Oliveira Jannone| 
 [Micro 8085](Platform--Micro8085) | - |  - | - | No | No |
 [MicroBee](Platform---Microbee)| Yes |  40x25,64x16,80x24 | 80x50,128x32,160x48 and optional 640x275, 512x256, 320x275, 160x75 | CP/M | 1 bit| Native console: 64x16 when in RUNM mode, 80x24 when used as an extension library to the CP/M base | 
 [Mikro 80](Platform--Mikro80) | 64x32 |  64x32 | 128x64 | No | No |
@@ -68,7 +64,10 @@ _Not all columns are visible. Horizontal scroll to see them._
 [Grundy Newbrain](Platform---Grundy-Newbrain)| Yes | No | No* | (CP/M) | No | * could work on expanded systems in non-standard mode, via [stream functions](Platform---Grundy-Newbrain#newbrain-specific-functions) | 
 [Nichibutsu My Vision](Platform---Nichibutsu-My-Vision) | No |  32x24 | 256x192 | No | PSG |
 [Nintendo Gameboy](Platform---Gameboy)| 20x18 | 20x18 | 40x36 | No | No | Uses GBDK library | 
+[Osborne 1](Platform---Osborne)| 52x24 |  No | 104x48| CP/M | No | Extension library to the CP/M base (* an official HW mod permitted higher resolutions)| 
 [v6z80p (OSCA)](Platform---OSCA) | 40x24| 40x24| 320x200 | Yes | No | 2 different file access libraries | 
+[Otrona Attachè](Platform---Otrona) | 80x25 (ADM3) | No |  320x240 | CP/M | No | Extension library to the CP/M base | 
+[Memotech MTX](Platform---Memotech-MTX)| 40x24| [24..85x24](Platform---MSX#the-vtansi-console-driver) (Colour)| 256x192 | CP/M | PSG | Most of GFXLIB by Rafael de Oliveira Jannone| 
 [Pac Man HW](Platform---Pacman)| 28x36| No |  84x72* | No | No lib | * the special font provided in support/pacman must be used| 
 [PC-6001](Platform---NEC-PC6001) | 32x16, 32x24| 32x16 | 64x48, 128x192, 256x192 | No | PSG only | | 
 [PC-8801](Platform---NEC-PC8801) | 40x25, 80x25 | 40x25, 80x25 | 160x100, 600x200 | No | 1 bit + PSG | Sound supported only on MKII or later models, higher pitch is expected with higher CPU clocks |
@@ -85,6 +84,7 @@ _Not all columns are visible. Horizontal scroll to see them._
 [(Robotron) VEB Mikroelektronik HC-900, KC85/2..KC85/5](Platform---KC) | 40x32| 40x32 | 320x256 | No | No | Model variants: HC-900 KC85/2..KC85/5 | 
 [SAM Coupé](Platform--Sam-Coupe.md)| 32x24| [24..85x24](Platform---Sinclair-ZX-Spectrum#the-vtansi-console-driver) (Colour) |  256x192 512x192  | No | PSG (SA1099 eTracker)+1 bit| Sprite Pack. Music might play at a higher pitch due to CPU frequency. | 
 [Samsung SPC-1000](Platform-Samsung-SPC-1000)| 32x16 | 32x16 + 32x24 | 64x32 + 256x192 | No | Yes | VDP extension is supported
+[Sanyo MBC-200/1200](Platform---Sanyo) | 80x33 | No | 640x400 | CP/M | 1 bit | Extension library to the CP/M base |
 [Sega Master System](Platform---SMS) / (Game Gear) | 32x24 (20x16) | 32x24| 256x192 || PSG (+ 1 bit) | |
 [Sega SC-3000/Sega SG-1000](Platform---Sega-SC3000) | 40x24 | [24..85x24](Platform---MSX#the-vtansi-console-driver) (Colour) |  256x192 | No | PSG (+ 1 bit)  | Most of GFXLIB by Rafael de Oliveira Jannone | 
 [Sharp PC-G8xx, PC-E2xx](Platform---Sharp-PC)| No | 24x4 *(24x6 / 36x8)|  | 143x47 (G850 only) | No | 1 bit** | *(-clib=g850b / -clib=g850) **HW required |
