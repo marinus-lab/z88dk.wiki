@@ -5,7 +5,7 @@
 * [x] Native console output
 * [x] Native console input
 * [ ] ANSI vt100 engine
-* [ ] Generic console
+* [x] Generic console
     * [ ] Redefinable font
     * [ ] UDG support
     * [ ] Paper colour
