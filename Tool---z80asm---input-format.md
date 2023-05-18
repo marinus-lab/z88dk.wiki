@@ -47,9 +47,12 @@ This allows breaking a long line, e.g.
 ### Multiple Statements
 
 Multiple statements can be written in a physical line by separating
-them with a backslash, e.g.
+them with a backslash or a colon, e.g.
 
     ld a, 1 \ ret   ; -> 3e 01 c9
+    ld a, 1 : ret   ; -> 3e 01 c9
+
+Note: the colon is still accepted as a label suffix and as an operator in the ternary condition ```cond ? t : f```.
 
 ### Comments
 
