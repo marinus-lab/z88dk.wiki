@@ -280,6 +280,8 @@ otherwise. The `ELSE` clause is optional. This structure may be nested.
 Optional `ELIF` clauses may be added to check for other conditions if the 
 previous conditions failed.
 
+Note: These directives can preceded by a hash to allow for compatibility with the C preprocessor.
+
 ### IFDEF name ... [ELIFDEF name] ... [ELSE] ... ENDIF
 
 Check if the give symbol name is defined and assembles the lines up to the `ELSE`
@@ -288,6 +290,8 @@ The `ELSE` clause is optional. This structure may be nested.
 
 Optional `ELIFDEF`|`ELINDEF` clauses may be added to check for other symbols 
 if the previous conditions failed.
+
+Note: These directives can preceded by a hash to allow for compatibility with the C preprocessor.
 
 ### IFNDEF name ... [ELIFNDEF name] ... [ELSE] ... ENDIF
 
@@ -298,11 +302,15 @@ otherwise. The `ELSE` clause is optional. This structure may be nested.
 Optional `ELIFDEF`|`ELINDEF` clauses may be added to check for other symbols 
 if the previous conditions failed.
 
+Note: These directives can preceded by a hash to allow for compatibility with the C preprocessor.
+
 ### INCLUDE "filename"
 
 Include the given file in the current assembly position. The file is searched in
 the path pointed by the `-IPATH` options. Detects and reports an attempt to
 recursively include the same file.
+
+Note: This directives can preceded by a hash to allow for compatibility with the C preprocessor.
 
 ### INVOKE expression
 
