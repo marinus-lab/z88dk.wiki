@@ -1,0 +1,50 @@
+#  Visual Technology - Visual 1050
+
+## Classic library support (`+cpm -subtype=v1050`)
+
+* [x] Native console output
+* [x] Native console input
+* [x] ANSI vt100 engine
+* [x] Generic console
+    * [x] Redefinable font
+    * [x] UDG support
+    * [ ] Paper colour
+    * [ ] Ink colour
+    * [x] Inverse attribute
+    * [ ] Bold attribute
+    * [ ] Underline attribute
+* [ ] Lores graphics
+* [x] Hires graphics (partial support)
+* [ ] PSG sound
+* [ ] One bit sound
+* [ ] Inkey driver
+* [ ] Hardware joystick
+* [x] File I/O
+* [ ] Interrupts
+* [ ] RS232
+
+The Visual 1050 is CP/M compatible, so the [same base library](Platform---CPM) can be used.
+
+Library extras include the high resolution graphics support (640x300).
+
+
+### Command Line
+
+    zcc  +cpm -subtype=v1050 -create-app program.c
+    zcc  +cpm -subtype=v1050 -create-app -clib=ansi program.c
+    zcc  +cpm -subtype=v1050 -create-app --generic-console program.c
+
+A .imd disc image (including a .COM file) will be created as a result.
+
+
+### Native terminal ESC sequences
+
+The Visual 1050 is natively able to work in VT100 mode, but the overall behavior is sightly different than when using the VT-ansi libraries.
+
+
+### Emulator hints
+
+[MAME](http://www.mamedev.org/) supports the Visual 1050. 
+
+The system disks can be found in the Don Maslin's collection
+
