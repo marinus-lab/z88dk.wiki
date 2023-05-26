@@ -44,7 +44,7 @@ Once you've got the function it's time to create a library file. The contents of
 The library file will be built by `{z88dk}/libsrc/Makefile` so here you need to the following at the top:
 
 ```
-TOCREATE += $(call check_target,machine,machine_clib.lib)
+TOCREATE += $(call check_target,[machineid],[machineid]_clib.lib)
 ```
 
 
