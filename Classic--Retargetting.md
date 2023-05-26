@@ -2,6 +2,8 @@
 
 Adding a new platform target to z88dk can be a fairly simple process depending on the commonality with existing targets. For example, to add a new TMS9918 target can be just a few hours work, with most of that time spent testing keyboard handling.
 
+In this documentation, we will refer to {z88dk} as the directory where z88dk is installed, and [machineid] as the system we are targetting.
+
 ## Basic levels of support
 
 A minimal port should consist of the following items:
@@ -13,11 +15,16 @@ A minimal port should consist of the following items:
 
 ### ZCC configuration file
 
+Location: {z88dk}/lib/config/[machineid].cfg
+
 The configuration file tells zcc where to find the crt0, library file and defines any pre-processor macros that can be used to identify the target.
 
 They are relatively small files, so it's usually best to copy the file from a target with similar hardware and search and replace the references for your chosen identifier.
 
 ### The crt0 file
+
+Location Example:  {z88dk}/lib/target/<target>/classic/[machineid]_crt0.asm
+The actual location and name of the crt0 file is specified within the ZCC Configuration file.
 
 The crt0 file contains the entry point and is responsible for defining the memory layout, setting up the assembler sections and defining constants such as CPU speed that are used by the library.
 
