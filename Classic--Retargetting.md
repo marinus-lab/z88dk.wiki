@@ -36,7 +36,7 @@ Again, it's easiest just to copy the file from a similar target and adjust memor
 
 _Note_ although the function is named `fputc_cons_native`, both library and user code call the function named `fputc_cons`. The crt0 (via `lib/crt/classic/crt_runtime_selection.asm`) sets up an alias `fputc_cons=fputc_cons_native` should printing by the firmware be the desired output.
 
-Once you've got the function it's time to create a library file. The contents of a library file are (by convention) defined in `{z88dk}/libsrc/machineid.lst`. The minimal contents of that file would be:
+Once you've got the function it's time to create a library file. The contents of a library file are (by convention) defined in `{z88dk}/libsrc/[machineid].lst`. The minimal contents of that file would be:
 
     target/[machineid]/stdio/fputc_cons_native
     @stdio/stdio.lst
