@@ -23,7 +23,7 @@ They are relatively small files, so it's usually best to copy the file from a ta
 
 ### The crt0 file
 
-Location Example:  {z88dk}/lib/target/<target>/classic/[machineid]_crt0.asm
+Location Example:  {z88dk}/lib/target/[machineid]/classic/[machineid]_crt0.asm
 The actual location and name of the crt0 file is specified within the ZCC Configuration file.
 
 The crt0 file contains the entry point and is responsible for defining the memory layout, setting up the assembler sections and defining constants such as CPU speed that are used by the library.
