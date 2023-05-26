@@ -125,6 +125,7 @@ Some hardware specific functions have been adapted to run on both native platorm
 * `-subtype=gemini` ([Gemini Galaxy](Platform---Gemini))
 * `-subtype=microbee` ([MicroBEE](Platform---Microbee))
 * **-lnewbrain_cpm** ([Grundy NewBrain](Platform---Grundy-Newbrain))
+* `-subtype=televideo` (Televideo TS-80x disk format) 
 * `-subtype=tiki100` ([Tiki-100 (formerly Kon-Tiki)](Platform---Tiki100))
 * **-ltrs80_cpm**, **-lgfxtrs80**, **-lgfxeg2000** ([Tandy Radio Shack 80 and clones](Platform---TRS80))
 * `-subtype=zxplus3` ([Sinclair ZX Spectrum](Platform---Sinclair-ZX-Spectrum))
