@@ -154,6 +154,7 @@ Some hardware specific functions have been adapted to run on both native platorm
 * `-subtype=lynx` ([Camputers Lynx](Platform---Camputers-Lynx))
 * `-subtype=nabu`, `-subtype=nabubdos` ([NabuPC](Platform---Nabu))
 * `-subtype=v1050` ([Visual Technology - Visual 1050](Platform---Visual-1050))
+* `-subtype=vt180` (DEC VT-180 disk image format)
 * `-subtype=x1` ([Sharp X1](Platform---Sharp-X1))
 * `-subtype=bigboard` ([Xerox 820 / Ferguson BigBoard](Platform---Xerox-820), 8" 77trk disk image format)
 * `-subtype=x820` ([Xerox 820 / Ferguson BigBoard](Platform---Xerox-820), 5" 40trk disk image format)
