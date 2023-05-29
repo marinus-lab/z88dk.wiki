@@ -11,9 +11,13 @@ Library extras include the graphics support (320x240).
 
 A .dsk disc image will be created as a result.
 
+It is also possible to add "-Cz--container=imd" and produce a .imd file
+
+
 ### Emulator hints
 
-Please be aware that [MAME](http://www.mamedev.org/) is not yet working correctly and instabilities may happen. 
+Please be aware that [MAME](http://www.mamedev.org/) is not yet working correctly and instabilities may happen.
+Later versions seem more stable but may fail booting CP/M.
 
 The command line options to boot CP/M and use the created disk image will be something like:
 
