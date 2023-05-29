@@ -6,9 +6,14 @@ Library extras include the graphics support for 104x48 low resolution graphics.
 
 ### Command Line
 
+To create a Double Density disk image:
     zcc  +cpm -subtype=osborne1 -create-app program.c
 
-A .dsk in Osborne1 format will be generated.
+To create a Single Density disk image:
+    zcc  +cpm -subtype=osborne1 -create-app program.c
+
+A .imd file will be generated (other formats are available, please explore the appmake options and /lib/config/cpm.cfg).
+
 
 ### Emulator hints
 
