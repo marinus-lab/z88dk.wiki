@@ -89,6 +89,16 @@ The SDLTRS emulator supports it, but it appears not being able to properly refre
     -lgrafyx4
 
 
+## CP/M on TRS80 Model IV
+
+The CP/M libraries provide a target specific configuration for the Model IV to build disk images for the Montezuma CP/M.
+Sound is supported.
+At the moment the only working graphics options are the ones for the "Micro-Tech Grafyx Solutions" boards.
+
+    zcc +cpm -create-app -subtype=montezuma -lgrafyx4 program.c
+
+
+
 ## Links
 
 http://en.wikipedia.org/wiki/TRS_80
