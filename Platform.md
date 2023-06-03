@@ -8,6 +8,7 @@ _Not all columns are visible. Horizontal scroll to see them._
  |---|---|---|---|---|---|---|
 [ABC80](Platform---Luxor-ABC80) | Yes | 40x24 | 78x72 | No | No | 
 [ABC800](Platform---Luxor-ABC800)| Yes | No | No | No | No | Untested |
+[Agon Light](Platform---AgonLight) | Yes | Yes | Yes| No | No | |
 [MITS Altair 8800](Platform--Altair8800) | Yes | No | No | No | No | |
 [Alphatronic PC](Platform---Alphatronic-PC)| No | 40x24 80x24 | 80x48 160x48 | No | No |
 [Amstrad CPC](Platform---Amstrad-CPC)| Yes |  Yes | 640x200[+graylib](library/graylib)| Yes | PSG | CPCRSlib partially imported (no tiles) |
