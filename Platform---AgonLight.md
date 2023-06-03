@@ -1,6 +1,9 @@
-## Hardware summary
+## Hardware summary
 
-* 
+* eZ80 @18MHz with 128KB flash 8KB SRAM
+* 512kb SRAM
+* ESP32 providing 320x200 64 colors, 512x384 16 colors, 640x480 16 colors, 1024x768 2 colors.
+ 
 
 ## Classic library support (`+aron`)
 
@@ -26,7 +29,7 @@
 * [ ] One bit sound  (on the keyboard speaker)
 * [ ] Inkey driver
 * [ ] Hardware joystick
-* [ ] File I/O (MSXDOS + MSXDOS2)
+* [ ] File I/O
 * [ ] Interrupts
 * [ ] RS232
 
@@ -34,4 +37,12 @@
 
     zcc +agon adv_a.c
 
-This will generate two files, **a.bin** 
+This will generate the file `a.bin` which can be copied to the devices SD card.
+
+## CPU support
+
+At present, z88dk generates programs that run in 64k ADL=0 mode
+
+## Screen modes
+
+
