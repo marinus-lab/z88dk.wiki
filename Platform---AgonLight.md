@@ -29,7 +29,7 @@
 * [ ] One bit sound  (on the keyboard speaker)
 * [ ] Inkey driver
 * [ ] Hardware joystick
-* [ ] File I/O
+* [x] File I/O
 * [ ] Interrupts
 * [ ] RS232
 
