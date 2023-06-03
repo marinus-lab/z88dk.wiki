@@ -59,3 +59,9 @@ The target starts up by default in mode 1, this can be changed using the pragma 
 ## Fonts and UDGs
 
 The Agon supports an 8x8 font, which can be changed using `IOCTL_GENCON_SET_FONT32`. Up to 128 UDGs are supported and can be set using `IOCTL_GENCON_SET_UDGS`. Note that at present, `cvpeek()` can only detect characters with codes in the range 32 to 127.
+
+
+## Resources
+
+* https://www.thebyteattic.com/p/agon.html
+* https://github.com/astralaster/agon-light-emulator
