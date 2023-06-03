@@ -5,7 +5,7 @@
 * ESP32 providing 320x200 64 colors, 512x384 16 colors, 640x480 16 colors, 1024x768 2 colors.
  
 
-## Classic library support (`+aron`)
+## Classic library support (`+agon`)
 
 * [x] Native console output
 * [x] Native console input
@@ -44,5 +44,15 @@ This will generate the file `a.bin` which can be copied to the devices SD card.
 At present, z88dk generates programs that run in 64k ADL=0 mode
 
 ## Screen modes
+
+Mode switching is delegated to the VDP and all dimensions are dynamically obtained. At the time of writing the following screen modes are available:
+
+| Mode number | Graphics Resolution | Text Resolution | # Colours |
+| 0 | 1024x768 | 128x96 | 2 |
+| 1 | 512x384 | 64x48 | 16 |
+| 2 | 320x200 | 40x25 | 64 |
+| 3 | 640x480 | 80x60 | 16 |
+
+The target starts up by default in mode 1, this can be changed using the pragma `CLIB_DEFAULT_SCREEN_MODE` and setting to a mode number.
 
 
