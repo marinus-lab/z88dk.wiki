@@ -48,6 +48,7 @@ At present, z88dk generates programs that run in 64k ADL=0 mode
 Mode switching is delegated to the VDP and all dimensions are dynamically obtained. At the time of writing the following screen modes are available:
 
 | Mode number | Graphics Resolution | Text Resolution | # Colours |
+|-|-|-|-|
 | 0 | 1024x768 | 128x96 | 2 |
 | 1 | 512x384 | 64x48 | 16 |
 | 2 | 320x200 | 40x25 | 64 |
@@ -55,4 +56,6 @@ Mode switching is delegated to the VDP and all dimensions are dynamically obtain
 
 The target starts up by default in mode 1, this can be changed using the pragma `CLIB_DEFAULT_SCREEN_MODE` and setting to a mode number.
 
+## Fonts and UDGs
 
+The Agon supports an 8x8 font, which can be changed using `IOCTL_GENCON_SET_FONT32`. Up to 128 UDGs are supported and can be set using `IOCTL_GENCON_SET_UDGS`. Note that at present, `cvpeek()` can only detect characters with codes in the range 32 to 127.
