@@ -48,7 +48,9 @@ The output code can be optionally relocated, but its default position is at $520
 
 The following command will build a .CMD system file, ready for almost all the existing emulators:
 
-    zcc  +trs80 -lndos -lm -create-app -subtype=disk program.c
+    zcc  +trs80 -lndos -lm -create-app -subtype=cmd program.c
+
+    zcc  +trs80 -lm -create-app -subtype=disk program.c
 
 
 
@@ -65,6 +67,26 @@ To load such program from tape first type 'SYSTEM' to exit BASIC, then at the '*
 When the program is in memory, type '/' to run it.
 
 To speed-up the loading a bit in WAV mode you can modify the appmake options, just edit {z88dk}/lib/config/trs80.cfg and insert the '-Cz--fast' parameter in the wav subtype section.   If necessary the volume can be raised too, with the "-Cz--loud" option.
+
+
+### Model II
+
+Use the example above for the "CMD" formats.
+
+To create a CP/M compatible program:
+
+    zcc  +cpm -subtype=lifeboat  -lm -create-app -subtype=cmd program.c
+
+In place of "lifeboat", you can use:
+
+	lifeboat	- ATON CP/M and LifeBoat CP/M (TRS-80 Model II only)
+	ptcpm		- Pickels & Trout CP/M
+	fmgcpm		- FMG CP/M
+
+
+To add support the the Model II "business graphics" (80x72 pixel), add "-lgfxtrs80m2" to any of the suggested build commands (TRS-DOS or CP/M).  Similarly the graphics extensions are allowed.
+
+
 
 
 ## Optional graphics hardware
