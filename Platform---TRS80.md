@@ -88,6 +88,8 @@ To add support the the Model II "business graphics" (80x72 pixel), add "-lgfxtrs
 
 Similarly the graphics extensions are allowed.
 
+Sound is supported.
+
 
 
 
@@ -113,13 +115,20 @@ The SDLTRS emulator supports it, but it appears not being able to properly refre
     -lgrafyx4
 
 
-## CP/M on TRS80 Model IV
+## CP/M on TRS80
 
-The CP/M libraries provide a target specific configuration for the Model IV to build disk images for the Montezuma CP/M.
-Sound is supported.
-At the moment the only working graphics options are the ones for the "Micro-Tech Grafyx Solutions" boards.
+The CP/M libraries provide target specific configurations (see also the Model II section above).
+
+The graphics extensions are allowed amd sound is supported.
+
+Build example:
 
     zcc +cpm -create-app -subtype=montezuma -lgrafyx4 program.c
+
+In place of "montezuma", you can use:
+
+	omikron		- Omikron mapper for the Model I
+	montezuma	- Montezuma CP/M for the Model 4
 
 
 
