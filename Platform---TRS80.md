@@ -84,7 +84,9 @@ In place of "lifeboat", you can use:
 	fmgcpm		- FMG CP/M
 
 
-To add support the the Model II "business graphics" (80x72 pixel), add "-lgfxtrs80m2" to any of the suggested build commands (TRS-DOS or CP/M).  Similarly the graphics extensions are allowed.
+To add support the the Model II "business graphics" (80x72 pixel), add "-lgfxtrs80m2" to any of the suggested build commands (TRS-DOS or CP/M).
+
+Similarly the graphics extensions are allowed.
 
 
 
