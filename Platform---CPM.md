@@ -129,11 +129,11 @@ Some hardware specific functions have been adapted to run on both native platorm
 * `-subtype=televideo` (Televideo TS-80x disk format) 
 * `-subtype=tiki100` ([Tiki-100 (formerly Kon-Tiki)](Platform---Tiki100))
 * **-ltrs80_cpm**, **-lgfxtrs80**, **-lgfxtrs80m2**, **-lgfxeg2000**, **-lgrafyx4**, **-lgrafyx4_3**  ([TRS-80 and clones](Platform---TRS80))
-* `-subtype=omikron` ([TRS-80 Model I, Omikron CP/M disk image](Platform---TRS80))
-* `-subtype=lifeboat`, **-lgfxtrs80m2** ([TRS-80 Model II, LifeBoat or ATON CP/M disk image](Platform---TRS80))
-* `-subtype=ptcpm`, **-lgfxtrs80m2** ([TRS-80 Model II, Pickles & Trout CP/M disk image](Platform---TRS80))
-* `-subtype=fmgcpm`, **-lgfxtrs80m2** ([TRS-80 Model II, FMG CP/M disk image](Platform---TRS80))
-* `-subtype=montezuma` ([TRS-80 Model 4, Montezuma CP/M disk image](Platform---TRS80))
+* `-subtype=omikron` ([TRS-80 Model I](Platform---TRS80)) Omikron CP/M disk image
+* `-subtype=lifeboat`, **-lgfxtrs80m2** ([TRS-80 Model II](Platform---TRS80)) LifeBoat or ATON CP/M disk image
+* `-subtype=ptcpm`, **-lgfxtrs80m2** ([TRS-80 Model II](Platform---TRS80)) Pickles & Trout CP/M disk image
+* `-subtype=fmgcpm`, **-lgfxtrs80m2** ([TRS-80 Model II](Platform---TRS80)) FMG CP/M disk image
+* `-subtype=montezuma` ([TRS-80 Model 4](Platform---TRS80)) Montezuma CP/M disk image
 * `-subtype=zxplus3` ([Sinclair ZX Spectrum](Platform---Sinclair-ZX-Spectrum))
 * **-lgfxzcn** ([Amstrad NC-100/NC-200](Platform---Amstrad-NC)) 480x64 graphics on ZCN
 * `-subtype=kaypro83` ([Kaypro 83](Platform---Kaypro)) 
