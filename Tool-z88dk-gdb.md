@@ -10,7 +10,7 @@ Compile your application with the -debug option:
 
     ./mame spectrum -window -nomaximize -resolution0 768x576 -debug -debugger gdbstub -debugger_port 1337
 
-## Run on [Fuse fork for Windows](https://github.com/speccytools/fuse/releases/tag/gdbserver)
+## Run on [Fuse fork for Windows](https://github.com/speccytools/fuse/releases)
 
 Start Fuse, select "GDBServer...", select "Enabled"
 
