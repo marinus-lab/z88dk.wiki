@@ -43,6 +43,12 @@ This will generate the file `a.bin` which can be copied to the devices SD card.
 
 At present, z88dk generates programs that run in 64k ADL=0 mode
 
+## MOS Command support
+
+Applications created by z88dk can be run as MOS executables (that is accept command line arguments), simply move the binary to the MOS directory on the SD card.
+
+Command line processing can be disabled by compiling with `-pragma-define:CRT_ENABLE_COMMANDLINE=0`.
+
 ## Screen modes
 
 Mode switching is delegated to the VDP and all dimensions are dynamically obtained. At the time of writing the following screen modes are available:
