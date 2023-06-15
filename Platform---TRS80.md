@@ -132,6 +132,12 @@ In place of "montezuma", you can use:
 
 
 
+To get the trs80gp emulator booting CP/M on the Model I:
+
+	trs80gp -m1 -omikron omikron_cpm221a1.dmk
+
+
+
 ## Links
 
 http://en.wikipedia.org/wiki/TRS_80
