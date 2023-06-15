@@ -117,9 +117,9 @@ The SDLTRS emulator supports it, but it appears not being able to properly refre
 
 ## CP/M on TRS80
 
-The CP/M libraries provide target specific configurations (see also the Model II section above).
+The CP/M libraries provide target specific configurations.
 
-The graphics extensions are allowed amd sound is supported.
+The graphics extensions are allowed and sound is supported.
 
 Build example:
 
@@ -128,8 +128,10 @@ Build example:
 In place of "montezuma", you can use:
 
 	omikron		- Omikron mapper for the Model I
+	merchant	- Memory Merchant for the Model III
 	montezuma	- Montezuma CP/M for the Model 4
 
+For the Model II see the ection above.
 
 
 To get the trs80gp emulator booting CP/M on the Model I:
