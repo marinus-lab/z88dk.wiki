@@ -133,6 +133,7 @@ Some hardware specific functions have been adapted to run on both native platorm
 * `-subtype=lifeboat`, **-lgfxtrs80m2** ([TRS-80 Model II](Platform---TRS80)) LifeBoat or ATON CP/M disk image
 * `-subtype=ptcpm`, **-lgfxtrs80m2** ([TRS-80 Model II](Platform---TRS80)) Pickles & Trout CP/M disk image
 * `-subtype=fmgcpm`, **-lgfxtrs80m2** ([TRS-80 Model II](Platform---TRS80)) FMG CP/M disk image
+* `-subtype=merchant`, ([TRS-80 Model III](Platform---TRS80)) Memory Merchant CP/M disk image
 * `-subtype=montezuma` ([TRS-80 Model 4](Platform---TRS80)) Montezuma CP/M disk image
 * `-subtype=zxplus3` ([Sinclair ZX Spectrum](Platform---Sinclair-ZX-Spectrum))
 * **-lgfxzcn** ([Amstrad NC-100/NC-200](Platform---Amstrad-NC)) 480x64 graphics on ZCN
