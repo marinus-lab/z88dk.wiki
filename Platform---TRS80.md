@@ -140,7 +140,7 @@ To get the trs80gp emulator booting CP/M on the Model I:
 
 ## Links
 
-http://en.wikipedia.org/wiki/TRS_80
+http://48k.ca/trs80gp.html
 
 http://ht.homeserver.hu/html/english.html
 
