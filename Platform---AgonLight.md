@@ -26,7 +26,7 @@
     * [ ] Arkos2 Player (AY)
     * [ ] WYZ Player (AY)
     * [ ] Vortex tracker (AY)
-* [ ] One bit sound  (on the keyboard speaker)
+* [ ] One bit sound 
 * [ ] Inkey driver
 * [ ] Hardware joystick
 * [x] File I/O
