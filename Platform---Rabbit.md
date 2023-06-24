@@ -107,14 +107,11 @@ To test the module you can run the example.c program provided in the examples/rc
 
 #### Rabbit specific mnemonic support
 
-Only the changes absolutely necessary for the compiler to produce valid assembler output is currently implemented.
-For instance, the ioi and ioe mnemonics necessary to program the Rabbit's I/O must be written using DEFB directives, look at the example codes and also the file "bootstrap.asm" for ideas.
-
-Also the interrupt handling mnemonics etc are not handled in the assembler.
+Support has been completed in both sccz80 and z80asm.
 
 #### Native multiplication etc. support
 
-The Rabbit has a number of nice features not found in the Z80 series, (at least not in the official version), such as multiplication.  This is not still used since it requires alterations to the compiler.
+The Rabbit has a number of nice features not found in the Z80 series, (at least not in the official version), such as multiplication.  Currently on integer multiplication has been provided using the native `32_16x16` signed multiply instruction.
 
 Several differences between the R2000 and Z80/Z180 opcodes exist. Summarised by Section 19 in [this document](https://github.com/z88dk/techdocs/blob/master/rabbit/r2k-0190069_p.pdf).
 
