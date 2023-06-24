@@ -1,5 +1,5 @@
 
-## Fixed point maths (z80/z80n/ez80_z80/Rabbit)
+## Fixed point maths (z80/z80n/z180/ez80_z80/Rabbit)
 
 The classic library provides a Q8.8 fixed point ( 1 sign bit, 7 bits integer, 8 bits fraction) maths library that is defined via `<math/math_fix16.h>`. A full range of mathematical functions are available, however due to the limited size of the data type accuracy may be limited.
 
