@@ -40,8 +40,8 @@ An .img disc image (including a .COM file) will be created as a result.
 
 ### Graphics support
 
-The resolution of the display is 512x256. CP/M itself uses a 6x10 font to provide a
-80x24 display. The generic console supplied by z88dk uses the more portable 8x8
+The resolution of the display is 512x256. Under cP/M itself a 6x10 font is used to provide a
+80x24 text display. The generic console supplied by z88dk uses the more portable 8x8
 font format and provides a text resolution of 64x32.
 
 The graphics primitives by default use a resolution of 512x256, calling 
