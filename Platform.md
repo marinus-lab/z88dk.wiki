@@ -109,6 +109,7 @@ _Not all columns are visible. Horizontal scroll to see them._
 [TI83+](Platform---TI-Calculators)| 16x8 | 32x8 (B&W)  | 128x64 [+graylib](library/graylib)| No | 1 bit| Sound output via infrared port|
 [TI85](Platform---TI-Calculators)| 21x8 | 32x8 (B&W)  | 128x64| No | 1 bit| Sound output via infrared port| 
 [TI86](Platform---TI-Calculators)| 21x8 | 32x8 (B&W)  | 128x64| No | 1 bit| Sound output via infrared port| 
+[TIM-011](Platform---TIM011) | 80x24| 64x32 | 512x256 | CP/M | No  | CP/M base libraries| 
 [TIKI-100](Platform---Tiki100) | Yes | 128x32,64x32,32x32 | 1024x256 | CP/M | PSG only | Extension library to the CP/M base| 
 [Toshiba Pasopia 7](Platform---Toshiba-Pasopia7) | No | 40x25 | 80x25 | No | No | |
 [TRS-80](Platform---TRS80) | 64x16 (80x72) | 64x16 - default| 128x48 384x192 512x192 640x240 | No | 1 bit| Sound output via cassette port, 80x72 on Model II |

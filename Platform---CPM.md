@@ -165,6 +165,7 @@ Some hardware specific functions have been adapted to run on both native platorm
 * `-subtype=bic` (A5105/BIC)
 * `-subtype=lynx` ([Camputers Lynx](Platform---Camputers-Lynx))
 * `-subtype=nabu`, `-subtype=nabubdos` ([NabuPC](Platform---Nabu))
+* `-subtype=tim011` ([TIM-011](Platform---TIM011))
 * `-subtype=v1050` ([Visual Technology - Visual 1050](Platform---Visual-1050))
 * `-subtype=vt180` (DEC VT-180 disk image format)
 * `-subtype=x1` ([Sharp X1](Platform---Sharp-X1))

@@ -1,0 +1,58 @@
+## Hardware summary
+
+* z180 @ 12.288MHz
+* 256kb RAM
+* 512x256 4 shade green display (32kb VRAM)
+
+## Classic library support (`+cpm -subtype=tim011`)
+
+* [x] Native console output
+* [x] Native console input
+* [ ] ANSI vt100 engine
+* [x] Generic console
+    * [x] Redefinable font
+    * [x] UDG support
+    * [x] Paper colour
+    * [x] Ink colour
+    * [x] Inverse attribute
+    * [x] Bold attribute
+    * [x] Underline attribute
+* [ ] Lores graphics
+* [x] Hires graphics
+* [ ] PSG sound
+* [ ] One bit sound
+* [ ] Inkey driver
+* [ ] Hardware joystick
+* [x] File I/O
+* [ ] Interrupts
+* [ ] RS232
+
+The TIM-011 usually boots into CP/M 3, so the [same base library](Platform---CPM) can be used.
+
+The TIM-011 subtype provides support for high resolution graphics and generic console as well as producing a suitable disc image.
+
+### Command Line
+
+    zcc  +cpm -subtype=tim011 -create-app program.c
+    zcc  +cpm -subtype=tim011 -create-app --generic-console program.c
+
+An .img disc image (including a .COM file) will be created as a result.
+
+### Graphics support
+
+The resolution of the display is 512x256. CP/M itself uses a 6x10 font to provide a
+80x24 display. The generic console supplied by z88dk uses the more portable 8x8
+font format and provides a text resolution of 64x32.
+
+The graphics primitives by default use a resolution of 512x256, calling 
+`gfx_set_fatpix(1)` will double pixels horizontally, creating a resolution of
+256x256.
+
+The machine supports a scroll register for scrolling the screen which is used by
+the generic console.
+
+### Emulators
+
+* [MAME](http://www.mamedev.org/)
+* [Boot disks](https://cloud.mail.ru/public/FaGH/Jeve8hrKJ/Diskete) - tim011pcw.img was used during development of this target
+
