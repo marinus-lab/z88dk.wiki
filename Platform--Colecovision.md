@@ -62,6 +62,9 @@ The keypad is additionally supported by `joystick()` with indices 3 and 4. In th
 
 The Bit90 computer is effectively a Colecovision with a keyboard and a BASIC ROM. z88dk supports keyboard using the `-subtype=bit90` option to the Colecovision port. For the bit90 subtype, keyboard joysticks are available.
 
+Upto 32k of RAM is available on the Bit90.
+
 # Links
 
+* Mame
 * [Emulator](http://takeda-toshiya.my.coocan.jp/pv2000/index.html)
