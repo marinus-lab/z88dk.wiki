@@ -60,9 +60,9 @@ The keypad is additionally supported by `joystick()` with indices 3 and 4. In th
 
 # Bit90 computer (`-subtype=bit90`)
 
-The Bit90 computer is effectively a Colecovision with a keyboard and a BASIC ROM. z88dk supports keyboard using the `-subtype=bit90` option to the Colecovision port. For the bit90 subtype, keyboard joysticks are available.
+The Bit90 computer is effectively a Colecovision with a keyboard and a BASIC ROM. z88dk supports the keyboard using the `-subtype=bit90` option to the Colecovision port. For the bit90 subtype, keyboard joysticks are available.
 
-Upto 32k of RAM is available on the Bit90.
+Upto 32k of RAM is available on the Bit90. Use `mame -window bit90 -ramsize 32k`
 
 # Links
 
