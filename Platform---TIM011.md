@@ -1,8 +1,8 @@
 ## Hardware summary
 
-* z180 @ 12.288MHz
-* 256kb RAM
-* 512x256 4 shade green display (32kb VRAM)
+* CPU: z180 @ 12.288MHz
+* RAM: 256kb
+* Display: 512x256 4 shade green display (32kb VRAM)
 
 ## Classic library support (`+cpm -subtype=tim011`)
 
