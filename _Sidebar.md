@@ -21,6 +21,7 @@
 * [Homebrew hardware quickstart](Classic--Homebrew)
 * [Retargetting](Classic--Retargetting)
 * [Building the libraries](Classic-Building-the-libraries)
+* [Clang support](Clang-support)
 * [Pragmas](Classic--Pragmas)
 * [Adding to Classic](Classic--Adding)
 
