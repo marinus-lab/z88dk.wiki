@@ -90,6 +90,8 @@ Assemble for the given architecture. The following architectures are supported:
 |-m8080    |8080 with Zilog or Intel mnemonics
 |-m8085    |8085 with Zilog or Intel mnemonics
 |-mz180    |Z180
+|-mez80    |eZ80 in 24-bit mode (ADL=1)
+|-mez80_z80|eZ80 in 16-bit mode (ADL=0)
 |-mr2ka    |Rabbit 2000A
 |-mr3k     |Rabbit 3000
 |-mti83plus|TI83Plus
