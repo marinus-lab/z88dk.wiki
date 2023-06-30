@@ -1,3 +1,5 @@
+_This describes a feature that has not yet been merged_
+
 z88dk supports 3 different compilers as code generators. Each compiler has different strengths and features thus it's not trivial to say which compiler is recommended. The characteristics of sccz80 and sdcc have and are discussed elsewhere.
 
 ## CPU support
