@@ -19,6 +19,7 @@ One factor in choosing which compiler to use, is what CPU is being targeted. Unf
 | r3k | :white_check_mark: | :white_check_mark: | :x: |
 
 (1) Compiles to z80 code only and doesn't take benefit of added instructions
+
 (2) Only takes limited benefit of added instructions
 
 ## Selecting which compiler to use
