@@ -55,10 +55,10 @@ Parameter size (bytes) | Stack size  (bytes) | Return registers |
 
 The `__smallc`, `__z88dk_callee`, `__z88dk_fastcall` or any other calling conventions provided by z88dk are not supported.
 
-This calling convention has, somewhat surprisingly, proven to more compatible with the classic library (where for historical reasons 8 bit return values and parameters have been avoided) than newlib. Compatibility with classic is achieved by creating an inline function prototype with the parameters reversed. This does not create any additional overhead, except when the address of the function is taken as a function pointer.
+This calling convention has, somewhat surprisingly, proven to more compatible with the classic library (where for historical reasons 8 bit return values and parameters have been avoided) than newlib. Compatibility with classic is achieved by using an macro (`__ZPROTOx`) that creates an inline function prototype with the parameters reversed. This does not create any additional overhead, except when the address of the function is taken as a function pointer.
 
 ### Library support
 
-Not all of classic has been exported to clang. However most applications just using the C standard library should work.
+Not all of classic has been exported to clang yet. However most applications just using the C standard library should work. If you need a function, check the header files, if takes multiple arguments it will be defined using `__ZPROTOx` when it's been exported to clang. Should something you need not be available raise in the forum or here with an Issue.
 
 
