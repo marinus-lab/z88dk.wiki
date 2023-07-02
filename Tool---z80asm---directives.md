@@ -15,10 +15,6 @@ A subsequent `ALIGN` statement is translated into `DEFS`.
 
 Evaluate the constant expression and abort assembly with an assertion failure error if the expression is false. 
 
-### .ASSUME ADL=0/1
-
-Used in ez80/ez80_z80 machine to change the ADL mode. The ADL mode influences how some opcodes are coded (for 16 or 24 bit addresses).
-
 ### BINARY|INCBIN "filename"
 
 Loads a binary file at the current location in the object file.
