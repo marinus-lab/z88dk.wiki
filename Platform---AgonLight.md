@@ -63,6 +63,10 @@ Mode switching is delegated to the VDP and all dimensions are dynamically obtain
 
 The target starts up by default in mode 1, this can be changed using the pragma `CLIB_DEFAULT_SCREEN_MODE` and setting to a mode number.
 
+The ANSI colour names are mapped for mode 2 only. To disable this compile with `-pragma-define:CONIO_NATIVE_COLOUR=1`.
+
+As a note, the VDP firmware automatically scrolls the screen when a character is printed in the bottom right corner so if this is problematic reduce the number of rows returned by `screensize()` by one.
+
 ## Fonts and UDGs
 
 The Agon supports an 8x8 font, which can be changed using `IOCTL_GENCON_SET_FONT32`. Up to 128 UDGs are supported and can be set using `IOCTL_GENCON_SET_UDGS`. Note that at present, `cvpeek()` can only detect characters with codes in the range 32 to 127.
