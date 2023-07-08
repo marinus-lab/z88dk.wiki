@@ -88,7 +88,7 @@ To add support the the Model II "business graphics" (80x72 pixel), add "-lgfxtrs
 
 Similarly the graphics extensions are allowed.
 
-Sound is supported.
+Sound is _not_ supported, the Model II does not have a tape interface.
 
 
 
