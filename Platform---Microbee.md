@@ -46,7 +46,14 @@ The generic console supports switching between 3 text based modes:
 * Mode 1 = 64x16
 * Mode 2 = 40x25
 
-All modes support a custom font and UDG support. Note that in mode 1, the gap between rows of characters is quite large.
+All modes support a custom font and UDG support when supported by the hardware. There are 128 PCG slots, which are allocated as follows:
+
+- With custom font: font (96), UDGs (16), Block graphics (16)
+- Without custom font: UDGS (112), Block graphics (16)
+
+ Note that in mode 1, the gap between rows of characters is quite large.
+
+
 
 ### Graphics Library
 
