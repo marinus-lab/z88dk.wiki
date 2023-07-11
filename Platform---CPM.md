@@ -187,12 +187,22 @@ common additions to early 8080 machines such as the Altair 8800, IMSAI.
 
 The code generated for CP/M based computers is protecting by default the MS-DOS environment.
 
-In a similar way we can extend the protection to the 8080 based systems (which would crash otherwise).
+In a similar way we can extend the protection to the 8080 based systems (which could crash if compiled for the Z80).
 
 Just add to your source program:
 
 
     #pragma output protect8080
+
+
+## Disk image tricks
+The 'samdisk' tool by Andrew Owen provides powerful features to convert between the disk images or edit them.
+
+A very useful option permits to copy the boot tracks from a valid system disk and overwrite the approximation introduced by appmake.
+
+In example, supposing we created a disk image for LNW-80, we can borrow the 3 boot sectors from another disk image:
+
+    samdisk --cyls=3 --merge lnw80.imd a.imd
 
 
 ## CP/M related Links
