@@ -142,6 +142,7 @@ Some hardware specific functions have been adapted to run on both native platorm
 * `-subtype=lnw80` (LNW-80, a [TRS80](Platform---TRS80) clone)
 * `-subtype=zxplus3` ([Sinclair ZX Spectrum](Platform---Sinclair-ZX-Spectrum))
 * **-lgfxzcn** ([Amstrad NC-100/NC-200](Platform---Amstrad-NC)) 480x64 graphics on ZCN
+* `-subtype=hp125` (HP-125/HP-120) 
 * `-subtype=kaypro83` ([Kaypro 83](Platform---Kaypro)) 
 * `-subtype=kaypro84` ([Kaypro 84](Platform---Kaypro))
 * `-subtype=attache` ([Otrona Attachè](Platform---Otrona) 320x240 graphics)
