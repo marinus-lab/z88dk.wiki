@@ -138,6 +138,7 @@ Some hardware specific functions have been adapted to run on both native platorm
 * `-subtype=fmgcpm`, **-lgfxtrs80m2** ([TRS-80 Model II](Platform---TRS80)) FMG CP/M disk image
 * `-subtype=merchant`, ([TRS-80 Model III](Platform---TRS80)) Memory Merchant CP/M disk image
 * `-subtype=montezuma` ([TRS-80 Model 4](Platform---TRS80)) Montezuma CP/M disk image
+* `-subtype=lnw80` (LNW-80, a [TRS80](Platform---TRS80) clone)
 * `-subtype=zxplus3` ([Sinclair ZX Spectrum](Platform---Sinclair-ZX-Spectrum))
 * **-lgfxzcn** ([Amstrad NC-100/NC-200](Platform---Amstrad-NC)) 480x64 graphics on ZCN
 * `-subtype=kaypro83` ([Kaypro 83](Platform---Kaypro)) 
@@ -151,8 +152,8 @@ Some hardware specific functions have been adapted to run on both native platorm
 * (untested) **-lgfx9001**, **-lgfx9001krt** ([Robotron Z9001, KC85/1, KC87](Platform---Robotron-Z9001))
 * `-subtype=svi` ([Spectravideo SVI](Platform---Spectravideo))
 * `-subtype=qc10` (Epson QX-10/QC-10)
-* `-subtype=osborne1` (Osborne 1)
 * `-subtype=kayproii` ([Kaypro II](Platform---Kaypro))
+* `-subtype=lynx` ([Camputers Lynx](Platform---Camputers-Lynx))
 * `-subtype=md2` (Morrow MicroDecision 2)
 * `-subtype=md3` (Morrow MicroDecision 3)
 * `-subtype=mbc200` ([Sanyo MBC-200/225/1200/1250](Platform---Sanyo))
@@ -160,10 +161,11 @@ Some hardware specific functions have been adapted to run on both native platorm
 * `-subtype=mbc1160` (Sanyo MBC-1160 or MBC-200/1200/1250 with no extra lib)
 * `-subtype=mbc2000` (Sanyo MBC-2000)
 * `-subtype=mz2500` ([Sharp MZ2500](Platform---Sharp-MZ2500))
+* `-subtype=osborne1` (Osborne 1), (Osborne Executive)
+* `-subtype=osborne1sd` (Osborne 1), single density format
 * `-subtype=smc777` ([Sony SMC-70/SMC-777](Platform---SMC-777))
 * `-subtype=msx` (MSX for use with MSXDOS, the [MSX](Platform---MSX) specific target is generally preferrable)
 * `-subtype=bic` (A5105/BIC)
-* `-subtype=lynx` ([Camputers Lynx](Platform---Camputers-Lynx))
 * `-subtype=nabu`, `-subtype=nabubdos` ([NabuPC](Platform---Nabu))
 * `-subtype=tim011` ([TIM-011](Platform---TIM011))
 * `-subtype=v1050` ([Visual Technology - Visual 1050](Platform---Visual-1050))
