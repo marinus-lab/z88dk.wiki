@@ -53,7 +53,7 @@ All modes support a custom font and UDG support when supported by the hardware. 
 
  Note that in mode 1, the gap between rows of characters is quite large.
 
-
+By default, colours are mapped for the Premium models, to map for the standard models add the option `-pragma-define:CLIB_BEE_PREMIUM=0`.
 
 ### Graphics Library
 
