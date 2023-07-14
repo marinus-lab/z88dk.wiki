@@ -42,16 +42,16 @@ As above in 40 columns mode:
 
 The generic console supports switching between 3 text based modes:
 
-* Mode 0 = 80x24
-* Mode 1 = 64x16
-* Mode 2 = 40x25
+* Mode 0 = 80x24, natural fontsize = 11
+* Mode 1 = 64x16, natural fontsize = 16
+* Mode 2 = 40x25, natural fontsize = 11
 
 All modes support a custom font and UDG support when supported by the hardware. There are 128 PCG slots, which are allocated as follows:
 
 - With custom font: font (96), UDGs (16), Block graphics (16)
 - Without custom font: UDGS (112), Block graphics (16)
 
- Note that in mode 1, the gap between rows of characters is quite large.
+ Note that in mode 1, the gap between rows of characters is quite large with the standard 8x8 font. Alternative height fonts and UDGs can be used by adding the option `-pragma-define:CLIB_FONT_HEIGHT=XX` where XX is obtained from the list above.
 
 By default, colours are mapped for the Premium models, to map for the standard models add the option `-pragma-define:CLIB_BEE_PREMIUM=0`.
 
