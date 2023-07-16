@@ -1,5 +1,7 @@
 # Hardware summary
 
+# Aquarius hardware
+
 * Z80 @ 3.5Mhz
 * 4kb RAM (expandable to 52kb)
 * 8kb ROM (Microsoft BASIC)
@@ -7,7 +9,22 @@
 * Optional AY-3-8190 (via Mini Expander/Micro Expander)
 * Optional Hand Controller/joystick pads (via Mini Expander/Micro Expander)
 
+## Aquarius Plus hardware
+
+* Z80 @ 3.5Mhz
+* 512kb RAM (expandable to 52kb)
+* 8kb ROM (Microsoft BASIC)
+* Display capabilities
+  * 40x24 character mapped display with redefinable PCG
+  * 320x192 hiresolution screen with 40x24 colour resolution
+  * Tile map mode
+  * Hardwar esprits
+* 3x AY-3-8190 (via Mini Expander/Micro Expander)
+* ESP32 providing file and network facilities
+
 # Classic library support (`+aquarius`)
+
+# Aquarius 
 
 * [x] Native console output
 * [x] Native console input
@@ -26,12 +43,40 @@
     * [ ] ETracker (SAA tracker)
     * [ ] PSG Lib (SN76489)
     * [ ] Arkos2 Player (AY)
-    * [ ] WYZ Player (AY)
-    * [ ] Vortex tracker (AY)
+    * [x] WYZ Player (AY)
+    * [x] Vortex tracker (AY)
 * [x] One bit sound  (on the keyboard speaker)
 * [x] Inkey driver
 * [ ] Hardware joystick
-* [ ] File I/O (MSXDOS + MSXDOS2)
+* [ ] File I/O
+* [ ] Interrupts
+* [ ] RS232
+
+# Classic library support (`+aquarius -clib=aqplus`)
+
+* [x] Native console output
+* [x] Native console input
+* [x] ANSI vt100 engine
+* [x] Generic console
+    * [x] Redefinable font
+    * [x] UDG support
+    * [x] Paper colour
+    * [x] Ink colour
+    * [x] Inverse attribute (Bitmap mode)
+    * [x] Bold attribute (Bitmap mode) 
+    * [x] Underline attribute (Bitmap mode)
+* [x] Lores graphics (80x72 and 80x48)
+* [ ] Hires graphics
+* [x] PSG sound
+    * [ ] ETracker (SAA tracker)
+    * [ ] PSG Lib (SN76489)
+    * [ ] Arkos2 Player (AY)
+    * [x] WYZ Player (AY)
+    * [x] Vortex tracker (AY)
+* [x] One bit sound  (on the keyboard speaker)
+* [x] Inkey driver
+* [ ] Hardware joystick
+* [x] File I/O
 * [ ] Interrupts
 * [ ] RS232
 
@@ -66,6 +111,22 @@ _Note_ mame loads ROMs by default without expanded RAM. The memory configuration
 
 Lores graphics by default is 80x72, a more evenly sized 80x48 graphical mode is available by linking `-lgfxaq48`
 
+## Aquarius Plus library
+
+Compiling with `-clib=aqplus` enables Aquarius Plus support which provides additional screen modes, fcntl capabilities.
+
+The screen mode value is passed directly through to the hardware and is bit orientated.
+
+| Bit number | Value | Purpose |
+| - | - | - |
+| 0 | 1 | Enable text mode |
+| 1 | 2 | Enable tile map mode |
+| 2 | 4 | Enable bitmap mode |
+| 3 | 8 | Enable sprites |
+| 4 | 16 | Text mode priority (i.e. on top of other modes) |
+
+Note that only one of tile map or bitmap mode can be enabled at one time. When text mode is enabled, the `--generic-console` preferentially prints to the text display.
+
 ## Emulator notes
 
 Tested under [AquaLite](https://aquarius.je/aqualite/) (Richard Chandler - maintained), MAME, and [Virtual Aquarius](https://www.zophar.net/aquarius/virtual-aquarius.html) (James the Animal Tamer - no longer maintained) 
@@ -78,6 +139,8 @@ Tested under [AquaLite](https://aquarius.je/aqualite/) (Richard Chandler - maint
 	- Wait... Then have fun !
 
 Both emulators support the AY-3-8190 and Hand Controller/joystick pads.
+
+* [Aquarius+ emulator](https://github.com/fvdhoef/aquarius-plus/tree/master)
 
 # Links
 
