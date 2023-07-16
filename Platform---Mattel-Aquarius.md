@@ -127,6 +127,11 @@ The screen mode value is passed directly through to the hardware and is bit orie
 
 Note that only one of tile map or bitmap mode can be enabled at one time. When text mode is enabled, the `--generic-console` preferentially prints to the text display.
 
+The easiest way to test with the Aquarius Plus emulator is to copy the generated .bin file into the emulated drive and then:
+
+   load "a.bin",14768
+   call 14768
+
 ## Emulator notes
 
 Tested under [AquaLite](https://aquarius.je/aqualite/) (Richard Chandler - maintained), MAME, and [Virtual Aquarius](https://www.zophar.net/aquarius/virtual-aquarius.html) (James the Animal Tamer - no longer maintained) 
