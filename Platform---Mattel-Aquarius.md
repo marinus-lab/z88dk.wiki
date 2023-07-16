@@ -129,8 +129,8 @@ Note that only one of tile map or bitmap mode can be enabled at one time. When t
 
 The easiest way to test with the Aquarius Plus emulator is to copy the generated .bin file into the emulated drive and then:
 
-   load "a.bin",14768
-   call 14768
+    load "a.bin",14768
+    call 14768
 
 ## Emulator notes
 
