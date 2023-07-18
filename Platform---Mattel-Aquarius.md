@@ -18,7 +18,7 @@
   * 40x25 character mapped display with redefinable PCG
   * 320x192 hiresolution screen with 40x24 colour resolution
   * Tile map mode
-  * Hardwar esprits
+  * Hardware sprites
 * 3x AY-3-8190 (via Mini Expander/Micro Expander)
 * ESP32 providing file and network facilities
 
@@ -66,7 +66,7 @@
     * [x] Bold attribute (Bitmap mode) 
     * [x] Underline attribute (Bitmap mode)
 * [x] Lores graphics (80x72 and 80x48)
-* [ ] Hires graphics
+* [x] Hires graphics
 * [x] PSG sound
     * [ ] ETracker (SAA tracker)
     * [ ] PSG Lib (SN76489)
@@ -94,7 +94,7 @@ The binary converter (appmake) will create two files: _adventure.caq and adventu
 The first one is the BASIC loader, and the second one is the binary block.
 They should be loaded in sequence; type **CLOAD**, play the first file, then type **RUN** and play the second one.
 
-NEW:  with the flag "-Cz--audio" and the related appmake options z88dk now creates a single WAV file with a short pause to permit typing "RUN" in the LOAD process.
+With the flag "-Cz--audio" and the related appmake options z88dk now creates a single WAV file with a short pause to permit typing "RUN" in the LOAD process.
 
 
 ### Building ROM images
@@ -107,15 +107,19 @@ The ROM file can then be inserted using the emulator. Depending on the emulator,
 
 _Note_ mame loads ROMs by default without expanded RAM. The memory configuration z88dk chooses for the stack causes issues with the ROM screen printer. If you print to console then you must use `-pragma-redirect:fputc_cons=fputc_cons_generic` to switch to the generic console.
 
+### Banked program support (Aquarius+)
+
+Compiling with `-subtype=banked` will enable banking support and the code to automatically load banked code from the attached ESP32/sd card. With this option a `.bin` file will be generating along with a series of `..BANK_nn.bin` files.
+
+To specify the filename of the banks loaded, use `-pragma-string:basename=xxxx` where `xxxx` is the filename which is then appended with `.01` ... `.1d`. For ease of sharing code with other banked systems, z88dk refers to the banks as `1 .. 29` which map into AQ+ banks `35 .. 63`.
+
 ## Graphics support
 
 Although the text display is 40x25, the top line also controls the border colour. As a result, z88dk deliberately doesn't use the top row of the screen reducing the resolution to 40x24.
 
-Lores graphics by default is 80x72, a more evenly sized 80x48 graphical mode is available by linking `-lgfxaq48`. Note for the Aquarius+, high resolution graphics are supported and the default lores graphics resolution is 80x48.
+Lores graphics by default is 80x72, a more evenly sized 80x48 graphical mode is available by linking `-lgfxaq48`.
 
-## Aquarius Plus library
-
-Compiling with `-clib=aqplus` enables Aquarius Plus support which provides additional screen modes, fcntl capabilities.
+Compiling with `-clib=aqplus` enables Aquarius Plus support which provides additional screen modes.
 
 The screen mode value is passed directly through to the hardware and is bit orientated.
 
@@ -129,16 +133,13 @@ The screen mode value is passed directly through to the hardware and is bit orie
 
 Note that only one of tile map or bitmap mode can be enabled at one time. When text mode is enabled, the `--generic-console` preferentially prints to the text display.
 
-The easiest way to test with the Aquarius Plus emulator is to copy the generated .bin file into the emulated drive and then:
+Note for the Aquarius+, high resolution graphics are supported and the default lores graphics resolution is 80x48.
 
-    load "a.bin",14768
-    call 14768
+## Aquarius Plus library
 
-### Banked program support
+Compiling with `-clib=aqplus` allows access to fcntl provided by the ESP32 and attached SD storage.
 
-Compiling with `-subtype=banked` will enable banking support and the code to automatically load banked code from the attached ESP32/sd card. With this option a `.bin` file will be generating along with a series of `..BANK_nn.bin` files.
 
-To specify the filename of the banks loaded, use `-pragma-string:basename=xxxx` where `xxxx` is the filename which is then appended with `.01` ... `.1d`. For ease of sharing code with other banked systems, z88dk refers to the banks as `1 .. 29` which map into AQ+ banks `35 .. 63`.
 
 ## Emulator notes
 
@@ -154,6 +155,12 @@ Tested under [AquaLite](https://aquarius.je/aqualite/) (Richard Chandler - maint
 Both emulators support the AY-3-8190 and Hand Controller/joystick pads.
 
 * [Aquarius+ emulator](https://github.com/fvdhoef/aquarius-plus/tree/master)
+
+The easiest way to test with the Aquarius Plus emulator is to copy the generated .bin file into the emulated drive and then:
+
+    load "a.bin",14768
+    call 14768
+
 
 # Links
 
