@@ -105,7 +105,9 @@ z88dk supports building 8k ROM images for the Aquarius:
 
 The ROM file can then be inserted using the emulator. Depending on the emulator, you may need to reset the machine following insertion.
 
-_Note_ mame loads ROMs by default without expanded RAM. The memory configuration z88dk chooses for the stack causes issues with the ROM screen printer. If you print to console then you must use `-pragma-redirect:fputc_cons=fputc_cons_generic` to switch to the generic console.
+The stack address chosen is at the top of unexpanded RAM. If your program requires more RAM, then move the stack using `-pragma-define:REGISTER_SP=xxxx`. If using Aquarius+ graphics, do not set it to higher than `0x8000`.
+
+The ROM printer doesn't appear to work correctly when used from cartridges. If you wish to print to console then you should use `--generic-console` to switch to the generic console.
 
 ### Banked program support (Aquarius+)
 
