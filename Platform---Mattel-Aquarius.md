@@ -133,14 +133,13 @@ The screen mode value is passed directly through to the hardware and is bit orie
 | 3 | 8 | Enable sprites |
 | 4 | 16 | Text mode priority (i.e. on top of other modes) |
 
-Note that only one of tile map or bitmap mode can be enabled at one time. When text mode is enabled, the `--generic-console` preferentially prints to the text display.
+Note that only one of tile map or bitmap mode can be enabled at one time. When text mode is enabled, the `--generic-console` preferentially prints to the text layer, however graphics will preferentially plot to the bitmap layer.
 
 Note for the Aquarius+, high resolution graphics are supported and the default lores graphics resolution is 80x48.
 
 ## Aquarius Plus library
 
 Compiling with `-clib=aqplus` allows access to fcntl provided by the ESP32 and attached SD storage.
-
 
 
 ## Emulator notes
