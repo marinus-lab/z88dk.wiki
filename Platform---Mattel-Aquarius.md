@@ -142,20 +142,20 @@ Note for the Aquarius+, high resolution graphics are supported and the default l
 Compiling with `-clib=aqplus` allows access to fcntl provided by the ESP32 and attached SD storage.
 
 
-## Emulator notes
+## Emulators
 
-Tested under [AquaLite](https://aquarius.je/aqualite/) (Richard Chandler - maintained), MAME, and [Virtual Aquarius](https://www.zophar.net/aquarius/virtual-aquarius.html) (James the Animal Tamer - no longer maintained) 
-
-	- Run the emulator
-	- From within the emulator, load the loader:	cload <ENTER>
-	- Press <ENTER> then play the "_filename.caq" cassette file (loader)
-	- at the "OK" prompt, type RUN <ENTER>
-	- Press <ENTER> then play the "filename.caq" cassette file (code)
-	- Wait... Then have fun !
-
-Both emulators support the AY-3-8190 and Hand Controller/joystick pads.
-
+* Mame
 * [Aquarius+ emulator](https://github.com/fvdhoef/aquarius-plus/tree/master)
+* [AquaLite](https://aquarius.je/aqualite/) (Richard Chandler - maintained)
+* [Virtual Aquarius](https://www.zophar.net/aquarius/virtual-aquarius.html) (James the Animal Tamer - no longer maintained) 
+
+For emulators that can read the .caq format, the following procedure should be used:
+
+- Run the emulator
+- From within the emulator, load the loader:	`cload` <ENTER>
+- Press <ENTER> then play the "_filename.caq" cassette file (loader)
+- at the "OK" prompt, type `RUN` <ENTER>
+- Press <ENTER> then play the "filename.caq" cassette file (code)
 
 The easiest way to test with the Aquarius Plus emulator is to copy the generated .bin file into the emulated drive and then:
 
