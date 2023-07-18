@@ -5,7 +5,7 @@
 * Z80 @ 3.5Mhz
 * 4kb RAM (expandable to 52kb)
 * 8kb ROM (Microsoft BASIC)
-* 40x24 character mapped display
+* 40x25 character mapped display
 * Optional AY-3-8190 (via Mini Expander/Micro Expander)
 * Optional Hand Controller/joystick pads (via Mini Expander/Micro Expander)
 
@@ -15,7 +15,7 @@
 * 512kb RAM (expandable to 52kb)
 * 8kb ROM (Microsoft BASIC)
 * Display capabilities
-  * 40x24 character mapped display with redefinable PCG
+  * 40x25 character mapped display with redefinable PCG
   * 320x192 hiresolution screen with 40x24 colour resolution
   * Tile map mode
   * Hardwar esprits
@@ -107,9 +107,11 @@ The ROM file can then be inserted using the emulator. Depending on the emulator,
 
 _Note_ mame loads ROMs by default without expanded RAM. The memory configuration z88dk chooses for the stack causes issues with the ROM screen printer. If you print to console then you must use `-pragma-redirect:fputc_cons=fputc_cons_generic` to switch to the generic console.
 
-## Library support
+## Graphics support
 
-Lores graphics by default is 80x72, a more evenly sized 80x48 graphical mode is available by linking `-lgfxaq48`
+Although the text display is 40x25, the top line also controls the border colour. As a result, z88dk deliberately doesn't use the top row of the screen reducing the resolution to 40x24.
+
+Lores graphics by default is 80x72, a more evenly sized 80x48 graphical mode is available by linking `-lgfxaq48`. Note for the Aquarius+, high resolution graphics are supported and the default lores graphics resolution is 80x48.
 
 ## Aquarius Plus library
 
@@ -119,9 +121,9 @@ The screen mode value is passed directly through to the hardware and is bit orie
 
 | Bit number | Value | Purpose |
 | - | - | - |
-| 0 | 1 | Enable text mode |
+| 0 | 1 | Enable text mode (40x24)|
 | 1 | 2 | Enable tile map mode |
-| 2 | 4 | Enable bitmap mode |
+| 2 | 4 | Enable bitmap mode (320x200)|
 | 3 | 8 | Enable sprites |
 | 4 | 16 | Text mode priority (i.e. on top of other modes) |
 
