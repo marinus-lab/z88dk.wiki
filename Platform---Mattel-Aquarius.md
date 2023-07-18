@@ -19,7 +19,7 @@
   * 320x192 hiresolution screen with 40x24 colour resolution
   * Tile map mode
   * Hardware sprites
-* 3x AY-3-8190 (via Mini Expander/Micro Expander)
+* 2x AY-3-8190
 * ESP32 providing file and network facilities
 
 # Classic library support (`+aquarius`)
