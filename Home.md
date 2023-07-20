@@ -70,9 +70,7 @@ These tools are not normally directly invoked by the user:
 
 * **M4** acts as z88dk's macro preprocessor and can optionally process files ahead of the c preprocessor or assembler.
 
-* **UCPP** is the c preprocessor invoked for sccz80.
-
-* **ZSDCPP** is the c preprocessor invoked for zsdcc.
+* **UCPP** is the c preprocessor invoked for sccz80 and for zsdcc.
 
 * **Z88DK-ZPRAGMA** is used by the toolchain to process pragmas embedded in c source.
 
