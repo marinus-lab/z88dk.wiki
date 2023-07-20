@@ -166,6 +166,7 @@ Some hardware specific functions have been adapted to run on both native platorm
 * `-subtype=osborne1` (Osborne 1), (Osborne Executive)
 * `-subtype=osborne1sd` (Osborne 1), single density format
 * `-subtype=smc777` ([Sony SMC-70/SMC-777](Platform---SMC-777))
+* `-subtype=pasopia` ([Toshiba Pasopia](Platform---Toshiba-Pasopia7))
 * `-subtype=msx` (MSX for use with MSXDOS, the [MSX](Platform---MSX) specific target is generally preferrable)
 * `-subtype=bic` (A5105/BIC)
 * `-subtype=nabu`, `-subtype=nabubdos` ([NabuPC](Platform---Nabu))
