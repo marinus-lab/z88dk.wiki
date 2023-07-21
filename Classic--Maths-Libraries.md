@@ -90,7 +90,7 @@ __mbf64 can only be used with the sccz80 compiler.__
 
 math32 provides a 32 bit floating point format that is mostly compliant with IEEE-754, which is also the native floating point format of zsdcc. The library can be used with both sccz80 and zsdcc.
 
-`math32` supports the z180 and ZX Spectrum Next z80n `16_8x8` hardware multiply instructions, providing accelerated performance for both these platforms. The z80 CPU is supported through `24_16x8` and `32_16x16` unrolled mantissa multiply routines which provide good performance.
+`math32` supports the z180 (ez80) and ZX Spectrum Next z80n `16_8x8` hardware multiply instructions, providing accelerated performance for both these platforms. The z80 CPU is supported through `24_16x8` and `32_16x16` unrolled mantissa multiply routines which provide good performance.
 
 The intrinsic functions are written in assembler. The higher level functions (trigonometric, exp, pow) are implemented by C functions extracted from the Cephes Maths Library and the Hi-Tech C Floating point library.
 
@@ -100,7 +100,7 @@ More details on the library can be found within the [repository](https://github.
 
 math16 provides a 16 bit floating point format that is mostly compliant with IEEE-754. The library can be used with both sccz80 and zsdcc.
 
-`math16` supports the z180 and ZX Spectrum Next z80n hardware multiply instructions, providing accelerated performance for both these platforms. The z80 CPU is supported through `32_16x16` unrolled mantissa multiply routines which provide good performance.
+`math16` supports the z180 (ez80) and ZX Spectrum Next z80n `16_8x8` hardware multiply instructions, providing accelerated performance for both these platforms. The z80 CPU is supported through `32_16x16` unrolled mantissa multiply routines which provide good performance.
 
 The IEEE 16 bit floating point standard supports a maximum of 3.5 significant digits of accuracy, but it is very fast.
 It is useful for graphics, as per this Cambridge Z88 example comparing the IEEE16 library with the standard maths library.
@@ -175,7 +175,7 @@ daimath32                | sccz80   | -0.1690751    | -0.1690863    | 1_899_271_
 bbcmath                  | sccz80   | -0.16907516   | -0.16908760   | 1_655_789_776
 math32                   | sccz80   | -0.1690752    | -0.1690867    | 0_993_265_277 [*](https://github.com/z88dk/z88dk/blob/master/libsrc/_DEVELOPMENT/math/float/math32/readme.md#n-body)
 math32_z80n              | sccz80   | -0.1690752    | -0.1690867    | 0_576_942_516 [*](https://github.com/z88dk/z88dk/blob/master/libsrc/_DEVELOPMENT/math/float/math32/readme.md#n-body)
-math32_z180              | sccz80   | -0.1690752    | -0.1690867    | 0_563_700_933 [*](https://github.com/z88dk/z88dk/blob/master/libsrc/_DEVELOPMENT/math/float/math32/readme.md#n-body)
+math32_z180 (ez80)       | sccz80   | -0.1690752    | -0.1690867    | 0_563_700_933 [*](https://github.com/z88dk/z88dk/blob/master/libsrc/_DEVELOPMENT/math/float/math32/readme.md#n-body)
 
 ### [spectral-norm](https://github.com/z88dk/z88dk/tree/master/libsrc/_DEVELOPMENT/EXAMPLES/benchmarks/spectral-norm)
 
@@ -192,7 +192,7 @@ daimath32                | sccz80   | 1.274220      | 07_483_466_471
 cpcmath                  | sccz80   | 1.27421998    | 06_834_032_841
 mbf32 (z80)              | sccz80   | 1.274220      | 06_754_491_551
 math32_z80n              | sccz80   | 1.274219      | 06_396_544_633
-math32_z180              | sccz80   | 1.274219      | 06_120_760_761
+math32_z180 (ez80)       | sccz80   | 1.274219      | 06_120_760_761
 
 ### [mandelbrot](https://github.com/z88dk/z88dk/tree/master/libsrc/_DEVELOPMENT/EXAMPLES/benchmarks/mandelbrot)
 
@@ -205,4 +205,4 @@ math32                   | zsdcc    | 1_410_662_416
 math32                   | sccz80   | 1_142_045_217 [*](https://github.com/z88dk/z88dk/blob/master/libsrc/_DEVELOPMENT/math/float/math32/readme.md#mandelbrot)
 math16                   | sccz80   | 1_103_113_465
 math32_z80n              | sccz80   | 0_922_658_537 [*](https://github.com/z88dk/z88dk/blob/master/libsrc/_DEVELOPMENT/math/float/math32/readme.md#mandelbrot)
-math32_z180              | sccz80   | 0_892_842_610 [*](https://github.com/z88dk/z88dk/blob/master/libsrc/_DEVELOPMENT/math/float/math32/readme.md#mandelbrot)
+math32_z180 (ez80)       | sccz80   | 0_892_842_610 [*](https://github.com/z88dk/z88dk/blob/master/libsrc/_DEVELOPMENT/math/float/math32/readme.md#mandelbrot)
