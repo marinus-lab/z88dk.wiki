@@ -73,7 +73,7 @@ __MBF32 can only be used with the sccz80 compiler.__
 
 This maths library was extracted from the DAI computer, it offers, a 4 byte, 7 bit exponent, 24 bit mantissa floating point number. It's of particular interest since the floating point format is compatible with the AM9511.
 
-The library can be linked with the following alias: `--math-dai32`
+The library can be linked with the following alias: `--math-dai32`.
 
 __DAI maths can only be used with the sccz80 compiler.__
 
