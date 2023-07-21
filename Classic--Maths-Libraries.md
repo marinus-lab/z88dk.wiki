@@ -39,14 +39,14 @@ math48 can be used with both sccz80 and zsdcc compilers, and is marginally faste
 
 ## BBC Maths - (40 bit maths from BBC BASIC for z80) - z80/z180/z80n/ez80_z80
 
-The BBC maths library provides a 32 bit mantissa and 8 bit exponent. It's the same library as the native maths library on the z88. The library makes extensive use of the alternate register set. It can be linked with the options: `--math-bbc`. It can be used on ix/iy switched platforms with `-fp-mode=z88 -lbbc_math_iy`.
+The BBC maths library provides a 32 bit mantissa and 8 bit exponent. It's the same library as the native maths library on the z88. The library makes extensive use of the alternate register set. It can be linked with the alias: `--math-bbc`. It can be used on ix/iy switched platforms with `-fp-mode=z88 -lbbc_math_iy`.
 
 __BBC Maths can only be used with the sccz80 compiler.__
 
 
 ### CPC Maths - (40 bit maths from Amstrad CPC) - z80/z180/z80n/ez80_z80
 
-The CPC maths library provides a 32 bit mantissa and 8 bit exponent. It's the same library as the native maths library on the CPC. It can be linked with the options: `--math-cpc`. It utilises both index registers so care must be taken when using it.
+The CPC maths library provides a 32 bit mantissa and 8 bit exponent. It's the same library as the native maths library on the CPC. It can be linked with the alias: `--math-cpc`. It utilises both index registers so care must be taken when using it.
 
 __CPC Maths can only be used with the sccz80 compiler.__
 
@@ -63,7 +63,7 @@ This library can be used in two ways. As a self-contained maths library that can
 * TRS80/Color Genie
 * CCE MC-1000
 
-The library can be linked with the following options: `--math-mbf32`, `--math-mbf32_8080`, `--math-mbf32_8085`, or `--math-mbf32_GBZ80`, depending on the target CPU.
+The library can be linked with the following alias: `--math-mbf32`.
 
 Some basic optimisation for the 8085 (using undocumented instructions) and z80 has been undertaken. Mainly this involves more effective load and store routines, and improved register shift processes.
 
@@ -73,7 +73,7 @@ __MBF32 can only be used with the sccz80 compiler.__
 
 This maths library was extracted from the DAI computer, it offers, a 4 byte, 7 bit exponent, 24 bit mantissa floating point number. It's of particular interest since the floating point format is compatible with the AM9511.
 
-The library can be linked with the following options: `--math-dai32` or `--math-dai32_8080`
+The library can be linked with the following alias: `--math-dai32`
 
 __DAI maths can only be used with the sccz80 compiler.__
 
