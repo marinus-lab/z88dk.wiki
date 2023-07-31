@@ -76,6 +76,10 @@ Convert all identifiers to upper case, useful to assemble files intended for cas
 
 Set the default floating point format to be used by the `FLOAT` directive, see [SETFLOAT](https://github.com/z88dk/z88dk/wiki/Tool---z80asm---directives#setfloat-type)
 
+#### -raw-strings
+
+Does not interpret backslash sequences and newlines inside double-quotes, i.e. a string may span multiple lines and contain any binary character except zero and the double-quote.
+
 ### Code Generation Options:
 
 #### -mARCH
