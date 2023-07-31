@@ -1,4 +1,4 @@
-## z80asm File formats (v16)
+## z80asm File formats (v18)
 [[Top](Tool---z80asm)]
 
 This document describes the object and libary formats used by *z80asm*. 
@@ -46,6 +46,8 @@ The format of the object file is as follows:
 |  16  | long  | File pointer to *Module Names*, may be -1              |
 |  20  | long  | File pointer to *External Names*, may be -1            |
 |  24  | long  | File pointer to *Machine Code*, may be -1              |
+|  28  | long  | CPU id, same number code as used in the assembler      |
+|  32  | long  | 1 if -IXIY was used in the assembly, 0 otherwise       |
 |&nbsp;|&nbsp; |**Expressions**<br>expressions defined in this module
 |expr+0| char  |type:<br>0 : end marker<br>'U' : 8-bit integer (0 to 255)<br>'S' : 8-bit signed integer (-128 to 127)<br>'u' : 8-bit integer (0 to 255) extended to 16 bits (appending a 0)<br>'s' : 8-bit signed integer (-128 to 127) sign-extended to 16 bits (appending a 0xff if negative or 0 otherwise)<br>'C' : 16-bit integer, little-endian (-32768 to 65535)<br>'B' : 16-bit integer, big-endian (-32768 to 65535)<br>'P' : 24-bit signed integer<br>'L' : 32-bit signed integer<br>'J' : 8-bit jump relative offset<br>'H' : byte offset to 0xFF00<br>'=' : computed name at link time
 |&nbsp;|lstring|source file name where expression was defined, to be used in error messages. May be an empty string, signalling that the previous *sourcefile* of the previous expression should be used
@@ -117,4 +119,5 @@ History
 |*15*   |add byte offset to 0xFF00
 |*16*   |convert all *string* to *lstring* in the object file to allow for very large symbol names, needed for C debugging symbols
 |*17*   |add size of opcode so that DJNZ emulation on Intel and ALD DJNZ on Rabbit compute the right offset
+|*18*   |add CPU and -IXIY option to disallow linking of objects built for a different architecture
 
